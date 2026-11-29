@@ -29,3 +29,10 @@
 18:30:27 e-calendar: request 01a22892-a0d4-75b2-8350-a422e57610b1 queued
 18:33:46 e-calendar: saved out/02-why-your-tour-got-cancelled/e-calendar.mp4 (3520 KB, 198s)
 18:33:46 === result: {"a-full-moon": "new", "b-empty-dock": "new", "c-moon-cycle": "new", "d-dark-glow": "new", "e-calendar": "new"}  new paid tasks this run: 5
+19:20:46 === 02-why-your-tour-got-cancelled: 5 shots, provider=fal, model=fal-ai/kling-video/v3/pro/text-to-video
+19:20:46 a-full-moon: SKIP — already have out/02-why-your-tour-got-cancelled/a-full-moon.mp4
+19:20:46 b-empty-dock: SKIP — already have out/02-why-your-tour-got-cancelled/b-empty-dock.mp4
+19:20:46 c-moon-cycle: SKIP — already have out/02-why-your-tour-got-cancelled/c-moon-cycle.mp4
+19:20:46 d-dark-glow: SKIP — already have out/02-why-your-tour-got-cancelled/d-dark-glow.mp4
+19:20:46 e-calendar: SKIP — already have out/02-why-your-tour-got-cancelled/e-calendar.mp4
+19:20:46 === result: {"a-full-moon": "have", "b-empty-dock": "have", "c-moon-cycle": "have", "d-dark-glow": "have", "e-calendar": "have"}  new paid tasks this run: 0

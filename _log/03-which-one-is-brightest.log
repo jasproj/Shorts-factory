@@ -18,3 +18,10 @@
 18:37:36 d-fajardo-mangrove: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:37:36 e-san-juan-night: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:37:36 === result: {"a-bright-glow": "new", "b-ferry": "failed", "c-plane-vieques": "failed", "d-fajardo-mangrove": "failed", "e-san-juan-night": "failed"}  new paid tasks this run: 1
+19:20:46 === 03-which-one-is-brightest: 5 shots, provider=fal, model=fal-ai/kling-video/v3/pro/text-to-video
+19:20:46 a-bright-glow: SKIP — already have out/03-which-one-is-brightest/a-bright-glow.mp4
+19:20:47 b-ferry: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+19:20:47 c-plane-vieques: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+19:20:47 d-fajardo-mangrove: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+19:20:47 e-san-juan-night: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+19:20:47 === result: {"a-bright-glow": "have", "b-ferry": "failed", "c-plane-vieques": "failed", "d-fajardo-mangrove": "failed", "e-san-juan-night": "failed"}  new paid tasks this run: 0

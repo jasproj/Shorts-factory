@@ -33,19 +33,23 @@ jobs:
         id: build
         run: |
           python3 render/render_final.py "${{ github.event.inputs.script_key }}" "${{ github.event.inputs.voice_label }}" out/shorts
-          echo "mp4=out/shorts/$(ls out/shorts | head -1)" >> "$GITHUB_OUTPUT"
+          MP4=$(ls out/shorts/*.mp4 | head -1)
+          echo "mp4=$MP4" >> "$GITHUB_OUTPUT"
           ls -l out/shorts/
       - name: Upload to YouTube
         env:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          UPLOAD_TITLE: "Can you swim in Puerto Rico's bio bay? #shorts"
+          UPLOAD_TAGS: "bio bay,puerto rico,vieques,fajardo,la parguera,bioluminescent,travel,travel tips,shorts"
+          PRIVACY: ${{ github.event.inputs.privacy }}
         run: |
+          DESC=$(printf '%s\n\n%s\n\n%s' \
+            "Real answer to a question we get all the time. The full guide, book a tour: https://wanderpuertorico.com" \
+            "Wander Tours - Real answers from your worldwide trip. New Shorts daily." \
+            "#biobay #puertorico #biobaypuertorico #vieques #fajardo #laparguera #travel #travelshorts")
           python3 upload/youtube.py "${{ steps.build.outputs.mp4 }}" \
-            --title "Can you swim in Puerto Rico's bio bay? #shorts" \
-            --description "Real answer to a question we get all the time. The full guide, book a tour: https://wanderpuertorico.com
-
-Wander Tours — Real answers from your worldwide trip. New Shorts daily.
-
-#biobay #puertorico #biobaypuertorico #vieques #fajardo #laparguera #travel #travelshorts" \
-            --tags "bio bay,puerto rico,vieques,fajardo,la parguera,bioluminescent,travel,travel tips,shorts" \
-            --privacy "${{ github.event.inputs.privacy }}"
+            --title "$UPLOAD_TITLE" \
+            --description "$DESC" \
+            --tags "$UPLOAD_TAGS" \
+            --privacy "$PRIVACY"

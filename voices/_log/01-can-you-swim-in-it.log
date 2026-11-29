@@ -21,3 +21,6 @@
 18:14:20 pron: created dict lAXdfMk88J5sRqDPZMV1 vpj5sMxitwpSj1FMihX9I (cached)
 18:14:20 01-can-you-swim-in-it / laura-upbeat: SKIP — already have out/voices/01-can-you-swim-in-it/laura-upbeat-04447487.mp3
 18:14:20 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+18:37:55 === 01-can-you-swim-in-it: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
+18:37:55 01-can-you-swim-in-it / laura-upbeat: SKIP — already have out/voices/01-can-you-swim-in-it/laura-upbeat-04447487.mp3
+18:37:55 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

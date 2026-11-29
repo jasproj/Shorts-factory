@@ -20,7 +20,7 @@ BASE = os.environ.get("KLING_BASE", "https://api-singapore.klingai.com")
 MODEL_PATH = "/text-to-video/kling-3.0"
 FAL_MODEL = os.environ.get("FAL_MODEL", "fal-ai/kling-video/v3/turbo/standard/text-to-video")
 FAL_QUEUE = "https://queue.fal.run/"
-MAX_CLIPS = int(os.environ.get("MAX_CLIPS", "6"))
+MAX_CLIPS = int(os.environ.get("MAX_CLIPS", "12"))
 POLL_EVERY, POLL_MAX = 15, 60 * 20
 LOG = None
 

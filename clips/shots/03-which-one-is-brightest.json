@@ -1,0 +1,11 @@
+{
+  "id": "03-which-one-is-brightest",
+  "style": "Shot on a phone at dusk or night, handheld, natural light, realistic, slightly grainy, no text, no captions, no logos.",
+  "shots": [
+    {"id": "a-bright-glow", "seconds": 5, "prompt": "Extreme close-up of dark lagoon water at night with a kayak paddle disturbing the surface, intensely bright blue-green bioluminescent sparkles exploding around the paddle, cinematic macro shot, slightly magical but realistic, no sky visible."},
+    {"id": "b-ferry", "seconds": 5, "prompt": "A small passenger and car ferry crossing calm Caribbean water in Puerto Rico at sunset, warm orange sky, a low tropical island on the horizon, seen from the ferry deck, wake behind."},
+    {"id": "c-plane-vieques", "seconds": 5, "prompt": "A small single-engine propeller plane coming in to land on a short tropical runway surrounded by palm trees on Vieques island, late afternoon light, blue sea in the distance."},
+    {"id": "d-fajardo-mangrove", "seconds": 5, "prompt": "Point of view from a kayak gliding down a narrow mangrove tunnel in Fajardo, Puerto Rico, at dusk, other kayakers ahead in silhouette, deep blue twilight sky overhead, calm dark water."},
+    {"id": "e-san-juan-night", "seconds": 5, "prompt": "Aerial wide shot of Old San Juan Puerto Rico at night, colonial buildings lit up warm yellow, the Atlantic ocean on one side, Caribbean sky deep blue, cinematic travel-film look."}
+  ]
+}

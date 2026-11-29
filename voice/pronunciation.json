@@ -1,0 +1,13 @@
+{
+  "name": "wander-tours-places",
+  "rules": [
+    {"type": "alias", "string_to_replace": "Parguera",   "alias": "par-GEH-rah"},
+    {"type": "alias", "string_to_replace": "Vieques",    "alias": "vee-EH-kayss"},
+    {"type": "alias", "string_to_replace": "Fajardo",    "alias": "fa-HAR-doh"},
+    {"type": "alias", "string_to_replace": "Ceiba",      "alias": "SAY-bah"},
+    {"type": "alias", "string_to_replace": "Lajas",      "alias": "LAH-hahs"},
+    {"type": "alias", "string_to_replace": "Laguna Grande", "alias": "la-GOO-na GRAHN-day"},
+    {"type": "alias", "string_to_replace": "dinoflagellates", "alias": "dye-no-FLA-juh-lits"},
+    {"type": "alias", "string_to_replace": "Puerto Rico",    "alias": "PWAIR-toh REE-koh"}
+  ]
+}

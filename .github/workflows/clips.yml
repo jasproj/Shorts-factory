@@ -27,6 +27,7 @@ jobs:
       - name: Generate
         env:
           FAL_KEY: ${{ secrets.FAL_KEY }}
+          MAX_CLIPS: "12"
           KLING_API_KEY: ${{ secrets.KLING_API_KEY }}
           KLING_ACCESS_KEY: ${{ secrets.KLING_ACCESS_KEY }}
           KLING_SECRET_KEY: ${{ secrets.KLING_SECRET_KEY }}

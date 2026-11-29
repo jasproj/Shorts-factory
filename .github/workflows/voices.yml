@@ -1,15 +1,13 @@
-name: Generate voice samples (ElevenLabs)
+name: Generate voices + SFX
 
 on:
   push:
     branches: [main]
-    paths: ["voice/tts.py", ".github/workflows/voices.yml"]
+    paths: ["voice/**", "scripts/batch-01.json", ".github/workflows/voices.yml"]
+  workflow_run:
+    workflows: ["Generate clips (Kling)"]
+    types: [completed]
   workflow_dispatch:
-    inputs:
-      script_key:
-        default: "01"
-      voices:
-        default: "FGY2WhTYpPnrIDTdsKH5,cgSgspJ2msm6clMCkdW9,9BWtsMINqrJLrRacOk9x"
 
 permissions:
   contents: write
@@ -17,31 +15,47 @@ permissions:
 concurrency: voices
 
 jobs:
-  tts:
+  tts-and-sfx:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Open the clips branch (shared output branch)
+      - name: Open clips branch (shared output)
         run: |
           git fetch origin clips:clips 2>/dev/null && git worktree add out clips || {
             git worktree add --detach out
             git -C out checkout --orphan clips
-            git -C out rm -rfq .
+            git -C out rm -rfq . || true
           }
-      - name: Generate
+      - name: Generate voice samples for every shot list
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
-          python3 voice/tts.py scripts/batch-01.json "${{ github.event.inputs.script_key || '01' }}" \
-            --voices "${{ github.event.inputs.voices || 'FGY2WhTYpPnrIDTdsKH5,cgSgspJ2msm6clMCkdW9,9BWtsMINqrJLrRacOk9x' }}" \
-            --out out/voices
-      - name: Save voices and log
+          rc=0
+          for f in clips/shots/*.json; do
+            key=$(basename "$f" .json | cut -d- -f1)
+            python3 voice/tts.py scripts/batch-01.json "$key" --voices "FGY2WhTYpPnrIDTdsKH5" --out out/voices || rc=$?
+          done
+          exit $rc
+      - name: Generate ambient beds for needed durations + whoosh
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          mkdir -p out/sfx
+          # One whoosh, reused
+          [ -f out/sfx/whoosh.mp3 ] || python3 voice/sfx.py whoosh out/sfx/whoosh.mp3 || true
+          # Per-voice-duration bed: round to nearest integer
+          for j in out/voices/*/laura-upbeat-*.json; do
+            [ -f "$j" ] || continue
+            dur=$(python3 -c "import json,sys; print(int(round(json.load(open(sys.argv[1]))['duration']+1)))" "$j")
+            [ -f "out/sfx/bed-${dur}.mp3" ] || python3 voice/sfx.py bed "$dur" "out/sfx/bed-${dur}.mp3" || true
+          done
+      - name: Push
         if: always()
         run: |
           cd out
           git config user.name "shorts-factory"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -qm "Voice samples run ${GITHUB_RUN_ID}"
+          git diff --cached --quiet || git commit -qm "voices+sfx run ${GITHUB_RUN_ID}"
           git push origin clips

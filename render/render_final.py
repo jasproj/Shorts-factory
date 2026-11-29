@@ -1,8 +1,15 @@
-"""End-to-end: script id + voice label -> finished Short MP4.
+"""End-to-end polished Short: script id + voice label -> finished Short MP4.
 
 Reads clips from <repo>/clips_out/<script_id>/*.mp4 and voice from
 <repo>/clips_out/voices/<script_id>/<voice_label>-*.mp3 (and matching .json timings).
-In CI the clips branch is checked out as 'clips_out/'.
+Also uses <repo>/clips_out/sfx/{bed-<secs>.mp3, whoosh.mp3} if present (optional).
+
+Polish applied here:
+- Animated per-word captions: each word pops in as spoken, previous words stay,
+  spoken word highlighted in brand glow colour, 3-word rolling window.
+- Color grade: unified warm highlights + cool shadows + slight saturation bump.
+- Dynamic clip trim so background matches voice length (min 1.8s/clip).
+- Sound design: subtle ambient bed under voice, soft whooshes at each clip cut.
 
   python3 render/render_final.py 01 laura-upbeat out/
 """
@@ -10,6 +17,92 @@ import glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render_short as RS
 from PIL import Image, ImageDraw, ImageFont
+
+W, H, FPS = 1080, 1920, 30
+FB = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
+FM = "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"
+GLOW = (90, 255, 220)     # highlight colour
+WHITE = (255, 255, 255)
+font = lambda p, sz: ImageFont.truetype(p, sz)
+
+WORDS_ON_SCREEN = 3   # rolling window of recent words
+WORD_FONT_PX = 110
+BUBBLE_TOP = 330
+
+
+def wrap_words(ws, max_chars):
+    lines, cur = [], ""
+    for w in ws:
+        if cur and len(cur) + 1 + len(w) > max_chars:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    return lines + ([cur] if cur else [])
+
+
+def draw_bubble(d, bubble_text):
+    lines = wrap_words(bubble_text.split(), 26)
+    x0, y0 = 90, BUBBLE_TOP
+    y1 = y0 + 124 + 62 * len(lines) + 30
+    d.rounded_rectangle((x0, y0, W - 90, y1), 36, fill=(255, 255, 255, 255))
+    d.ellipse((x0 + 34, y0 + 34, x0 + 94, y0 + 94), fill=(120, 150, 160, 255))
+    d.text((x0 + 116, y0 + 44), "Reply to a viewer", font=font(FM, 34), fill=(110, 110, 120, 255))
+    d.multiline_text((x0 + 40, y0 + 112), "\n".join(lines),
+                     font=font(FB, 50), fill=(20, 20, 25, 255), spacing=8)
+
+
+def is_highlight(word, highlights):
+    norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
+    w = norm(word)
+    for h in highlights:
+        parts = [norm(p) for p in h.split()]
+        if w and w in parts: return True
+    return False
+
+
+def word_card_png(word_states, current_idx, highlights, out):
+    """Render the caption frame for the word at current_idx.
+    word_states is the list of all spoken words in order. We show a rolling window
+    ending at the current word, with the current word highlighted."""
+    start = max(0, current_idx - WORDS_ON_SCREEN + 1)
+    visible = word_states[start:current_idx + 1]
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    f = font(FB, WORD_FONT_PX)
+    # Layout: single centered line of up to 3 words, wraps to a second line if too wide
+    sp = d.textlength(" ", font=f)
+    total = sum(d.textlength(w, font=f) for w in visible) + sp * (len(visible) - 1)
+    if total <= W - 100:
+        y = 1100
+        x = W // 2 - total / 2
+        for i, w in enumerate(visible):
+            absolute_idx = start + i
+            col = GLOW if (absolute_idx == current_idx or is_highlight(w, highlights)) else WHITE
+            d.text((x, y), w, font=f, fill=col + (255,), stroke_width=9, stroke_fill=(0, 0, 0, 255))
+            x += d.textlength(w, font=f) + sp
+    else:
+        # wrap to 2 lines when too wide (edge case for long words)
+        lines = wrap_words(visible, 14)
+        y = 1040
+        for line in lines:
+            ws = line.split()
+            tw = sum(d.textlength(w, font=f) for w in ws) + sp * (len(ws) - 1)
+            x = W // 2 - tw / 2
+            for w in ws:
+                absolute_idx = start + visible.index(w) if w in visible else current_idx
+                col = GLOW if (absolute_idx == current_idx or is_highlight(w, highlights)) else WHITE
+                d.text((x, y), w, font=f, fill=col + (255,), stroke_width=9, stroke_fill=(0, 0, 0, 255))
+                x += d.textlength(w, font=f) + sp
+            y += int(WORD_FONT_PX * 1.15)
+    lay.save(out)
+
+
+def bubble_png(script, out):
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    draw_bubble(d, script["bubble"])
+    lay.save(out)
+
 
 def main():
     if len(sys.argv) != 4: sys.exit("usage: render_final.py <key> <voice_label> <out_dir>")
@@ -22,7 +115,7 @@ def main():
     clips_root = os.path.join(repo, "clips_out")
     clip_dir = os.path.join(clips_root, s["id"])
     clips = sorted(glob.glob(os.path.join(clip_dir, "*.mp4")))
-    if not clips: sys.exit(f"[final] no clips under {clip_dir} — generate them first")
+    if not clips: sys.exit(f"[final] no clips under {clip_dir}")
     vdir = os.path.join(clips_root, "voices", s["id"])
     mp3 = next(iter(sorted(glob.glob(os.path.join(vdir, f"{voice_label}-*.mp3")))), None)
     tim = re.sub(r"\.mp3$", ".json", mp3) if mp3 else None
@@ -35,78 +128,120 @@ def main():
     LEAD = 0.3
     timings = json.load(open(tim))["words"]
     wt = [(w, round(a + LEAD, 3), round(b + LEAD, 3)) for w, a, b in timings]
-    cards = RS.chunks(wt)
-    total = wt[-1][2] + 0.6
+    audio_end = wt[-1][2]
+    total = audio_end + 0.6
 
-    W, H, FPS = 1080, 1920, 30
-    FB = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
-    FM = "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"
-    GLOW = (90, 255, 220)
-    font = lambda p, sz: ImageFont.truetype(p, sz)
-
-    def card_png(text, idx):
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        lines = RS.wrap(s["bubble"], 26); x0, y0 = 90, 330
-        y1 = y0 + 124 + 62 * len(lines) + 30
-        d.rounded_rectangle((x0, y0, W - 90, y1), 36, fill=(255, 255, 255, 255))
-        d.ellipse((x0 + 34, y0 + 34, x0 + 94, y0 + 94), fill=(120, 150, 160, 255))
-        d.text((x0 + 116, y0 + 44), "Reply to a viewer", font=font(FM, 34), fill=(110, 110, 120, 255))
-        d.multiline_text((x0 + 40, y0 + 112), "\n".join(lines), font=font(FB, 50), fill=(20, 20, 25, 255), spacing=8)
-        f = font(FB, 104); y = 1020
-        for ln in RS.wrap(text, 15):
-            ws = ln.split(); sp = d.textlength(" ", font=f)
-            x = W // 2 - (sum(d.textlength(w, font=f) for w in ws) + sp * (len(ws) - 1)) / 2
-            for w in ws:
-                col = GLOW if RS.is_hi(w, s["highlights"]) else (255, 255, 255)
-                d.text((x, y), w, font=f, fill=col + (255,), stroke_width=8, stroke_fill=(0, 0, 0, 255))
-                x += d.textlength(w, font=f) + sp
-            y += 122
-        p = os.path.join(out_dir, f".ov_{s['id']}_{idx:02d}.png"); lay.save(p); return p
-
-    seen = {}
-    ov_paths = []
-    for i, (_, _, text) in enumerate(cards):
-        if text not in seen: seen[text] = card_png(text, i)
-        ov_paths.append(seen[text])
-
-    n = len(clips)
-    # Trim each clip so the total matches the audio length (keeps bg in sync with the voice).
-    # Minimum 1.8s/clip for visual rhythm; if that forces > total, drop trailing clips.
+    # Trim clips to match voice length
     MIN_CLIP = 1.8
     max_clips = max(1, int(total // MIN_CLIP))
-    if max_clips < n:
-        clips = clips[:max_clips]; ov_paths_adj = ov_paths; n = max_clips
+    if max_clips < len(clips): clips = clips[:max_clips]
+    n = len(clips)
     per_clip = total / n
-    print(f"[final] {n} clips, {per_clip:.2f}s each (audio {total:.2f}s)", file=sys.stderr)
+    print(f"[final] {n} clips, {per_clip:.2f}s each (voice {total:.2f}s)", file=sys.stderr)
+
+    # Pre-render word overlays: one PNG per spoken word
+    ov = {}
+    cache_dir = os.path.join(out_dir, "_ov_cache")
+    os.makedirs(cache_dir, exist_ok=True)
+    words_only = [w for w, _, _ in wt]
+    for i, (w, a, b) in enumerate(wt):
+        p = os.path.join(cache_dir, f"{s['id']}_w_{i:03d}.png")
+        if not os.path.exists(p):
+            word_card_png(words_only, i, s["highlights"], p)
+        ov[i] = (p, a, b)
+    # Bubble as a static overlay (shown during first 60% of voice, then fades)
+    bubble_path = os.path.join(cache_dir, f"{s['id']}_bubble.png")
+    bubble_png(s, bubble_path)
+    bubble_end = min(audio_end * 0.6, 6.5)
+
+    # Optional SFX
+    sfx_dir = os.path.join(clips_root, "sfx")
+    bed_path = os.path.join(sfx_dir, f"bed-{int(round(total))}.mp3")
+    # Fallback: nearest bed <= total if exact length missing
+    if not os.path.exists(bed_path):
+        candidates = sorted(glob.glob(os.path.join(sfx_dir, "bed-*.mp3")))
+        bed_path = candidates[-1] if candidates else None
+    whoosh_path = os.path.join(sfx_dir, "whoosh.mp3")
+    whoosh_path = whoosh_path if os.path.exists(whoosh_path) else None
+
+    # Build ffmpeg command
     inputs = []
     for c in clips: inputs += ["-i", c]
-    inputs += ["-i", mp3]
-    for p in ov_paths: inputs += ["-loop", "1", "-i", p]
+    inputs += ["-i", mp3]                     # audio input index = n
+    inputs += ["-loop", "1", "-i", bubble_path]  # index n+1
+    for i in range(len(wt)):
+        inputs += ["-loop", "1", "-i", ov[i][0]]  # index n+2+i
+    bed_idx = None; whoosh_idx = None
+    if bed_path:
+        inputs += ["-i", bed_path]
+        bed_idx = n + 2 + len(wt)
+    if whoosh_path:
+        inputs += ["-stream_loop", "-1", "-i", whoosh_path]
+        whoosh_idx = (bed_idx + 1) if bed_idx is not None else (n + 2 + len(wt))
+
     fc = []
+    # Per-clip: scale + fps + trim + color grade
+    GRADE = "eq=contrast=1.06:saturation=1.12:brightness=0.01,colorbalance=rs=0.04:gs=0.00:bs=-0.04:rm=0.02:bm=-0.03:rh=0.06:bh=-0.05"
     for i in range(n):
-        fc.append(f"[{i}:v]scale=1080:1920,setsar=1,fps={FPS},trim=duration={per_clip:.3f},setpts=PTS-STARTPTS[v{i}]")
+        fc.append(f"[{i}:v]scale=1080:1920,setsar=1,fps={FPS},trim=duration={per_clip:.3f},setpts=PTS-STARTPTS,{GRADE}[v{i}]")
     fc.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[bg]")
+
+    # Chain overlays
     cur = "bg"
-    for i, (a, b, _) in enumerate(cards):
-        src = n + 1 + i
-        o = f"o{i}" if i < len(cards) - 1 else "vout"
-        fc.append(f"[{src}:v]setpts=PTS-STARTPTS[ov{i}]")
-        fc.append(f"[{cur}][ov{i}]overlay=enable='between(t,{a:.2f},{b:.2f})':x=0:y=0[{o}]")
-        cur = o
+    # Bubble overlay (fade out over 0.4s at bubble_end)
+    bidx = n + 1
+    fc.append(f"[{bidx}:v]setpts=PTS-STARTPTS,fade=t=out:st={bubble_end-0.4:.2f}:d=0.4:alpha=1[ov_bub]")
+    out_tag = "ob"
+    fc.append(f"[{cur}][ov_bub]overlay=enable='between(t,0,{bubble_end:.2f})':x=0:y=0[{out_tag}]")
+    cur = out_tag
+
+    for i, (p, a, b) in ov.items():
+        src = n + 2 + i
+        # Extend each word until the next word's start (or audio end for the last word)
+        end = ov[i + 1][1] if (i + 1) in ov else (audio_end + 0.3)
+        tag = f"w{i}" if i < len(wt) - 1 else "vout"
+        fc.append(f"[{src}:v]setpts=PTS-STARTPTS[ov_w{i}]")
+        fc.append(f"[{cur}][ov_w{i}]overlay=enable='between(t,{a:.3f},{end:.3f})':x=0:y=0[{tag}]")
+        cur = tag
+
+    # Audio mixing
+    audio_parts = []
+    audio_parts.append(f"[{n}:a]adelay={int(LEAD*1000)}:all=1,volume=1.0[voice]")
+    amap = ["[voice]"]
+    if bed_idx is not None:
+        audio_parts.append(f"[{bed_idx}:a]volume=0.12,atrim=duration={total:.2f},afade=t=out:st={total-0.6:.2f}:d=0.6[bed]")
+        amap.append("[bed]")
+    # Whoosh at each clip transition (every per_clip seconds, from clip 1 onward)
+    whoosh_tags = []
+    if whoosh_idx is not None:
+        for i in range(1, n):
+            t = per_clip * i
+            audio_parts.append(f"[{whoosh_idx}:a]atrim=duration=0.7,asetpts=PTS-STARTPTS,adelay={int(t*1000)}:all=1,volume=0.35[wh{i}]")
+            whoosh_tags.append(f"[wh{i}]")
+    # For whooshes we need multiple copies of the whoosh input — asplit
+    if whoosh_idx is not None and n > 1:
+        audio_parts = [f"[{whoosh_idx}:a]asplit={n-1}" + "".join(f"[wh_src_{k}]" for k in range(n-1))] + \
+                      [p for p in audio_parts if not p.startswith(f"[{whoosh_idx}:a]")]
+        for k in range(n-1):
+            i = k + 1; t = per_clip * i
+            audio_parts.append(f"[wh_src_{k}]atrim=duration=0.7,asetpts=PTS-STARTPTS,adelay={int(t*1000)}:all=1,volume=0.35[wh{i}]")
+    audio_parts.append(f"{''.join(amap + whoosh_tags)}amix=inputs={len(amap)+len(whoosh_tags)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+    fc += audio_parts
+
     cmd = ["ffmpeg", "-y", "-loglevel", "error"] + inputs + [
         "-filter_complex", ";".join(fc),
-        "-map", "[vout]", "-map", f"{n}:a",
+        "-map", "[vout]", "-map", "[a]",
         "-t", f"{total:.2f}",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
-        "-c:a", "aac", "-b:a", "160k", "-af", f"adelay={int(LEAD*1000)}:all=1,loudnorm=I=-14:TP=-1.5",
+        "-c:a", "aac", "-b:a", "160k",
         out_path,
     ]
     r = subprocess.run(cmd)
-    if r.returncode != 0: sys.exit(r.returncode)
-    for p in seen.values():
-        try: os.remove(p)
-        except Exception: pass
+    if r.returncode != 0:
+        print(" ".join(cmd[:20]) + " ...", file=sys.stderr)
+        sys.exit(r.returncode)
     print(out_path)
+
 
 if __name__ == "__main__":
     main()

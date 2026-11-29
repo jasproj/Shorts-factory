@@ -8,7 +8,7 @@ Spend guards: a matching (voice_id, text) file already present is skipped; MAX_T
 import argparse, base64, hashlib, json, os, sys, time, urllib.error, urllib.request
 
 BASE = "https://api.elevenlabs.io/v1"
-MODEL = os.environ.get("ELEVEN_MODEL", "eleven_turbo_v2_5")
+MODEL = os.environ.get("ELEVEN_MODEL", "eleven_multilingual_v2")
 MAX_TTS = int(os.environ.get("MAX_TTS", "10"))
 LOG = None
 

@@ -3,7 +3,7 @@
     "id": "01-can-you-swim-in-it",
     "title": "Can you swim in it?",
     "bubble": "wait can you actually swim in the glowing water??",
-    "vo": "Can you swim in the bio bay? In two of the three — no. Vieques and Fajardo are protected, kayak only. La Parguera, on the southwest coast, is the one where you can actually get in. Boat out, then you jump in.",
+    "vo": "Can you swim in the bio bay? In two of the three \u2014 no. Vieques and Fajardo are protected, kayak only. La Parguera, on the southwest coast, is the one where you can actually get in. Boat out, then you jump in.",
     "highlights": [
       "no",
       "Parguera",
@@ -21,11 +21,12 @@
     "id": "02-why-your-tour-got-cancelled",
     "title": "Why your tour got cancelled",
     "bubble": "our vieques bio bay tour got cancelled?? weather was perfect",
-    "vo": "Your Vieques tour didn't get cancelled for weather. It was the moon. Puerto Rico doesn't allow Mosquito Bay tours the day before, the day of, or the day after a full moon. Book your bio bay night around the moon first.",
+    "vo": "Your Vieques tour got cancelled? It wasn't the weather. It was the moon. Puerto Rico bans Mosquito Bay tours the three days around every full moon. So before you book a flight, check the moon. The darker the sky, the brighter the bay.",
     "highlights": [
       "moon",
-      "full moon",
-      "first"
+      "bans",
+      "darker",
+      "brighter"
     ],
     "facts": [
       "F08",
@@ -38,11 +39,12 @@
     "id": "03-which-one-is-brightest",
     "title": "Which one is brightest?",
     "bubble": "which bio bay is actually the brightest?",
-    "vo": "Brightest? Mosquito Bay on Vieques — it held the world record. But it's a ferry or a flight, and you're staying the night. Only have one night from San Juan? Laguna Grande in Fajardo, about an hour away.",
+    "vo": "Which bio bay is brightest? Mosquito Bay on Vieques. World record glow. But it's a ferry or a flight, and you're staying the night. Short on time? Laguna Grande in Fajardo. One hour from San Juan. Second best, still worth it.",
     "highlights": [
-      "Mosquito Bay",
-      "one night",
-      "Fajardo"
+      "Mosquito",
+      "World record",
+      "Fajardo",
+      "worth it"
     ],
     "facts": [
       "F01",
@@ -57,7 +59,7 @@
     "id": "04-full-moon-in-fajardo",
     "title": "Full moon in Fajardo?",
     "bubble": "is it even worth going on a full moon?",
-    "vo": "On a full moon? Vieques won't even run. Fajardo will — but they sell it as a moonlight tour, not a glow tour. The darker the night, the brighter the bay. If you want the glow, go near the new moon.",
+    "vo": "On a full moon? Vieques won't even run. Fajardo will \u2014 but they sell it as a moonlight tour, not a glow tour. The darker the night, the brighter the bay. If you want the glow, go near the new moon.",
     "highlights": [
       "Vieques won't",
       "moonlight",
@@ -75,7 +77,7 @@
     "id": "05-do-i-have-to-stay-in-vieques",
     "title": "Do I have to stay in Vieques?",
     "bubble": "can we do vieques bio bay as a day trip from san juan?",
-    "vo": "Day trip to the Vieques bio bay? Not really. Tours run after dark, and getting there is a ferry from Ceiba or a flight. Plan to stay the night. If you can't, Fajardo is the move — about an hour from San Juan.",
+    "vo": "Day trip to the Vieques bio bay? Not really. Tours run after dark, and getting there is a ferry from Ceiba or a flight. Plan to stay the night. If you can't, Fajardo is the move \u2014 about an hour from San Juan.",
     "highlights": [
       "Not really",
       "stay the night",
@@ -92,7 +94,7 @@
     "id": "06-is-it-worth-it",
     "title": "Is it worth it?",
     "bubble": "honestly is the bio bay worth it or overrated",
-    "vo": "Is it worth it? Yes — if you go in with the right expectations. It's not a solid neon pool. It's a blue-green flash every time the water moves. Nobody can promise the glow, so pick a dark night and it pays off.",
+    "vo": "Is it worth it? Yes \u2014 if you go in with the right expectations. It's not a solid neon pool. It's a blue-green flash every time the water moves. Nobody can promise the glow, so pick a dark night and it pays off.",
     "highlights": [
       "expectations",
       "blue-green",
@@ -111,7 +113,7 @@
     "id": "07-what-does-it-look-like",
     "title": "What does it look like?",
     "bubble": "what does the bio bay look like in real life?",
-    "vo": "What does it actually look like? Every time your paddle hits the water, it flashes blue-green. Your hand, a fish swimming by — anything that moves the water lights it up. It's tiny living organisms, and they glow when disturbed.",
+    "vo": "What does it actually look like? Every time your paddle hits the water, it flashes blue-green. Your hand, a fish swimming by \u2014 anything that moves the water lights it up. It's tiny living organisms, and they glow when disturbed.",
     "highlights": [
       "blue-green",
       "anything",
@@ -178,7 +180,7 @@
     "id": "11-did-the-hurricane-kill-it",
     "title": "Did the hurricane kill it?",
     "bubble": "is the vieques bio bay still glowing after the hurricane?",
-    "vo": "Is it still glowing? Yes. After Hurricane Maria in 2017, Mosquito Bay went dark for about seven months. Then it came back. These bays are fragile — rain and storms affect them — but it's glowing again.",
+    "vo": "Is it still glowing? Yes. After Hurricane Maria in 2017, Mosquito Bay went dark for about seven months. Then it came back. These bays are fragile \u2014 rain and storms affect them \u2014 but it's glowing again.",
     "highlights": [
       "Yes",
       "seven months",
@@ -195,7 +197,7 @@
     "id": "12-can-kids-do-it",
     "title": "Can kids do it?",
     "bubble": "can my kids do the bio bay kayak?",
-    "vo": "Can kids do it? Usually, yes — most Fajardo kayak tours start at age six, and they're built for beginners. Younger kids ride in the same kayak as an adult. Under six? Look at the La Parguera boat tours instead.",
+    "vo": "Can kids do it? Usually, yes \u2014 most Fajardo kayak tours start at age six, and they're built for beginners. Younger kids ride in the same kayak as an adult. Under six? Look at the La Parguera boat tours instead.",
     "highlights": [
       "six",
       "beginners",

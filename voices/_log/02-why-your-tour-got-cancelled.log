@@ -2,3 +2,7 @@
 17:36:56 pron: CREATE FAILED http=401 body={"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission pronunciation_dictionaries_write to execute this operation.","status":"missing_permissions","request_id":"ad39b3cc5528a0c3b81a5936fff76980"}} — continuing without
 17:36:58 02-why-your-tour-got-cancelled / laura-upbeat: saved 232KB, 43 words, 14.81s
 17:36:58 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+17:44:22 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_multilingual_v2, len(vo)=43w
+17:44:22 pron: CREATE FAILED http=401 body={"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission pronunciation_dictionaries_write to execute this operation.","status":"missing_permissions","request_id":"7580baf4af0a7138ea21ccf4c1361526"}} — continuing without
+17:44:22 02-why-your-tour-got-cancelled / laura-upbeat: SKIP — already have out/voices/02-why-your-tour-got-cancelled/laura-upbeat-85acbc14.mp3
+17:44:22 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

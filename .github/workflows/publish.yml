@@ -97,4 +97,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -qm "upload markers ${GITHUB_RUN_ID}"
-          [ "$any" = 1 ] && git push origin uploaded || true
+          if [ "$any" = 1 ]; then
+            for i in 1 2 3 4 5; do
+              if git push origin uploaded; then break; fi
+              git fetch origin uploaded
+              git rebase origin/uploaded || { git rebase --abort; git reset --hard origin/uploaded; git add -A; git commit -qm "upload markers ${GITHUB_RUN_ID} (rebased)"; }
+            done
+          fi

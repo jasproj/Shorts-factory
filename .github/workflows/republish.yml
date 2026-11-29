@@ -1,0 +1,48 @@
+name: Republish — delete + re-render + re-upload one Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      script_key:
+        default: "01"
+
+permissions:
+  contents: write
+
+concurrency: publish
+
+jobs:
+  republish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
+          pip install --quiet --break-system-packages pillow numpy
+      - name: Fetch uploaded markers branch
+        run: |
+          git fetch origin uploaded:uploaded
+          git worktree add uploaded_markers uploaded
+      - name: Find video id from marker, delete from YouTube, drop marker
+        env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          key="${{ github.event.inputs.script_key }}"
+          marker=$(ls uploaded_markers/${key}-*.txt | head -1)
+          [ -z "$marker" ] && { echo "no marker for $key"; exit 0; }
+          vid=$(grep -oE 'shorts/[A-Za-z0-9_-]+' "$marker" | head -1 | cut -d/ -f2)
+          echo "marker: $marker  video id: $vid"
+          python3 upload/delete_video.py "$vid" || true
+          rm "$marker"
+          cd uploaded_markers
+          git config user.name "shorts-factory"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "republish ${key}: drop marker"
+          for i in 1 2 3 4 5; do
+            git push origin uploaded && break
+            git fetch origin uploaded; git rebase origin/uploaded || { git rebase --abort; git reset --hard origin/uploaded; git add -A; git commit -qm "republish ${key}: drop marker (rebased)"; }
+          done

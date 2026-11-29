@@ -9,3 +9,7 @@
 16:59:12 01-can-you-swim-in-it / jessica-expressive: SKIP — already have out/voices/01-can-you-swim-in-it/jessica-expressive-07c3db20.mp3
 16:59:12 01-can-you-swim-in-it / aria-expressive: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "0e0836e592e0513e7080902894e70fb8"}}
 16:59:12 === result: {"FGY2WhTYpPnrIDTdsKH5": "have", "cgSgspJ2msm6clMCkdW9": "have", "9BWtsMINqrJLrRacOk9x": "failed"}  new TTS calls this run: 0
+17:36:52 === 01-can-you-swim-in-it: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
+17:36:52 pron: CREATE FAILED http=401 body={"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission pronunciation_dictionaries_write to execute this operation.","status":"missing_permissions","request_id":"2a0040939a4450c13195ee3b463a65de"}} — continuing without
+17:36:53 01-can-you-swim-in-it / laura-upbeat: saved 196KB, 42 words, 12.54s
+17:36:53 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1

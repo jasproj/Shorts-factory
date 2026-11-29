@@ -1,0 +1,4 @@
+17:36:58 === 03-which-one-is-brightest: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
+17:36:58 pron: CREATE FAILED http=401 body={"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission pronunciation_dictionaries_write to execute this operation.","status":"missing_permissions","request_id":"42dc18971892a9a5b42e7c0c1a148a6d"}} — continuing without
+17:36:59 03-which-one-is-brightest / laura-upbeat: saved 229KB, 41 words, 14.58s
+17:36:59 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1

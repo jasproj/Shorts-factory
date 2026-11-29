@@ -1,3 +1,4 @@
+# rev 1 — retrigger
 """End-to-end polished Short: script id + voice label -> finished Short MP4.
 
 Reads clips from <repo>/clips_out/<script_id>/*.mp4 and voice from

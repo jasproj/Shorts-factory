@@ -1,4 +1,5 @@
 # rev 2 — retrigger with fixed push
+# rev 3 — re-kick chain
 """Clip generator — turns a shot list into vertical video clips with the Kling API.
 
   python3 clips/kling.py clips/shots/01-can-you-swim-in-it.json --out out/

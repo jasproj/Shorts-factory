@@ -8,7 +8,7 @@ on:
       voice_label:
         default: "laura-upbeat"
       privacy:
-        default: "unlisted"
+        default: "public"
         type: choice
         options: [unlisted, public, private]
 

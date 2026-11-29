@@ -1,0 +1,16 @@
+name: YouTube one-time auth
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  auth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run auth helper
+        env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          AUTH_CODE: ${{ secrets.AUTH_CODE }}
+        run: python3 upload/auth.py

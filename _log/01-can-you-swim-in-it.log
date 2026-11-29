@@ -18,3 +18,10 @@
 17:50:13 e-swim: request 01a21e21-1136-7080-8f48-db802c4ba672 queued
 17:53:16 e-swim: saved out/01-can-you-swim-in-it/e-swim.mp4 (3176 KB, 183s)
 17:53:16 === result: {"a-paddle": "new", "b-mangrove": "new", "c-hand": "new", "d-boat": "new", "e-swim": "new"}  new paid tasks this run: 5
+17:00:23 === 01-can-you-swim-in-it: 5 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:00:23 a-paddle: SKIP — already have out/01-can-you-swim-in-it/a-paddle.mp4
+17:00:23 b-mangrove: SKIP — already have out/01-can-you-swim-in-it/b-mangrove.mp4
+17:00:23 c-hand: SKIP — already have out/01-can-you-swim-in-it/c-hand.mp4
+17:00:23 d-boat: SKIP — already have out/01-can-you-swim-in-it/d-boat.mp4
+17:00:23 e-swim: SKIP — already have out/01-can-you-swim-in-it/e-swim.mp4
+17:00:23 === result: {"a-paddle": "have", "b-mangrove": "have", "c-hand": "have", "d-boat": "have", "e-swim": "have"}  new paid tasks this run: 0

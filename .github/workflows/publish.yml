@@ -59,9 +59,11 @@ jobs:
               echo "skip $sid (uploaded: $(cat "$marker"))"
               continue
             fi
-            # clips present?
-            if ! ls clips_out/"$sid"/*.mp4 >/dev/null 2>&1; then
-              echo "skip $sid (no clips yet)"
+            # all expected clips present?
+            expected=$(python3 -c "import json,sys; print(len(json.load(open(sys.argv[1]))['shots']))" "$shots")
+            actual=$(ls clips_out/"$sid"/*.mp4 2>/dev/null | wc -l)
+            if [ "$actual" -lt "$expected" ]; then
+              echo "skip $sid ($actual/$expected clips ready)"
               continue
             fi
             # voice present?

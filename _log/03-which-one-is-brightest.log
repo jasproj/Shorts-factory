@@ -10,3 +10,11 @@
 17:13:08 e-san-juan-night: request 01a2284b-d7fa-7310-be4a-717a11c1ba64 queued
 17:14:40 e-san-juan-night: saved out/03-which-one-is-brightest/e-san-juan-night.mp4 (7821 KB, 91s)
 17:14:40 === result: {"a-bright-glow": "new", "b-ferry": "new", "c-plane-vieques": "new", "d-fajardo-mangrove": "new", "e-san-juan-night": "new"}  new paid tasks this run: 5
+18:33:46 === 03-which-one-is-brightest: 5 shots, provider=fal, model=fal-ai/kling-video/v3/pro/text-to-video
+18:33:46 a-bright-glow: request 01a22895-aa2d-7101-8247-d1a376c68340 queued
+18:37:35 a-bright-glow: saved out/03-which-one-is-brightest/a-bright-glow.mp4 (5553 KB, 229s)
+18:37:36 b-ferry: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:37:36 c-plane-vieques: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:37:36 d-fajardo-mangrove: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:37:36 e-san-juan-night: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:37:36 === result: {"a-bright-glow": "new", "b-ferry": "failed", "c-plane-vieques": "failed", "d-fajardo-mangrove": "failed", "e-san-juan-night": "failed"}  new paid tasks this run: 1

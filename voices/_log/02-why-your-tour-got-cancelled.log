@@ -6,3 +6,6 @@
 17:44:22 pron: CREATE FAILED http=401 body={"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission pronunciation_dictionaries_write to execute this operation.","status":"missing_permissions","request_id":"7580baf4af0a7138ea21ccf4c1361526"}} — continuing without
 17:44:22 02-why-your-tour-got-cancelled / laura-upbeat: SKIP — already have out/voices/02-why-your-tour-got-cancelled/laura-upbeat-85acbc14.mp3
 17:44:22 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+18:14:20 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_multilingual_v2, len(vo)=43w
+18:14:20 02-why-your-tour-got-cancelled / laura-upbeat: SKIP — already have out/voices/02-why-your-tour-got-cancelled/laura-upbeat-85acbc14.mp3
+18:14:20 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

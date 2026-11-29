@@ -1,0 +1,11 @@
+{
+  "id": "02-why-your-tour-got-cancelled",
+  "style": "Shot on a phone at night or dusk, handheld, natural light, realistic, slightly grainy, no text, no captions, no logos.",
+  "shots": [
+    {"id": "a-full-moon", "seconds": 5, "prompt": "A huge bright full moon rising over a calm tropical bay in Puerto Rico, palm tree silhouettes on the horizon, water glittering in the moonlight, deep blue night sky, cinematic wide shot."},
+    {"id": "b-empty-dock", "seconds": 5, "prompt": "An empty wooden boat dock at a quiet mangrove bay on Vieques island at night, a single hanging lantern, no boats, no people, still water, deep twilight sky, melancholic mood."},
+    {"id": "c-moon-cycle", "seconds": 5, "prompt": "A night sky time-lapse showing the moon rising over mangrove trees in a Caribbean bay, stars moving faintly, deep blue to black sky, calm water reflection below."},
+    {"id": "d-dark-glow", "seconds": 5, "prompt": "Pitch-dark night on a mangrove bay in Puerto Rico, no moon in the sky, a kayak paddle disturbing the water, bright blue-green bioluminescent sparkles exploding around the paddle, cinematic close-up."},
+    {"id": "e-calendar", "seconds": 5, "prompt": "Point-of-view shot of a hand holding a phone with a plain calendar app visible, moon phase icons visible on the dates, soft warm lamp light, wooden table surface, evening indoor setting."}
+  ]
+}

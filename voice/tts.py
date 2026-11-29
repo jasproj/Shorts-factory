@@ -27,6 +27,39 @@ def log(m):
     if LOG: LOG.write(line + "\n"); LOG.flush()
 
 
+def ensure_pron_dict(out_dir, log):
+    import time
+    cache = os.path.join(out_dir, "_pron.json")
+    if os.path.exists(cache):
+        return json.load(open(cache))
+    rules_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voice", "pronunciation.json")
+    if not os.path.exists(rules_path):
+        log("pron: no voice/pronunciation.json — skipping"); return None
+    rules = json.load(open(rules_path))
+    key = os.environ["ELEVENLABS_API_KEY"].strip()
+    req = urllib.request.Request(
+        f"{BASE}/pronunciation-dictionaries/add-from-rules",
+        method="POST",
+        data=json.dumps(rules).encode(),
+        headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.loads(r.read().decode("utf-8","replace"))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8","replace")
+        log(f"pron: CREATE FAILED http={e.code} body={body[:300]} — continuing without")
+        return None
+    loc = {"pronunciation_dictionary_id": d.get("id"), "version_id": d.get("version_id") or d.get("latest_version_id")}
+    if not loc["pronunciation_dictionary_id"] or not loc["version_id"]:
+        log(f"pron: response missing ids: {d} — continuing without")
+        return None
+    os.makedirs(os.path.dirname(cache), exist_ok=True)
+    json.dump(loc, open(cache,"w"), indent=1)
+    log(f"pron: created dict {loc['pronunciation_dictionary_id']} v{loc['version_id']} (cached)")
+    return loc
+
+
 def call(path, body, voice_id):
     key = os.environ["ELEVENLABS_API_KEY"].strip()
     req = urllib.request.Request(
@@ -68,10 +101,13 @@ def make(script, voice_id, out_dir):
         return "have"
     if make.spent >= MAX_TTS:
         log(f"{script['id']} / {label}: NOT STARTED — MAX_TTS={MAX_TTS} reached this run"); return "capped"
+    req_body = {"text": script["vo"], "model_id": MODEL,
+                "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.35, "use_speaker_boost": True}}
+    if make.pron:
+        req_body["pronunciation_dictionary_locators"] = [make.pron]
     code, resp = call(
         f"/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128",
-        {"text": script["vo"], "model_id": MODEL,
-         "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.35, "use_speaker_boost": True}},
+        req_body,
         voice_id,
     )
     if code != 200 or "audio_base64" not in resp:
@@ -89,6 +125,7 @@ def make(script, voice_id, out_dir):
 
 
 make.spent = 0
+make.pron = None
 
 
 def main():
@@ -107,6 +144,7 @@ def main():
     log(f"=== {s['id']}: {len(a.voices.split(','))} voices, model={MODEL}, len(vo)={len(s['vo'].split())}w")
     if not os.environ.get("ELEVENLABS_API_KEY", "").strip():
         log("NO KEY — set ELEVENLABS_API_KEY as a repo secret."); sys.exit(2)
+    make.pron = ensure_pron_dict(a.out, log)
     results = {vid: make(s, vid, a.out) for vid in a.voices.split(",")}
     log(f"=== result: {json.dumps(results)}  new TTS calls this run: {make.spent}")
     sys.exit(0 if all(v in ("new", "have") for v in results.values()) else 1)

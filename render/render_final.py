@@ -70,13 +70,21 @@ def main():
         ov_paths.append(seen[text])
 
     n = len(clips)
+    # Trim each clip so the total matches the audio length (keeps bg in sync with the voice).
+    # Minimum 1.8s/clip for visual rhythm; if that forces > total, drop trailing clips.
+    MIN_CLIP = 1.8
+    max_clips = max(1, int(total // MIN_CLIP))
+    if max_clips < n:
+        clips = clips[:max_clips]; ov_paths_adj = ov_paths; n = max_clips
+    per_clip = total / n
+    print(f"[final] {n} clips, {per_clip:.2f}s each (audio {total:.2f}s)", file=sys.stderr)
     inputs = []
     for c in clips: inputs += ["-i", c]
     inputs += ["-i", mp3]
     for p in ov_paths: inputs += ["-loop", "1", "-i", p]
     fc = []
     for i in range(n):
-        fc.append(f"[{i}:v]scale=1080:1920,setsar=1,fps={FPS},trim=duration=5,setpts=PTS-STARTPTS[v{i}]")
+        fc.append(f"[{i}:v]scale=1080:1920,setsar=1,fps={FPS},trim=duration={per_clip:.3f},setpts=PTS-STARTPTS[v{i}]")
     fc.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[bg]")
     cur = "bg"
     for i, (a, b, _) in enumerate(cards):

@@ -43,11 +43,15 @@ jobs:
           UPLOAD_TITLE: "Can you swim in Puerto Rico's bio bay? #shorts"
           UPLOAD_TAGS: "bio bay,puerto rico,vieques,fajardo,la parguera,bioluminescent,travel,travel tips,shorts"
           PRIVACY: ${{ github.event.inputs.privacy }}
+          SCRIPT_KEY: ${{ github.event.inputs.script_key }}
         run: |
+          # Deterministic hashtag mix per (script_id, day) — avoids YouTube duplicate-description penalty
+          SID=$(basename "${{ steps.build.outputs.mp4 }}" .mp4)
+          HASHTAGS=$(python3 upload/hashtags.py "$SID")
           DESC=$(printf '%s\n\n%s\n\n%s' \
             "Real answer to a question we get all the time. The full guide, book a tour: https://wanderpuertorico.com" \
             "Wander Tours - Real answers from your worldwide trip. New Shorts daily." \
-            "#biobay #puertorico #biobaypuertorico #vieques #fajardo #laparguera #travel #travelshorts")
+            "$HASHTAGS")
           python3 upload/youtube.py "${{ steps.build.outputs.mp4 }}" \
             --title "$UPLOAD_TITLE" \
             --description "$DESC" \

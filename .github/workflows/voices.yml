@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency: voices
 
@@ -69,3 +70,9 @@ jobs:
             git fetch origin clips
             git rebase origin/clips || { git rebase --abort; git reset --hard origin/clips; git add -A; git commit -qm "voices+sfx run ${GITHUB_RUN_ID} (rebased)"; }
           done
+      # workflow_run chains drop silently; GITHUB_TOKEN dispatches are allowed, so kick publish directly
+      - name: Kick publish
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --repo "${{ github.repository }}" --ref main

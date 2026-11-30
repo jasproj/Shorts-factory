@@ -8,3 +8,9 @@
 11:23:30 d-calendar-plan: request 01a22c32-1867-7dd1-852d-dbc6756f94a9 queued
 11:25:01 d-calendar-plan: saved out/04-moon-phase-rule/d-calendar-plan.mp4 (2525 KB, 91s)
 11:25:01 === result: {"a-crescent-moon": "new", "b-full-moon": "new", "c-glow-bright": "new", "d-calendar-plan": "new"}  new paid tasks this run: 4
+14:03:02 === 04-moon-phase-rule: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:03:02 a-crescent-moon: SKIP — already have out/04-moon-phase-rule/a-crescent-moon.mp4
+14:03:02 b-full-moon: SKIP — already have out/04-moon-phase-rule/b-full-moon.mp4
+14:03:02 c-glow-bright: SKIP — already have out/04-moon-phase-rule/c-glow-bright.mp4
+14:03:02 d-calendar-plan: SKIP — already have out/04-moon-phase-rule/d-calendar-plan.mp4
+14:03:02 === result: {"a-crescent-moon": "have", "b-full-moon": "have", "c-glow-bright": "have", "d-calendar-plan": "have"}  new paid tasks this run: 0

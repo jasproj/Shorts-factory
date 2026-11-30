@@ -1,0 +1,10 @@
+14:03:04 === 13-rain-weather: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:03:04 a-rain-mangrove: request 01a22cc4-2eff-75b3-936f-181615482af9 queued
+14:04:51 a-rain-mangrove: saved out/13-rain-weather/a-rain-mangrove.mp4 (2830 KB, 106s)
+14:04:51 b-glow-rain: request 01a22cc5-d02a-7340-ba97-6606e61e3eb1 queued
+14:05:37 b-glow-rain: saved out/13-rain-weather/b-glow-rain.mp4 (3014 KB, 46s)
+14:05:37 c-storm-cancel: request 01a22cc6-85a8-7fa2-a493-f8fb18604032 queued
+14:07:09 c-storm-cancel: saved out/13-rain-weather/c-storm-cancel.mp4 (2622 KB, 91s)
+14:07:09 d-dark-clear: request 01a22cc7-eb19-7e30-8ed4-ec27d28f91e2 queued
+14:09:11 d-dark-clear: saved out/13-rain-weather/d-dark-clear.mp4 (3499 KB, 122s)
+14:09:11 === result: {"a-rain-mangrove": "new", "b-glow-rain": "new", "c-storm-cancel": "new", "d-dark-clear": "new"}  new paid tasks this run: 4

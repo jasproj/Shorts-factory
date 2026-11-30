@@ -6,3 +6,10 @@
 12:17:43 c-swimmer-glow: request 01a22c63-bd3d-7111-97b0-aec11f4c7acd queued
 12:18:59 c-swimmer-glow: saved out/12-swim-only-one/c-swimmer-glow.mp4 (2732 KB, 75s)
 12:18:59 d-kayak-ban: request 01a22c64-e642-76d3-9038-b0f610f92ca9 queued
+14:03:03 === 12-swim-only-one: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:03:03 a-boat-sw: SKIP — already have out/12-swim-only-one/a-boat-sw.mp4
+14:03:03 b-anchor-drop: SKIP — already have out/12-swim-only-one/b-anchor-drop.mp4
+14:03:03 c-swimmer-glow: SKIP — already have out/12-swim-only-one/c-swimmer-glow.mp4
+14:03:03 d-kayak-ban: resuming request 01a22c64-e642-76d3-9038-b0f610f92ca9
+14:03:04 d-kayak-ban: saved out/12-swim-only-one/d-kayak-ban.mp4 (4182 KB, 1s)
+14:03:04 === result: {"a-boat-sw": "have", "b-anchor-drop": "have", "c-swimmer-glow": "have", "d-kayak-ban": "new"}  new paid tasks this run: 0

@@ -1,0 +1,26 @@
+{
+  "style": "Bright Caribbean travel, energetic boat footage",
+  "shots": [
+    {
+      "id": "a-a-0",
+      "seconds": 4,
+      "prompt": "A 36-foot power boat speeding across bright blue Caribbean water, white wake, sunny day."
+    },
+    {
+      "id": "b-group-1",
+      "seconds": 4,
+      "prompt": "Group of friends on a shaded open boat deck pointing at dolphins in the water."
+    },
+    {
+      "id": "c-crystal-2",
+      "seconds": 4,
+      "prompt": "Crystal clear turquoise cove with white sand beach on a small Caribbean island seen from a boat bow."
+    },
+    {
+      "id": "d-people-3",
+      "seconds": 4,
+      "prompt": "People jumping off a boat into turquoise water, splashes, laughter, sunny."
+    }
+  ],
+  "id": "16-culebra-private-boat"
+}

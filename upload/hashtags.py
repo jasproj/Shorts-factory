@@ -19,7 +19,24 @@ POOL = [
 ]
 
 
+GENERIC_POOL = [
+    "#puertoricotravel", "#prtravel", "#visitpuertorico", "#islandlife", "#caribbean",
+    "#caribbeantravel", "#traveltips", "#bucketlist", "#shortsfeed", "#explorepage",
+    "#fajardo", "#sanjuan", "#travelshorts", "#vacationideas", "#thingstodo",
+]
+
+
 def pick(script_id, day_iso):
+    # tour Shorts declare their own anchors in scripts/batch-01.json "hashtags"
+    try:
+        import json, os
+        here = os.path.dirname(os.path.abspath(__file__))
+        s = [x for x in json.load(open(os.path.join(here, "..", "scripts", "batch-01.json"))) if x["id"] == script_id][0]
+        if s.get("hashtags"):
+            global ANCHORS, POOL
+            ANCHORS, POOL = s["hashtags"][:3], GENERIC_POOL
+    except Exception:
+        pass
     seed = hashlib.sha256(f"{script_id}|{day_iso}".encode()).digest()
     # Deterministic in-place shuffle of POOL using bytes of seed
     pool = POOL.copy(); n = len(pool)

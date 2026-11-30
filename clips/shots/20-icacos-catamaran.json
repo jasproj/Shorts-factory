@@ -1,0 +1,26 @@
+{
+  "style": "Bright Caribbean daylight, relaxed sailing",
+  "shots": [
+    {
+      "id": "a-sailing-0",
+      "seconds": 4,
+      "prompt": "Sailing catamaran with white sails gliding toward a small sandy island with turquoise shallows."
+    },
+    {
+      "id": "b-guests-1",
+      "seconds": 4,
+      "prompt": "Guests snorkeling in very clear shallow turquoise water near a sandbar."
+    },
+    {
+      "id": "c-deli-2",
+      "seconds": 4,
+      "prompt": "Deli buffet with sandwiches, salads and fruit trays laid out on a boat table, sea behind."
+    },
+    {
+      "id": "d-people-3",
+      "seconds": 4,
+      "prompt": "People relaxing on a white sand beach of a small cay, catamaran anchored offshore."
+    }
+  ],
+  "id": "20-icacos-catamaran"
+}

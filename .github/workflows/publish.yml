@@ -6,12 +6,12 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["render/render_final.py", ".github/workflows/publish.yml"]
+    paths: ["render/render_final.py", ".github/workflows/publish.yml", "scripts/queue.txt"]
   schedule:
-    # 9:07a, 1:07p, 6:07p EST — one Short per slot
-    - cron: "7 14 * * *"
-    - cron: "7 18 * * *"
-    - cron: "7 23 * * *"
+    # 15 min after each release slot (9a/1p/6p EST): post the booking comment on the Short that just went live
+    - cron: "15 14 * * *"
+    - cron: "15 18 * * *"
+    - cron: "15 23 * * *"
   workflow_dispatch:
     inputs:
       privacy:
@@ -27,7 +27,7 @@ concurrency: publish
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Install deps
@@ -52,77 +52,53 @@ jobs:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           PRIVACY: ${{ github.event.inputs.privacy || 'public' }}
-          PER_RUN: ${{ github.event_name == 'schedule' && '1' || '99' }}
         run: |
           mkdir -p out/shorts
           any=0
-          DAILY_CAP=${DAILY_CAP:-3}
-          # count by Eastern-time day (matches YouTube Studio), not UTC
-          uploaded_today=$(python3 -c "
-          import glob,datetime as d,zoneinfo as z
-          ny=z.ZoneInfo('America/New_York'); today=d.datetime.now(ny).date(); n=0
-          for f in glob.glob('uploaded_markers/*.txt'):
-              ts=open(f).read().split()[0]
-              try: n+=d.datetime.fromisoformat(ts.replace('Z','+00:00')).astimezone(ny).date()==today
-              except Exception: pass
-          print(n)")
-          echo "Daily cap: $DAILY_CAP, uploaded today so far: $uploaded_today, per-run: $PER_RUN"
-          uploaded_run=0
-          for shots in clips/shots/*.json; do
-            sid=$(basename "$shots" .json)
+          sval() { python3 -c "import json,sys; s=[x for x in json.load(open('scripts/batch-01.json')) if x['id']==sys.argv[1]]; print(s[0].get(sys.argv[2],'') if s else '')" "$1" "$2"; }
+          book_url() { u=$(sval "$1" book_url); [ -n "$u" ] && echo "$u" || echo "https://wanderpuertorico.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=$1"; }
+          comment_for() { c=$(sval "$1" comment); u=$(book_url "$1"); [ -n "$c" ] && echo "${c//\{url\}/$u}" || echo "👉 Book your bio bay tour here: $u  —  real answers to real traveler questions, new Shorts daily."; }
+
+          # 1) Shorts whose scheduled time has passed: post the booking comment now (comments can't go on private videos)
+          python3 upload/slots.py due uploaded_markers | while read -r mk vid; do
+            sid=$(basename "$mk" .txt)
+            if python3 upload/pin_comment.py "$vid" "$(comment_for "$sid")"; then
+              sed -i 's/$/ commented/' "$mk"; echo "commented $sid ($vid)"
+            fi
+          done
+          any=1
+
+          # 2) Render + schedule every ready Short that has no marker, in queue order
+          order=$( (cat scripts/queue.txt 2>/dev/null; ls clips/shots/*.json | xargs -n1 basename | sed 's/\.json$//') | awk 'NF && !seen[$0]++')
+          for sid in $order; do
+            shots="clips/shots/${sid}.json"; [ -f "$shots" ] || continue
             key=$(echo "$sid" | cut -d- -f1)
             marker="uploaded_markers/${sid}.txt"
-            # already uploaded?
-            if [ -f "$marker" ]; then
-              echo "skip $sid (uploaded: $(cat "$marker"))"
-              continue
-            fi
-            if [ "$uploaded_run" -ge "$PER_RUN" ]; then
-              echo "skip $sid (per-run limit $PER_RUN hit)"
-              continue
-            fi
-            if [ "$uploaded_today" -ge "$DAILY_CAP" ]; then
-              echo "skip $sid (daily cap $DAILY_CAP hit)"
-              continue
-            fi
-            # all expected clips present?
+            if [ -f "$marker" ]; then echo "skip $sid ($(cat "$marker"))"; continue; fi
             expected=$(python3 -c "import json,sys; print(len(json.load(open(sys.argv[1]))['shots']))" "$shots")
             actual=$(ls clips_out/"$sid"/*.mp4 2>/dev/null | wc -l)
-            if [ "$actual" -lt "$expected" ]; then
-              echo "skip $sid ($actual/$expected clips ready)"
-              continue
-            fi
-            # voice present?
-            if ! ls clips_out/voices/"$sid"/serena-intimate-*.mp3 >/dev/null 2>&1; then
-              echo "skip $sid (no voice yet)"
-              continue
-            fi
-            echo "=== building $sid ==="
-            BOOK_URL="https://wanderpuertorico.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=${sid}"
+            if [ "$actual" -lt "$expected" ]; then echo "skip $sid ($actual/$expected clips ready)"; echo "holding the queue at $sid so release order stays as planned"; break; fi
+            if ! ls clips_out/voices/"$sid"/serena-intimate-*.mp3 >/dev/null 2>&1; then echo "skip $sid (no voice yet)"; echo "holding the queue at $sid so release order stays as planned"; break; fi
+            slot=$(python3 upload/slots.py next uploaded_markers)
+            echo "=== building $sid for $slot ==="
+            BOOK_URL=$(book_url "$sid")
             python3 render/render_final.py "$key" "serena-intimate" out/shorts
             mp4="out/shorts/${sid}.mp4"
-            ls -l "$mp4"
-            # Title/description per script — pull bubble+vo hook into title
             title=$(python3 -c "import json,sys; q=json.load(open('scripts/batch-01.json')); s=[x for x in q if x['id']==sys.argv[1]][0]; vo=s['vo']; first=vo.split('.')[0]; print(first[:90] + ' #shorts')" "$sid")
             HASHTAGS=$(python3 upload/hashtags.py "$sid")
             DESC=$(printf '%s\n\n%s\n\n%s' \
-              "Real answer to a question we get all the time. The full guide, book a tour: ${BOOK_URL}" \
+              "Real answer to a question we get all the time. Check availability: ${BOOK_URL}" \
               "Wander Tours - Real answers from your worldwide trip. New Shorts daily." \
               "$HASHTAGS")
             python3 upload/youtube.py "$mp4" \
               --title "$title" \
               --description "$DESC" \
-              --tags "bio bay,puerto rico,vieques,fajardo,la parguera,bioluminescent,travel,travel tips,shorts" \
-              --privacy "$PRIVACY" | tee upload.log
+              --tags "$(python3 -c "import json,sys; s=[x for x in json.load(open('scripts/batch-01.json')) if x['id']==sys.argv[1]][0]; print(','.join(h.lstrip('#') for h in s.get('hashtags',[])) + ',puerto rico,travel,travel tips,shorts' if s.get('hashtags') else 'bio bay,puerto rico,vieques,fajardo,la parguera,bioluminescent,travel,travel tips,shorts')" "$sid")" \
+              --publish-at "$slot" | tee upload.log
             url=$(grep -o 'https://www.youtube.com/shorts/[A-Za-z0-9_-]*' upload.log | tail -1)
             if [ -n "$url" ]; then
-              vid=$(echo "$url" | cut -d/ -f5)
-              # Auto-post a top-level comment with the booking link (visibility channels through pinning in Studio)
-              python3 upload/pin_comment.py "$vid" "👉 Book your bio bay tour here: ${BOOK_URL}  —  real answers to real traveler questions, new Shorts daily." || true
-              date -u +"%Y-%m-%dT%H:%M:%SZ $url" > "$marker"
-              any=1
-              uploaded_today=$((uploaded_today + 1))
-              uploaded_run=$((uploaded_run + 1))
+              echo "$slot $url scheduled" > "$marker"
+              (cd uploaded_markers && git add -A && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "scheduled $sid for $slot" || true)
             fi
           done
           # Push upload markers
@@ -131,7 +107,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -qm "upload markers ${GITHUB_RUN_ID}"
-          if [ "$any" = 1 ]; then
+          if true; then
             for i in 1 2 3 4 5; do
               if git push origin uploaded; then break; fi
               git fetch origin uploaded

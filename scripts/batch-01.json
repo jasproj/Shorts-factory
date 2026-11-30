@@ -1,242 +1,482 @@
 [
-  {
-    "id": "01-can-you-swim-in-it",
-    "title": "Can you swim in it?",
-    "bubble": "wait can you actually swim in the glowing water??",
-    "vo": "Can you swim in the bio bay? In two of the three \u2014 no. Vieques and Fajardo are protected, kayak only. La Parguera, on the southwest coast, is the one where you can actually get in. Boat out, then you jump in.",
-    "highlights": [
-      "no",
-      "Parguera",
-      "jump"
-    ],
-    "facts": [
-      "F01",
-      "F03",
-      "F04"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 42
-  },
-  {
-    "id": "02-why-your-tour-got-cancelled",
-    "title": "Why your tour got cancelled",
-    "bubble": "our vieques bio bay tour got cancelled?? weather was perfect",
-    "vo": "Your Vieques tour got cancelled? It wasn't the weather. It was the moon. Puerto Rico bans Mosquito Bay tours the three days around every full moon. So before you book a flight, check the moon. The darker the sky, the brighter the bay.",
-    "highlights": [
-      "moon",
-      "bans",
-      "darker",
-      "brighter"
-    ],
-    "facts": [
-      "F08",
-      "F10"
-    ],
-    "link": "moon-phase / bio bay page",
-    "words": 41
-  },
-  {
-    "id": "03-which-one-is-brightest",
-    "title": "Which one is brightest?",
-    "bubble": "which bio bay is actually the brightest?",
-    "vo": "Which bio bay is brightest? Mosquito Bay on Vieques. World record glow. But it's a ferry or a flight, and you're staying the night. Short on time? Laguna Grande in Fajardo. One hour from San Juan. Second best, still worth it.",
-    "highlights": [
-      "Mosquito",
-      "World record",
-      "Fajardo",
-      "worth it"
-    ],
-    "facts": [
-      "F01",
-      "F02",
-      "F05",
-      "F07"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 38
-  },
-  {
-    "id": "04-moon-phase-rule",
-    "title": "The moon rule nobody tells you",
-    "bubble": "when's the actual best time to see the bio bay??",
-    "vo": "The one rule nobody tells you about the bio bay: the darker the sky, the brighter the water. New moon week is prime. Full moon week? Vieques shuts down tours entirely. Plan your trip around the moon before you book a flight.",
-    "highlights": [
-      "darker",
-      "brighter",
-      "New moon",
-      "shuts down"
-    ],
-    "facts": [
-      "F08",
-      "F09",
-      "F10"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 42
-  },
-  {
-    "id": "05-vieques-vs-fajardo",
-    "title": "Vieques vs Fajardo in 15 seconds",
-    "bubble": "honestly, vieques or fajardo for the bio bay?",
-    "vo": "Vieques versus Fajardo in 15 seconds: Vieques is brighter. World record brighter. But it's a ferry, a flight, and a night. Fajardo is 1 hour from San Juan. If you've only got one night? Fajardo. If you want the best? Vieques.",
-    "highlights": [
-      "brighter",
-      "1 hour",
-      "Fajardo",
-      "Vieques"
-    ],
-    "facts": [
-      "F01",
-      "F02",
-      "F05",
-      "F07"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 48
-  },
-  {
-    "id": "06-glow-science",
-    "title": "Why the water actually glows",
-    "bubble": "wait what is actually glowing in the water??",
-    "vo": "What's glowing? Plankton smaller than a grain of sand. Dinoflagellates. They flash blue-green when something moves the water. Your paddle. Your hand. A fish. And they only survive because of the mangroves. Lose the mangroves, lose the glow. Protected for a reason.",
-    "highlights": [
-      "dinoflagellates",
-      "blue-green",
-      "mangroves",
-      "Protected"
-    ],
-    "facts": [
-      "F03",
-      "F11",
-      "F12",
-      "F20"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 47
-  },
-  {
-    "id": "07-phone-truth",
-    "title": "Your phone won't capture it",
-    "bubble": "why can't I see it in all the videos??",
-    "vo": "Your phone won't capture the bio bay. Every video online, including this one, undersells it. Bioluminescence is famously hard to photograph. So here's the deal: put the phone down and actually watch. Your eyes will see what the camera can't.",
-    "highlights": [
-      "won't capture",
-      "undersells",
-      "put the phone down"
-    ],
-    "facts": [
-      "F13"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 45
-  },
-  {
-    "id": "08-kids-rules",
-    "title": "Can kids do the bio bay",
-    "bubble": "can we bring our 7 year old on a bio bay tour??",
-    "vo": "Can kids do the bio bay? Mostly yes. Fajardo kayak tours start at age six. Younger kids share a kayak with an adult. Under six? Skip Fajardo. La Parguera has boat tours that take kids as young as one. Boat, not kayak.",
-    "highlights": [
-      "age six",
-      "share a kayak",
-      "La Parguera",
-      "Boat"
-    ],
-    "facts": [
-      "F16",
-      "F19"
-    ],
-    "link": "Laguna Grande page",
-    "words": 46
-  },
-  {
-    "id": "09-bug-spray-mistake",
-    "title": "The bug spray mistake",
-    "bubble": "what bug spray should I wear in Mosquito Bay??",
-    "vo": "What bug spray in Mosquito Bay? None. Here's the trap: DEET harms the organisms that make the water glow. Which is wild, because the place is literally named Mosquito Bay. You'll itch tomorrow. Trade it. Trust me.",
-    "highlights": [
-      "None",
-      "DEET",
-      "glow",
-      "Trade"
-    ],
-    "facts": [
-      "F14"
-    ],
-    "link": "Vieques page",
-    "words": 41
-  },
-  {
-    "id": "10-hurricane-truth",
-    "title": "Did the hurricane kill it",
-    "bubble": "is the bio bay even still a thing after the hurricane??",
-    "vo": "Did the hurricane kill the bio bay? Short version: no. After Hurricane Maria in 2017, Mosquito Bay went dark for seven months. Then it came back. These bays are fragile, rain hurts them, storms hurt them. But right now? It's glowing again.",
-    "highlights": [
-      "no",
-      "seven months",
-      "came back",
-      "glowing again"
-    ],
-    "facts": [
-      "F15",
-      "F17",
-      "F20"
-    ],
-    "link": "Vieques page",
-    "words": 47
-  },
-  {
-    "id": "11-cheap-trick",
-    "title": "The cheapest bio bay hack",
-    "bubble": "any way to see the bio bay without spending $100?",
-    "vo": "Cheapest way to see the bio bay? Laguna Grande in Fajardo. Group kayak tours run about half what you'll pay in Vieques, and you're back in San Juan before midnight. No ferry, no overnight. Not the brightest glow, but the easiest wallet.",
-    "highlights": [
-      "Laguna Grande",
-      "half",
-      "back in San Juan",
-      "easiest wallet"
-    ],
-    "facts": [
-      "F05",
-      "F06"
-    ],
-    "link": "Laguna Grande page",
-    "words": 47
-  },
-  {
-    "id": "12-swim-only-one",
-    "title": "The one bay you can swim in",
-    "bubble": "wait you can actually swim in one of them?",
-    "vo": "The bio bay you can swim in? La Parguera. Southwest coast. Boat tour, not kayak. You motor out, drop anchor, jump in. Vieques and Fajardo are strictly kayak only, and swimming is banned to protect the glow. Parguera is the exception.",
-    "highlights": [
-      "La Parguera",
-      "Boat",
-      "jump in",
-      "banned",
-      "exception"
-    ],
-    "facts": [
-      "F01",
-      "F03",
-      "F18"
-    ],
-    "link": "La Parguera page",
-    "words": 45
-  },
-  {
-    "id": "13-rain-weather",
-    "title": "What if it's raining",
-    "bubble": "what if it's pouring on our bio bay night??",
-    "vo": "Rain on your bio bay night? Operators usually still run the tour. Light rain helps actually, the glow pops against darker water. But heavy storms can cancel. Nobody can promise the glow either way. Book a dark night, not a perfect night.",
-    "highlights": [
-      "still run",
-      "Light rain helps",
-      "dark night"
-    ],
-    "facts": [
-      "F10",
-      "F17"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 46
-  }
+ {
+  "id": "01-can-you-swim-in-it",
+  "title": "Can you swim in it?",
+  "bubble": "wait can you actually swim in the glowing water??",
+  "vo": "Can you swim in the bio bay? In two of the three — no. Vieques and Fajardo are protected, kayak only. La Parguera, on the southwest coast, is the one where you can actually get in. Boat out, then you jump in.",
+  "highlights": [
+   "no",
+   "Parguera",
+   "jump"
+  ],
+  "facts": [
+   "F01",
+   "F03",
+   "F04"
+  ],
+  "link": "PR bio bay comparison page",
+  "words": 42
+ },
+ {
+  "id": "02-why-your-tour-got-cancelled",
+  "title": "Why your tour got cancelled",
+  "bubble": "our vieques bio bay tour got cancelled?? weather was perfect",
+  "vo": "Your Vieques tour got cancelled? It wasn't the weather. It was the moon. Puerto Rico bans Mosquito Bay tours the three days around every full moon. So before you book a flight, check the moon. The darker the sky, the brighter the bay.",
+  "highlights": [
+   "moon",
+   "bans",
+   "darker",
+   "brighter"
+  ],
+  "facts": [
+   "F08",
+   "F10"
+  ],
+  "link": "moon-phase / bio bay page",
+  "words": 41
+ },
+ {
+  "id": "03-which-one-is-brightest",
+  "title": "Which one is brightest?",
+  "bubble": "which bio bay is actually the brightest?",
+  "vo": "Which bio bay is brightest? Mosquito Bay on Vieques. World record glow. But it's a ferry or a flight, and you're staying the night. Short on time? Laguna Grande in Fajardo. One hour from San Juan. Second best, still worth it.",
+  "highlights": [
+   "Mosquito",
+   "World record",
+   "Fajardo",
+   "worth it"
+  ],
+  "facts": [
+   "F01",
+   "F02",
+   "F05",
+   "F07"
+  ],
+  "link": "PR bio bay comparison page",
+  "words": 38
+ },
+ {
+  "id": "04-moon-phase-rule",
+  "title": "The moon rule nobody tells you",
+  "bubble": "when's the actual best time to see the bio bay??",
+  "vo": "The one rule nobody tells you about the bio bay: the darker the sky, the brighter the water. New moon week is prime. Full moon week? Vieques shuts down tours entirely. Plan your trip around the moon before you book a flight.",
+  "highlights": [
+   "darker",
+   "brighter",
+   "New moon",
+   "shuts down"
+  ],
+  "facts": [
+   "F08",
+   "F09",
+   "F10"
+  ],
+  "link": "PR bio bay comparison page",
+  "words": 42
+ },
+ {
+  "id": "05-vieques-vs-fajardo",
+  "title": "Vieques vs Fajardo in 15 seconds",
+  "bubble": "honestly, vieques or fajardo for the bio bay?",
+  "vo": "Vieques versus Fajardo in 15 seconds: Vieques is brighter. World record brighter. But it's a ferry, a flight, and a night. Fajardo is 1 hour from San Juan. If you've only got one night? Fajardo. If you want the best? Vieques.",
+  "highlights": [
+   "brighter",
+   "1 hour",
+   "Fajardo",
+   "Vieques"
+  ],
+  "facts": [
+   "F01",
+   "F02",
+   "F05",
+   "F07"
+  ],
+  "link": "PR bio bay comparison page",
+  "words": 48
+ },
+ {
+  "id": "06-glow-science",
+  "title": "Why the water actually glows",
+  "bubble": "wait what is actually glowing in the water??",
+  "vo": "What's glowing? Plankton smaller than a grain of sand. Dinoflagellates. They flash blue-green when something moves the water. Your paddle. Your hand. A fish. And they only survive because of the mangroves. Lose the mangroves, lose the glow. Protected for a reason.",
+  "highlights": [
+   "dinoflagellates",
+   "blue-green",
+   "mangroves",
+   "Protected"
+  ],
+  "facts": [
+   "F03",
+   "F11",
+   "F12",
+   "F20"
+  ],
+  "link": "PR bio bay comparison page",
+  "words": 47
+ },
+ {
+  "id": "07-phone-truth",
+  "title": "Your phone won't capture it",
+  "bubble": "why can't I see it in all the videos??",
+  "vo": "Your phone won't capture the bio bay. Every video online, including this one, undersells it. Bioluminescence is famously hard to photograph. So here's the deal: put the phone down and actually watch. Your eyes will see what the camera can't.",
+  "highlights": [
+   "won't capture",
+   "undersells",
+   "put the phone down"
+  ],
+  "facts": [
+   "F13"
+  ],
+  "link": "PR bio bay comparison page",
+  "words": 45
+ },
+ {
+  "id": "08-kids-rules",
+  "title": "Can kids do the bio bay",
+  "bubble": "can we bring our 7 year old on a bio bay tour??",
+  "vo": "Can kids do the bio bay? Mostly yes. Fajardo kayak tours start at age six. Younger kids share a kayak with an adult. Under six? Skip Fajardo. La Parguera has boat tours that take kids as young as one. Boat, not kayak.",
+  "highlights": [
+   "age six",
+   "share a kayak",
+   "La Parguera",
+   "Boat"
+  ],
+  "facts": [
+   "F16",
+   "F19"
+  ],
+  "link": "Laguna Grande page",
+  "words": 46
+ },
+ {
+  "id": "09-bug-spray-mistake",
+  "title": "The bug spray mistake",
+  "bubble": "what bug spray should I wear in Mosquito Bay??",
+  "vo": "What bug spray in Mosquito Bay? None. Here's the trap: DEET harms the organisms that make the water glow. Which is wild, because the place is literally named Mosquito Bay. You'll itch tomorrow. Trade it. Trust me.",
+  "highlights": [
+   "None",
+   "DEET",
+   "glow",
+   "Trade"
+  ],
+  "facts": [
+   "F14"
+  ],
+  "link": "Vieques page",
+  "words": 41
+ },
+ {
+  "id": "10-hurricane-truth",
+  "title": "Did the hurricane kill it",
+  "bubble": "is the bio bay even still a thing after the hurricane??",
+  "vo": "Did the hurricane kill the bio bay? Short version: no. After Hurricane Maria in 2017, Mosquito Bay went dark for seven months. Then it came back. These bays are fragile, rain hurts them, storms hurt them. But right now? It's glowing again.",
+  "highlights": [
+   "no",
+   "seven months",
+   "came back",
+   "glowing again"
+  ],
+  "facts": [
+   "F15",
+   "F17",
+   "F20"
+  ],
+  "link": "Vieques page",
+  "words": 47
+ },
+ {
+  "id": "11-cheap-trick",
+  "title": "The cheapest bio bay hack",
+  "bubble": "any way to see the bio bay without spending $100?",
+  "vo": "Cheapest way to see the bio bay? Laguna Grande in Fajardo. Group kayak tours run about half what you'll pay in Vieques, and you're back in San Juan before midnight. No ferry, no overnight. Not the brightest glow, but the easiest wallet.",
+  "highlights": [
+   "Laguna Grande",
+   "half",
+   "back in San Juan",
+   "easiest wallet"
+  ],
+  "facts": [
+   "F05",
+   "F06"
+  ],
+  "link": "Laguna Grande page",
+  "words": 47
+ },
+ {
+  "id": "12-swim-only-one",
+  "title": "The one bay you can swim in",
+  "bubble": "wait you can actually swim in one of them?",
+  "vo": "The bio bay you can swim in? La Parguera. Southwest coast. Boat tour, not kayak. You motor out, drop anchor, jump in. Vieques and Fajardo are strictly kayak only, and swimming is banned to protect the glow. Parguera is the exception.",
+  "highlights": [
+   "La Parguera",
+   "Boat",
+   "jump in",
+   "banned",
+   "exception"
+  ],
+  "facts": [
+   "F01",
+   "F03",
+   "F18"
+  ],
+  "link": "La Parguera page",
+  "words": 45
+ },
+ {
+  "id": "13-rain-weather",
+  "title": "What if it's raining",
+  "bubble": "what if it's pouring on our bio bay night??",
+  "vo": "Rain on your bio bay night? Operators usually still run the tour. Light rain helps actually, the glow pops against darker water. But heavy storms can cancel. Nobody can promise the glow either way. Book a dark night, not a perfect night.",
+  "highlights": [
+   "still run",
+   "Light rain helps",
+   "dark night"
+  ],
+  "facts": [
+   "F10",
+   "F17"
+  ],
+  "link": "PR bio bay comparison page",
+  "words": 46
+ },
+ {
+  "id": "14-private-catamaran",
+  "title": "Private catamaran to Icacos",
+  "bubble": "how do we do Icacos without the crowds??",
+  "vo": "Skip the party boat. Book the whole catamaran. Sail Getaways runs private charters from Fajardo to Icacos Island. Snorkel gear, deli buffet lunch, rum drinks. Your group, your captain, your timing. Seventy-six hundred dollars for the boat. Link in the comments.",
+  "highlights": [
+   "whole catamaran",
+   "Icacos Island",
+   "your captain"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/sailgetaway/items/34811/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "sailgetaway/34811 $7600 Private Charter",
+  "hashtags": [
+   "#puertorico",
+   "#catamaran",
+   "#icacos"
+  ],
+  "comment": "⛵ Private Icacos catamaran (Sail Getaways) — check availability: {url}",
+  "words": 41,
+  "facts": [
+   "FH-live:sailgetaway/34811 $7600 Private Charter"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "15-yacht-65",
+  "title": "65-foot yacht for your group",
+  "bubble": "is a private yacht in Puerto Rico worth it??",
+  "vo": "Sixty-five foot yacht. Up to twelve people. Five hours. Aquazul Tours leaves Fajardo for Icacos, Lobos or Palomino, your pick. BBQ lunch, local fruit, unlimited rum punch made on board. Forty-nine hundred for the group. About four hundred each with twelve. Link in the comments.",
+  "highlights": [
+   "Sixty-five foot yacht",
+   "your pick",
+   "rum punch"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/aquazultours/items/471862/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "aquazultours/471862 $4900 Private Charter",
+  "hashtags": [
+   "#puertorico",
+   "#yachtlife",
+   "#fajardo"
+  ],
+  "comment": "🛥️ 65' private yacht (Aquazul Tours) — check availability: {url}",
+  "words": 45,
+  "facts": [
+   "FH-live:aquazultours/471862 $4900 Private Charter"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "16-culebra-private-boat",
+  "title": "Private boat to Culebra or Vieques",
+  "bubble": "can we get to Culebra without the ferry??",
+  "vo": "Skip the ferry. Sail Getaways runs a private thirty-six foot power boat from Fajardo to Culebra or Vieques. Six hours, up to twenty-five guests, your choice of island. Split twenty-five ways it's about a hundred sixty-five each. Link in the comments.",
+  "highlights": [
+   "Skip the ferry",
+   "Culebra or Vieques",
+   "twenty-five guests"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/sailgetaway/items/433832/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "sailgetaway/433832 $4125 Private Charter",
+  "hashtags": [
+   "#puertorico",
+   "#culebra",
+   "#vieques"
+  ],
+  "comment": "🚤 Private boat to Culebra or Vieques (Sail Getaways) — check availability: {url}",
+  "words": 41,
+  "facts": [
+   "FH-live:sailgetaway/433832 $4125 Private Charter"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "17-sportfishing",
+  "title": "Private sportfishing charter",
+  "bubble": "where do we go deep sea fishing in Puerto Rico??",
+  "vo": "Want to fish in Puerto Rico? Caribbean Bookings runs a private four hour sportfishing charter. Up to six guests, all inclusive. Nineteen eighty for the boat. Fill it with six and it's three thirty a person, plus tax. Link in the comments.",
+  "highlights": [
+   "private",
+   "six guests",
+   "all inclusive"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/caribbeanbookings/items/754265/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "caribbeanbookings/754265 $1980 Boat charter experience",
+  "hashtags": [
+   "#puertorico",
+   "#sportfishing",
+   "#deepseafishing"
+  ],
+  "comment": "🎣 Private sportfishing charter (Caribbean Bookings) — check availability: {url}",
+  "words": 42,
+  "facts": [
+   "FH-live:caribbeanbookings/754265 $1980 Boat charter experience"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "18-zipline",
+  "title": "Rainforest zipline park",
+  "bubble": "what do we do in Puerto Rico besides the beach??",
+  "vo": "Eight ziplines. Two suspension bridges. A Tarzan swing. And a surfboard ride through the jungle. Rainforest Zipline Park runs about two hours, ages eight and up. One sixty for adults, one forty for kids. Link in the comments.",
+  "highlights": [
+   "Eight ziplines",
+   "Tarzan swing",
+   "surfboard ride"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/rainforestzipline/items/381060/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "rainforestzipline/381060 Adult $160 Child $140",
+  "hashtags": [
+   "#puertorico",
+   "#zipline",
+   "#adventuretravel"
+  ],
+  "comment": "🌿 Rainforest zipline + adventure trail — check availability: {url}",
+  "words": 38,
+  "facts": [
+   "FH-live:rainforestzipline/381060 Adult $160 Child $140"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "19-yunque-biobay-combo",
+  "title": "El Yunque and bio bay in one day",
+  "bubble": "can you do El Yunque and the bio bay in one day??",
+  "vo": "Rainforest by day. Glowing bay by night. One booking. Island Journeys picks you up, guides you through El Yunque, then takes you kayaking on a bio bay. Twelve-plus hours, transport included. One sixty-five per person. Link in the comments.",
+  "highlights": [
+   "El Yunque",
+   "Glowing bay",
+   "transport included"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/islandjourneys/items/170688/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "islandjourneys/170688 $165 Person",
+  "hashtags": [
+   "#puertorico",
+   "#elyunque",
+   "#biobay"
+  ],
+  "comment": "🌧️🌌 El Yunque + bio bay combo (Island Journeys) — check availability: {url}",
+  "words": 39,
+  "facts": [
+   "FH-live:islandjourneys/170688 $165 Person"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "20-icacos-catamaran",
+  "title": "Icacos catamaran that isn't packed",
+  "bubble": "which Icacos boat isn't packed??",
+  "vo": "Sail Getaways' sailing catamaran is certified for twenty-six passengers, max. Five hours at Icacos Island, snorkel gear, deli buffet lunch, rum drinks. One fifty-five per person, plus a three dollar cash nature reserve fee. Link in the comments.",
+  "highlights": [
+   "twenty-six passengers",
+   "Icacos Island",
+   "One fifty-five"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/sailgetaway/items/34808/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "sailgetaway/34808 $155 Person",
+  "hashtags": [
+   "#puertorico",
+   "#icacos",
+   "#catamaran"
+  ],
+  "comment": "⛵ Icacos catamaran day, 26 guests max (Sail Getaways) — check availability: {url}",
+  "words": 38,
+  "facts": [
+   "FH-live:sailgetaway/34808 $155 Person"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "21-culebra-aquafari",
+  "title": "Culebra turtles and Flamenco Beach",
+  "bubble": "how do we get to Flamenco Beach??",
+  "vo": "Turtles, Flamenco Beach, and the ferry is included. Kayaking Puerto Rico's Culebra Aquafari is a full day from Ceiba. Guided snorkeling in the Luis Peña reserve, a chance to swim with sea turtles, then Flamenco. One oh nine per person. Link in the comments.",
+  "highlights": [
+   "ferry is included",
+   "sea turtles",
+   "Flamenco"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/kayakingpuertorico/items/3727/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "kayakingpuertorico/3727 Adult $109",
+  "hashtags": [
+   "#puertorico",
+   "#culebra",
+   "#flamencobeach"
+  ],
+  "comment": "🐢 Culebra Aquafari, ferry included (Kayaking Puerto Rico) — check availability: {url}",
+  "words": 44,
+  "facts": [
+   "FH-live:kayakingpuertorico/3727 Adult $109"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "22-try-scuba",
+  "title": "Scuba for total beginners",
+  "bubble": "can you scuba dive if you've never done it??",
+  "vo": "Never been diving? This one is built for beginners. Try Scuba Diving in San Juan starts you in waist-deep water, then your instructor leads a dive on the reef, with a chance to see turtles. Videos included. Eighty-nine dollars. Link in the comments.",
+  "highlights": [
+   "beginners",
+   "waist-deep",
+   "Videos included"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/tryscuba-puertorico/items/34540/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "tryscuba-puertorico/34540 Adult $89",
+  "hashtags": [
+   "#puertorico",
+   "#scuba",
+   "#sanjuan"
+  ],
+  "comment": "🤿 Beginner scuba in San Juan, videos included — check availability: {url}",
+  "words": 43,
+  "facts": [
+   "FH-live:tryscuba-puertorico/34540 Adult $89"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ },
+ {
+  "id": "23-surf-lessons",
+  "title": "Learn to surf in Luquillo",
+  "bubble": "can beginners actually surf in Puerto Rico??",
+  "vo": "Yes, beginners surf here. Surfing Puerto Rico teaches at La Pared in Luquillo, about forty-five minutes from San Juan. Two hour group lessons, ages eight and up, boards included. Seventy per lesson, or one sixty for three. Link in the comments.",
+  "highlights": [
+   "beginners",
+   "La Pared",
+   "boards included"
+  ],
+  "book_url": "https://fareharbor.com/embeds/book/surfingpuertorico/items/2977/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "surfingpuertorico/2977 Person $70, 3-pack $160",
+  "hashtags": [
+   "#puertorico",
+   "#surfing",
+   "#luquillo"
+  ],
+  "comment": "🏄 Surf lessons at La Pared, Luquillo — check availability: {url}",
+  "words": 41,
+  "facts": [
+   "FH-live:surfingpuertorico/2977 Person $70, 3-pack $160"
+  ],
+  "link": "FareHarbor item (affiliate)"
+ }
 ]

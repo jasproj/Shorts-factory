@@ -1,0 +1,26 @@
+{
+  "style": "Bright Caribbean daylight, cinematic travel footage, turquoise water",
+  "shots": [
+    {
+      "id": "a-aerial-0",
+      "seconds": 4,
+      "prompt": "Aerial drone shot of a white sailing catamaran anchored off a small sandy Caribbean island with turquoise water, a few people on deck."
+    },
+    {
+      "id": "b-group-1",
+      "seconds": 4,
+      "prompt": "Group of friends laughing on the trampoline net of a sailing catamaran, sun and sea spray, golden light."
+    },
+    {
+      "id": "c-person-2",
+      "seconds": 4,
+      "prompt": "Person snorkeling over shallow reef in clear turquoise water, colorful fish, sunlight rays."
+    },
+    {
+      "id": "d-friends-3",
+      "seconds": 4,
+      "prompt": "Friends toasting with tropical drinks on the deck of a catamaran, island in background, relaxed afternoon."
+    }
+  ],
+  "id": "14-private-catamaran"
+}

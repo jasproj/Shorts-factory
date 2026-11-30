@@ -62,6 +62,7 @@ def main():
     ap.add_argument("--tags", default="")  # comma-separated
     ap.add_argument("--privacy", default="unlisted", choices=["private", "unlisted", "public"])
     ap.add_argument("--category", default="19")  # Travel & Events
+    ap.add_argument("--publish-at", default="")  # RFC3339 UTC; uploads private and YouTube publishes it then
     a = ap.parse_args()
     if not os.path.exists(a.video): sys.exit(f"[upload] no file: {a.video}")
     size = os.path.getsize(a.video)
@@ -73,13 +74,16 @@ def main():
             "categoryId": a.category,
         },
         "status": {
-            "privacyStatus": a.privacy,
+            "privacyStatus": "private" if a.publish_at else a.privacy,
             "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": True,  # Kling footage is realistic AI video: YouTube requires disclosure
         },
     }
+    if a.publish_at:
+        meta["status"]["publishAt"] = a.publish_at
     tok = access_token()
     url = start_upload(tok, meta, size)
-    print(f"[upload] starting {a.video} ({size // 1024}KB) as {a.privacy}", file=sys.stderr)
+    print(f"[upload] starting {a.video} ({size // 1024}KB) as {'scheduled ' + a.publish_at if a.publish_at else a.privacy}", file=sys.stderr)
     resp = upload_bytes(url, a.video, tok)
     vid = resp.get("id")
     if not vid: sys.exit(f"[upload] no video id in response: {resp}")

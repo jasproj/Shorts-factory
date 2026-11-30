@@ -1,0 +1,26 @@
+{
+  "style": "Luxury Caribbean yacht lifestyle, bright cinematic",
+  "shots": [
+    {
+      "id": "a-aerial-0",
+      "seconds": 4,
+      "prompt": "Aerial shot of a sleek 65-foot white motor yacht cruising across deep blue Caribbean water toward small islands."
+    },
+    {
+      "id": "b-group-1",
+      "seconds": 4,
+      "prompt": "Group of adults relaxing on the sundeck of a luxury yacht, laughing, turquoise water around."
+    },
+    {
+      "id": "c-captain-2",
+      "seconds": 4,
+      "prompt": "Captain at the helm of a luxury yacht, smiling, open sea ahead through the windshield."
+    },
+    {
+      "id": "d-grilled-3",
+      "seconds": 4,
+      "prompt": "Grilled burgers and a tropical fruit platter on a yacht table, rum punch in glasses, sea behind."
+    }
+  ],
+  "id": "15-yacht-65"
+}

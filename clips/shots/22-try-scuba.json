@@ -1,0 +1,26 @@
+{
+  "style": "Beginner scuba, clear tropical water, friendly",
+  "shots": [
+    {
+      "id": "a-instructor-0",
+      "seconds": 4,
+      "prompt": "Instructor and beginner in scuba gear kneeling in waist-deep clear water practicing breathing, beach behind."
+    },
+    {
+      "id": "b-beginner-1",
+      "seconds": 4,
+      "prompt": "Beginner diver following an instructor over a shallow coral reef, bubbles rising."
+    },
+    {
+      "id": "c-sea-2",
+      "seconds": 4,
+      "prompt": "Sea turtle gliding past divers over the reef in clear blue water."
+    },
+    {
+      "id": "d-smiling-3",
+      "seconds": 4,
+      "prompt": "Smiling new diver surfacing and giving an OK sign, sunny beach in background."
+    }
+  ],
+  "id": "22-try-scuba"
+}

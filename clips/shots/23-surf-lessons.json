@@ -1,0 +1,26 @@
+{
+  "style": "Beach surf lesson, bright and fun",
+  "shots": [
+    {
+      "id": "a-surf-0",
+      "seconds": 4,
+      "prompt": "Surf instructor teaching a small group pop-up practice on boards in the sand, Caribbean beach."
+    },
+    {
+      "id": "b-beginner-1",
+      "seconds": 4,
+      "prompt": "Beginner catching a small whitewater wave and standing up on a soft-top surfboard, cheering."
+    },
+    {
+      "id": "c-instructor-2",
+      "seconds": 4,
+      "prompt": "Instructor pushing a student into a wave in waist-deep turquoise water."
+    },
+    {
+      "id": "d-group-3",
+      "seconds": 4,
+      "prompt": "Group of beginners walking out of the surf carrying boards, laughing, sunset light."
+    }
+  ],
+  "id": "23-surf-lessons"
+}

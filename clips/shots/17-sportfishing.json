@@ -1,0 +1,26 @@
+{
+  "style": "Offshore sportfishing, bright cinematic action",
+  "shots": [
+    {
+      "id": "a-a-0",
+      "seconds": 4,
+      "prompt": "A sportfishing boat with tall outriggers heading offshore at sunrise over deep blue Caribbean water."
+    },
+    {
+      "id": "b-close-up-1",
+      "seconds": 4,
+      "prompt": "Close-up of a fishing rod bending hard with line screaming off the reel, angler gripping it."
+    },
+    {
+      "id": "c-angler-2",
+      "seconds": 4,
+      "prompt": "Angler fighting a fish from a fighting chair on the back deck, crew cheering."
+    },
+    {
+      "id": "d-a-3",
+      "seconds": 4,
+      "prompt": "A happy group holding up a big mahi-mahi on the boat deck, deep blue ocean behind."
+    }
+  ],
+  "id": "17-sportfishing"
+}

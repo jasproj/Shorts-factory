@@ -10,3 +10,9 @@
 19:00:53 c-instructor-2: PEXELS FAILED — search error HTTP Error 401: Unauthorized
 19:00:53 d-group-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
 19:00:53 === result: {"a-surf-0": "failed", "b-beginner-1": "failed", "c-instructor-2": "failed", "d-group-3": "failed"}  new paid tasks this run: 0
+19:08:02 === 23-surf-lessons: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:08:02 a-surf-0: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:08:02 b-beginner-1: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:08:02 c-instructor-2: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:08:02 d-group-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:08:02 === result: {"a-surf-0": "failed", "b-beginner-1": "failed", "c-instructor-2": "failed", "d-group-3": "failed"}  new paid tasks this run: 0

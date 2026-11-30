@@ -5,6 +5,9 @@ on:
     inputs:
       script_key:
         default: "01"
+  push:
+    branches: [main]
+    paths: ["_republish/*"]
 
 permissions:
   contents: write
@@ -21,18 +24,29 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
           pip install --quiet --break-system-packages pillow numpy
+      - name: Resolve script_key
+        id: key
+        run: |
+          if [ -n "${{ github.event.inputs.script_key }}" ]; then
+            echo "script_key=${{ github.event.inputs.script_key }}" >> $GITHUB_OUTPUT
+          else
+            # push mode — pick the newest file in _republish/
+            k=$(ls -t _republish/ 2>/dev/null | head -1)
+            echo "script_key=$k" >> $GITHUB_OUTPUT
+          fi
       - name: Fetch uploaded markers branch
         run: |
           git fetch origin uploaded:uploaded
           git worktree add uploaded_markers uploaded
-      - name: Find video id from marker, delete from YouTube, drop marker
+      - name: Delete video + drop marker
         env:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
-          key="${{ github.event.inputs.script_key }}"
-          marker=$(ls uploaded_markers/${key}-*.txt | head -1)
-          [ -z "$marker" ] && { echo "no marker for $key"; exit 0; }
+          key="${{ steps.key.outputs.script_key }}"
+          echo "republish key: $key"
+          marker=$(ls uploaded_markers/${key}*.txt 2>/dev/null | head -1)
+          if [ -z "$marker" ]; then echo "no marker for $key"; exit 0; fi
           vid=$(grep -oE 'shorts/[A-Za-z0-9_-]+' "$marker" | head -1 | cut -d/ -f2)
           echo "marker: $marker  video id: $vid"
           python3 upload/delete_video.py "$vid" || true
@@ -41,8 +55,31 @@ jobs:
           git config user.name "shorts-factory"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git commit -qm "republish ${key}: drop marker"
-          for i in 1 2 3 4 5; do
-            git push origin uploaded && break
-            git fetch origin uploaded; git rebase origin/uploaded || { git rebase --abort; git reset --hard origin/uploaded; git add -A; git commit -qm "republish ${key}: drop marker (rebased)"; }
-          done
+          git commit -qm "republish: drop marker for $key" || true
+          git push origin uploaded
+      - name: Clear sentinel + stale voice on clips branch
+        run: |
+          key="${{ steps.key.outputs.script_key }}"
+          git config user.name "shorts-factory"
+          git config user.email "actions@users.noreply.github.com"
+          # remove the sentinel so we don't re-republish on next push
+          if [ -d _republish ] && ls _republish/${key}* >/dev/null 2>&1; then
+            rm _republish/${key}*
+            git add -A _republish
+            git commit -qm "republish: clear sentinel for $key" || true
+            for i in 1 2 3 4 5; do
+              git push origin main && break
+              git fetch origin main; git rebase origin/main || git rebase --abort
+            done
+          fi
+          # remove stale voice MP3 on clips branch so voices workflow regenerates
+          git fetch origin clips:clips-local
+          git worktree add clips_wt clips-local
+          rm -f clips_wt/voices/${key}/laura-upbeat-*.mp3 2>/dev/null || true
+          if [ -n "$(cd clips_wt && git status --porcelain)" ]; then
+            (cd clips_wt && git add -A && git commit -qm "republish: drop stale voice for $key")
+            for i in 1 2 3 4 5; do
+              (cd clips_wt && git push origin clips-local:clips) && break
+              (cd clips_wt && git fetch origin clips && git rebase origin/clips) || (cd clips_wt && git rebase --abort)
+            done
+          fi

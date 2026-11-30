@@ -1,0 +1,6 @@
+18:41:56 === 21-culebra-aquafari: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:41:56 a-sea-0: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:56 b-ferry-1: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:56 c-snorkelers-2: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:56 d-wide-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:56 === result: {"a-sea-0": "failed", "b-ferry-1": "failed", "c-snorkelers-2": "failed", "d-wide-3": "failed"}  new paid tasks this run: 0

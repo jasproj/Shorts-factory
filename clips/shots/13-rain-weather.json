@@ -1,0 +1,26 @@
+{
+  "style": "Weather-forward tropical, moody but beautiful",
+  "shots": [
+    {
+      "id": "a-rain-mangrove",
+      "seconds": 4,
+      "prompt": "Light tropical rain falling on calm dark lagoon water at dusk, mangroves faintly visible behind, moody cinematic wide shot."
+    },
+    {
+      "id": "b-glow-rain",
+      "seconds": 4,
+      "prompt": "Close-up of dark water with tiny raindrops creating ripples, blue-green bioluminescent sparkles flashing with every drop, cinematic magical macro."
+    },
+    {
+      "id": "c-storm-cancel",
+      "seconds": 4,
+      "prompt": "Heavy dark storm clouds over a Caribbean bay with choppy water at dusk, empty boat dock, dramatic cinematic."
+    },
+    {
+      "id": "d-dark-clear",
+      "seconds": 4,
+      "prompt": "A clear starry night sky over a calm mangrove lagoon in Puerto Rico, no moon, peaceful cinematic wide shot."
+    }
+  ],
+  "id": "13-rain-weather"
+}

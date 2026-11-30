@@ -56,100 +56,54 @@
     "words": 38
   },
   {
-    "id": "04-full-moon-in-fajardo",
-    "title": "Full moon in Fajardo?",
-    "bubble": "is it even worth going on a full moon?",
-    "vo": "On a full moon? Vieques won't even run. Fajardo will \u2014 but they sell it as a moonlight tour, not a glow tour. The darker the night, the brighter the bay. If you want the glow, go near the new moon.",
+    "id": "04-moon-phase-rule",
+    "title": "The moon rule nobody tells you",
+    "bubble": "when's the actual best time to see the bio bay??",
+    "vo": "The one rule nobody tells you about the bio bay: the darker the sky, the brighter the water. New moon week is prime. Full moon week? Vieques shuts down tours entirely. Plan your trip around the moon before you book a flight.",
     "highlights": [
-      "Vieques won't",
-      "moonlight",
-      "new moon"
+      "darker",
+      "brighter",
+      "New moon",
+      "shuts down"
     ],
     "facts": [
       "F08",
       "F09",
       "F10"
     ],
-    "link": "Laguna Grande page",
-    "words": 41
+    "link": "PR bio bay comparison page",
+    "words": 42
   },
   {
-    "id": "05-do-i-have-to-stay-in-vieques",
-    "title": "Do I have to stay in Vieques?",
-    "bubble": "can we do vieques bio bay as a day trip from san juan?",
-    "vo": "Day trip to the Vieques bio bay? Not really. Tours run after dark, and getting there is a ferry from Ceiba or a flight. Plan to stay the night. If you can't, Fajardo is the move \u2014 about an hour from San Juan.",
+    "id": "05-vieques-vs-fajardo",
+    "title": "Vieques vs Fajardo in 15 seconds",
+    "bubble": "honestly, vieques or fajardo for the bio bay?",
+    "vo": "Vieques versus Fajardo in 15 seconds: Vieques is brighter. World record brighter. But it's a ferry, a flight, and a night. Fajardo is 1 hour from San Juan. If you've only got one night? Fajardo. If you want the best? Vieques.",
     "highlights": [
-      "Not really",
-      "stay the night",
-      "Fajardo"
+      "brighter",
+      "1 hour",
+      "Fajardo",
+      "Vieques"
     ],
     "facts": [
+      "F01",
+      "F02",
       "F05",
       "F07"
     ],
-    "link": "Vieques page",
-    "words": 43
-  },
-  {
-    "id": "06-is-it-worth-it",
-    "title": "Is it worth it?",
-    "bubble": "honestly is the bio bay worth it or overrated",
-    "vo": "Is it worth it? Yes \u2014 if you go in with the right expectations. It's not a solid neon pool. It's a blue-green flash every time the water moves. Nobody can promise the glow, so pick a dark night and it pays off.",
-    "highlights": [
-      "expectations",
-      "blue-green",
-      "dark night"
-    ],
-    "facts": [
-      "F10",
-      "F11",
-      "F13",
-      "F17"
-    ],
     "link": "PR bio bay comparison page",
-    "words": 43
+    "words": 48
   },
   {
-    "id": "07-what-does-it-look-like",
-    "title": "What does it look like?",
-    "bubble": "what does the bio bay look like in real life?",
-    "vo": "What does it actually look like? Every time your paddle hits the water, it flashes blue-green. Your hand, a fish swimming by \u2014 anything that moves the water lights it up. It's tiny living organisms, and they glow when disturbed.",
-    "highlights": [
-      "blue-green",
-      "anything",
-      "organisms"
-    ],
-    "facts": [
-      "F11"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 40
-  },
-  {
-    "id": "08-can-i-film-it",
-    "title": "Can I film it?",
-    "bubble": "will my iphone pick up the glow?",
-    "vo": "Will your phone pick it up? Mostly, no. Bioluminescence is notoriously hard to photograph. Put the phone away and just watch. That's why every video you've seen, including this one, undersells it.",
-    "highlights": [
-      "no",
-      "watch",
-      "undersells"
-    ],
-    "facts": [
-      "F13"
-    ],
-    "link": "PR bio bay comparison page",
-    "words": 32
-  },
-  {
-    "id": "09-why-does-it-glow",
-    "title": "Why does it glow?",
-    "bubble": "why does the water glow??",
-    "vo": "Why does it glow? Tiny organisms called dinoflagellates. They flash blue-green when something moves the water. And they're fed by the mangroves around the bay. Lose the mangroves, lose the glow. That's why you can't swim in most of them.",
+    "id": "06-glow-science",
+    "title": "Why the water actually glows",
+    "bubble": "wait what is actually glowing in the water??",
+    "vo": "What's glowing? Not algae. Tiny organisms called dinoflagellates. They flash blue-green when something moves the water. Your paddle. Your hand. A fish. And they only survive because of the mangroves. Lose the mangroves, lose the glow. Protected for a reason.",
     "highlights": [
       "dinoflagellates",
+      "blue-green",
       "mangroves",
-      "protected"
+      "Protected"
     ],
     "facts": [
       "F03",
@@ -158,56 +112,131 @@
       "F20"
     ],
     "link": "PR bio bay comparison page",
-    "words": 40
+    "words": 47
   },
   {
-    "id": "10-the-bug-spray-mistake",
-    "title": "The bug spray mistake",
-    "bubble": "what should i bring to the bio bay tour?",
-    "vo": "What to bring? Here's the one people get wrong: skip the DEET bug spray in Mosquito Bay. It harms the organisms that make the glow. Yes, in a place called Mosquito Bay. You might itch for a day. Worth it.",
+    "id": "07-phone-truth",
+    "title": "Your phone won't capture it",
+    "bubble": "why can't I see it in all the videos??",
+    "vo": "Your phone won't capture the bio bay. Every video online, including this one, undersells it. Bioluminescence is famously hard to photograph. So here's the deal: put the phone down and actually watch. Your eyes will see what the camera can't.",
     "highlights": [
-      "DEET",
-      "glow",
-      "itch"
+      "won't capture",
+      "undersells",
+      "put the phone down"
     ],
     "facts": [
-      "F14"
+      "F13"
     ],
-    "link": "Vieques page",
-    "words": 40
+    "link": "PR bio bay comparison page",
+    "words": 45
   },
   {
-    "id": "11-did-the-hurricane-kill-it",
-    "title": "Did the hurricane kill it?",
-    "bubble": "is the vieques bio bay still glowing after the hurricane?",
-    "vo": "Is it still glowing? Yes. After Hurricane Maria in 2017, Mosquito Bay went dark for about seven months. Then it came back. These bays are fragile \u2014 rain and storms affect them \u2014 but it's glowing again.",
+    "id": "08-kids-rules",
+    "title": "Can kids do the bio bay",
+    "bubble": "can we bring our 7 year old on a bio bay tour??",
+    "vo": "Can kids do the bio bay? Mostly yes. Fajardo kayak tours start at age six. Younger kids share a kayak with an adult. Under six? Skip Fajardo. La Parguera has boat tours that take kids as young as one. Boat, not kayak.",
     "highlights": [
-      "Yes",
-      "seven months",
-      "glowing"
-    ],
-    "facts": [
-      "F15",
-      "F17"
-    ],
-    "link": "Vieques page",
-    "words": 37
-  },
-  {
-    "id": "12-can-kids-do-it",
-    "title": "Can kids do it?",
-    "bubble": "can my kids do the bio bay kayak?",
-    "vo": "Can kids do it? Usually, yes \u2014 most Fajardo kayak tours start at age six, and they're built for beginners. Younger kids ride in the same kayak as an adult. Under six? Look at the La Parguera boat tours instead.",
-    "highlights": [
-      "six",
-      "beginners",
-      "Parguera"
+      "age six",
+      "share a kayak",
+      "La Parguera",
+      "Boat"
     ],
     "facts": [
       "F16",
       "F19"
     ],
     "link": "Laguna Grande page",
-    "words": 40
+    "words": 46
+  },
+  {
+    "id": "09-bug-spray-mistake",
+    "title": "The bug spray mistake",
+    "bubble": "what bug spray should I wear in Mosquito Bay??",
+    "vo": "What bug spray in Mosquito Bay? None. Here's the trap: DEET harms the organisms that make the water glow. Which is wild, because the place is literally named Mosquito Bay. You'll itch tomorrow. Trade it. Trust me.",
+    "highlights": [
+      "None",
+      "DEET",
+      "glow",
+      "Trade"
+    ],
+    "facts": [
+      "F14"
+    ],
+    "link": "Vieques page",
+    "words": 41
+  },
+  {
+    "id": "10-hurricane-truth",
+    "title": "Did the hurricane kill it",
+    "bubble": "is the bio bay even still a thing after the hurricane??",
+    "vo": "Did the hurricane kill the bio bay? Short version: no. After Hurricane Maria in 2017, Mosquito Bay went dark for seven months. Then it came back. These bays are fragile, rain hurts them, storms hurt them. But right now? It's glowing again.",
+    "highlights": [
+      "no",
+      "seven months",
+      "came back",
+      "glowing again"
+    ],
+    "facts": [
+      "F15",
+      "F17",
+      "F20"
+    ],
+    "link": "Vieques page",
+    "words": 47
+  },
+  {
+    "id": "11-cheap-trick",
+    "title": "The cheapest bio bay hack",
+    "bubble": "any way to see the bio bay without spending $100?",
+    "vo": "Cheapest way to see the bio bay? Laguna Grande in Fajardo. Group kayak tours run about half what you'll pay in Vieques, and you're back in San Juan before midnight. No ferry, no overnight. Not the brightest glow, but the easiest wallet.",
+    "highlights": [
+      "Laguna Grande",
+      "half",
+      "back in San Juan",
+      "easiest wallet"
+    ],
+    "facts": [
+      "F05",
+      "F06"
+    ],
+    "link": "Laguna Grande page",
+    "words": 47
+  },
+  {
+    "id": "12-swim-only-one",
+    "title": "The one bay you can swim in",
+    "bubble": "wait you can actually swim in one of them?",
+    "vo": "The bio bay you can swim in? La Parguera. Southwest coast. Boat tour, not kayak. You motor out, drop anchor, jump in. Vieques and Fajardo are strictly kayak only, and swimming is banned to protect the glow. Parguera is the exception.",
+    "highlights": [
+      "La Parguera",
+      "Boat",
+      "jump in",
+      "banned",
+      "exception"
+    ],
+    "facts": [
+      "F01",
+      "F03",
+      "F18"
+    ],
+    "link": "La Parguera page",
+    "words": 45
+  },
+  {
+    "id": "13-rain-weather",
+    "title": "What if it's raining",
+    "bubble": "what if it's pouring on our bio bay night??",
+    "vo": "Rain on your bio bay night? Operators usually still run the tour. Light rain helps actually, the glow pops against darker water. But heavy storms can cancel. Nobody can promise the glow either way. Book a dark night, not a perfect night.",
+    "highlights": [
+      "still run",
+      "Light rain helps",
+      "dark night"
+    ],
+    "facts": [
+      "F10",
+      "F17"
+    ],
+    "link": "PR bio bay comparison page",
+    "words": 46
   }
 ]

@@ -1,0 +1,26 @@
+{
+  "style": "Natural, slightly instructional, tropical night",
+  "shots": [
+    {
+      "id": "a-spray-bottle",
+      "seconds": 4,
+      "prompt": "Close-up of a hand holding a DEET bug spray bottle, soft warm lamp light on a wooden dock at night, tropical setting."
+    },
+    {
+      "id": "b-stop-hand",
+      "seconds": 4,
+      "prompt": "A hand gently blocking or setting aside a bug spray bottle on a wooden dock at night, tropical mangroves faintly visible behind."
+    },
+    {
+      "id": "c-glow-protected",
+      "seconds": 4,
+      "prompt": "Close-up of hand gently brushing dark water, blue-green bioluminescent sparkles flashing around the fingers, cinematic macro night shot."
+    },
+    {
+      "id": "d-scratch-morning",
+      "seconds": 4,
+      "prompt": "POV close-up of a person's arm with faint pink bug bites being scratched in warm morning daylight, tropical balcony setting, no faces."
+    }
+  ],
+  "id": "09-bug-spray-mistake"
+}

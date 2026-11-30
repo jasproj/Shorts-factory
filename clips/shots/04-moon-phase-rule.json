@@ -1,0 +1,26 @@
+{
+  "style": "Shot on a phone at night, cinematic, natural, no text no captions",
+  "shots": [
+    {
+      "id": "a-crescent-moon",
+      "seconds": 4,
+      "prompt": "A thin crescent moon rising over a dark tropical bay, silhouetted palm trees, deep blue-black sky, calm water, cinematic."
+    },
+    {
+      "id": "b-full-moon",
+      "seconds": 4,
+      "prompt": "A huge bright full moon over a mangrove lagoon, water reflecting silver, no boats, peaceful quiet night."
+    },
+    {
+      "id": "c-glow-bright",
+      "seconds": 4,
+      "prompt": "Close-up of dark lagoon water with vivid blue-green bioluminescent sparkles exploding around a kayak paddle, cinematic macro shot."
+    },
+    {
+      "id": "d-calendar-plan",
+      "seconds": 4,
+      "prompt": "POV shot of a hand with a smartphone showing a calendar app with moon phase icons on the dates, soft warm lamp light, wooden table."
+    }
+  ],
+  "id": "04-moon-phase-rule"
+}

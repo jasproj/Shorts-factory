@@ -1,0 +1,26 @@
+{
+  "style": "Shot on a phone at dusk or night, cinematic, natural, no text",
+  "shots": [
+    {
+      "id": "a-ferry-sunset",
+      "seconds": 4,
+      "prompt": "A small Caribbean passenger ferry crossing calm water toward a low tropical island at sunset, orange sky, seen from the ferry deck."
+    },
+    {
+      "id": "b-glow-vieques",
+      "seconds": 4,
+      "prompt": "Extreme close-up of intense blue-green bioluminescent flashes in dark water as a paddle dips in, vivid magical glow, cinematic."
+    },
+    {
+      "id": "c-mangrove-channel",
+      "seconds": 4,
+      "prompt": "POV from a kayak gliding through a narrow mangrove tunnel at dusk in Puerto Rico, other kayakers ahead in silhouette, twilight sky overhead."
+    },
+    {
+      "id": "d-san-juan-night",
+      "seconds": 4,
+      "prompt": "Aerial wide shot of Old San Juan Puerto Rico colonial buildings warm-lit at night, Caribbean sea beyond, cinematic travel look."
+    }
+  ],
+  "id": "05-vieques-vs-fajardo"
+}

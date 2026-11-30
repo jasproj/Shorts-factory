@@ -1,0 +1,26 @@
+{
+  "style": "Dark night cinematic, scientific but beautiful, no text",
+  "shots": [
+    {
+      "id": "a-sparkle-hand",
+      "seconds": 4,
+      "prompt": "A hand slowly moving through dark lagoon water at night, bright blue-green sparkles trailing behind the fingers, macro cinematic shot."
+    },
+    {
+      "id": "b-microscope",
+      "seconds": 4,
+      "prompt": "Beautiful artistic underwater close-up of tiny glowing blue-green specks drifting in dark water, dreamy magical microorganism feel."
+    },
+    {
+      "id": "c-mangrove-roots",
+      "seconds": 4,
+      "prompt": "Underwater view of dark red mangrove roots submerged in still water with small fish, dappled surface light, tropical lagoon, cinematic."
+    },
+    {
+      "id": "d-paddle-splash",
+      "seconds": 4,
+      "prompt": "Close-up slow-motion of a kayak paddle hitting dark lagoon water, water droplets with tiny bright blue-green sparkles flying up, night."
+    }
+  ],
+  "id": "06-glow-science"
+}

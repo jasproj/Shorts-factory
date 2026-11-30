@@ -1,0 +1,26 @@
+{
+  "style": "Documentary tone, hopeful, mix of day and night",
+  "shots": [
+    {
+      "id": "a-mangroves-day",
+      "seconds": 4,
+      "prompt": "Wide shot of lush green red mangrove trees lining a calm turquoise Puerto Rico lagoon during daytime, sunlight dappling the water."
+    },
+    {
+      "id": "b-storm-clouds",
+      "seconds": 4,
+      "prompt": "Fast moving dramatic storm clouds over a Caribbean bay at dusk, choppy water, no boats, moody cinematic."
+    },
+    {
+      "id": "c-recovery-sparkle",
+      "seconds": 4,
+      "prompt": "A single faint blue-green sparkle appearing in dark lagoon water at night, slowly joined by many more, hopeful cinematic macro."
+    },
+    {
+      "id": "d-full-glow",
+      "seconds": 4,
+      "prompt": "Vivid intense blue-green bioluminescent sparkles exploding around a kayak paddle in pitch dark water, triumphant cinematic macro shot."
+    }
+  ],
+  "id": "10-hurricane-truth"
+}

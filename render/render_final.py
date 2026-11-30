@@ -201,10 +201,10 @@ def main():
     bed_idx = None; whoosh_idx = None
     if bed_path:
         inputs += ["-i", bed_path]
-        bed_idx = n + 2 + len(wt)
+        bed_idx = n + 3 + len(wt)  # clips(n) + voice(1) + bubble(1) + cta(1) + word overlays(len(wt))
     if whoosh_path:
         inputs += ["-stream_loop", "-1", "-i", whoosh_path]
-        whoosh_idx = (bed_idx + 1) if bed_idx is not None else (n + 2 + len(wt))
+        whoosh_idx = (bed_idx + 1) if bed_idx is not None else (n + 3 + len(wt))
 
     fc = []
     # Per-clip: scale + fps + trim + color grade

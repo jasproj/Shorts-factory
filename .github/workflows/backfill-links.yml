@@ -1,0 +1,21 @@
+name: Backfill booking links (one-off)
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/backfill-links.yml"]
+  workflow_dispatch:
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python3 upload/backfill_links.py \
+            01-can-you-swim-in-it=YhFWrL2dEw8 \
+            02-why-your-tour-got-cancelled=o2vyZSUhKrY \
+            03-which-one-is-brightest=2Pt1aVKlV0M \
+            04-moon-phase-rule=DK6rGCuNgH4 \
+            05-vieques-vs-fajardo=AdlzM2KwE9o

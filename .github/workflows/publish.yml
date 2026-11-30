@@ -79,6 +79,7 @@ jobs:
               continue
             fi
             echo "=== building $sid ==="
+            BOOK_URL="https://wanderpuertorico.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=${sid}"
             python3 render/render_final.py "$key" "serena-intimate" out/shorts
             mp4="out/shorts/${sid}.mp4"
             ls -l "$mp4"

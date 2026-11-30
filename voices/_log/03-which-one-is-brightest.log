@@ -24,3 +24,6 @@
 02:17:23 === 03-which-one-is-brightest: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
 02:17:23 03-which-one-is-brightest / laura-upbeat: SKIP — already have out/voices/03-which-one-is-brightest/laura-upbeat-5395b19f.mp3
 02:17:23 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+11:20:41 === 03-which-one-is-brightest: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
+11:20:41 03-which-one-is-brightest / laura-upbeat: SKIP — already have out/voices/03-which-one-is-brightest/laura-upbeat-5395b19f.mp3
+11:20:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

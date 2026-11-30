@@ -120,3 +120,10 @@
 19:22:11 d-dark-glow: SKIP — already have out/02-why-your-tour-got-cancelled/d-dark-glow.mp4
 19:22:11 e-calendar: SKIP — already have out/02-why-your-tour-got-cancelled/e-calendar.mp4
 19:22:11 === result: {"a-full-moon": "have", "b-empty-dock": "have", "c-moon-cycle": "have", "d-dark-glow": "have", "e-calendar": "have"}  new paid tasks this run: 0
+19:25:31 === 02-why-your-tour-got-cancelled: 5 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:25:31 a-full-moon: SKIP — already have out/02-why-your-tour-got-cancelled/a-full-moon.mp4
+19:25:31 b-empty-dock: SKIP — already have out/02-why-your-tour-got-cancelled/b-empty-dock.mp4
+19:25:31 c-moon-cycle: SKIP — already have out/02-why-your-tour-got-cancelled/c-moon-cycle.mp4
+19:25:31 d-dark-glow: SKIP — already have out/02-why-your-tour-got-cancelled/d-dark-glow.mp4
+19:25:31 e-calendar: SKIP — already have out/02-why-your-tour-got-cancelled/e-calendar.mp4
+19:25:31 === result: {"a-full-moon": "have", "b-empty-dock": "have", "c-moon-cycle": "have", "d-dark-glow": "have", "e-calendar": "have"}  new paid tasks this run: 0

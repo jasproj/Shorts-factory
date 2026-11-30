@@ -19,3 +19,7 @@
 19:07:13 c-captain-2: SKIP — already have out/15-yacht-65/c-captain-2.mp4
 19:07:13 d-grilled-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
 19:07:13 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-captain-2": "have", "d-grilled-3": "failed"}  new paid tasks this run: 0
+19:20:29 === 15-yacht-65: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:20:29 a-aerial-0: SKIP — already have out/15-yacht-65/a-aerial-0.mp4
+19:20:29 b-group-1: SKIP — already have out/15-yacht-65/b-group-1.mp4
+19:20:29 c-captain-2: SKIP — already have out/15-yacht-65/c-captain-2.mp4

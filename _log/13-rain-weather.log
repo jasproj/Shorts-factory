@@ -8,3 +8,9 @@
 14:07:09 d-dark-clear: request 01a22cc7-eb19-7e30-8ed4-ec27d28f91e2 queued
 14:09:11 d-dark-clear: saved out/13-rain-weather/d-dark-clear.mp4 (3499 KB, 122s)
 14:09:11 === result: {"a-rain-mangrove": "new", "b-glow-rain": "new", "c-storm-cancel": "new", "d-dark-clear": "new"}  new paid tasks this run: 4
+15:13:13 === 13-rain-weather: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+15:13:13 a-rain-mangrove: SKIP — already have out/13-rain-weather/a-rain-mangrove.mp4
+15:13:13 b-glow-rain: SKIP — already have out/13-rain-weather/b-glow-rain.mp4
+15:13:13 c-storm-cancel: SKIP — already have out/13-rain-weather/c-storm-cancel.mp4
+15:13:13 d-dark-clear: SKIP — already have out/13-rain-weather/d-dark-clear.mp4
+15:13:13 === result: {"a-rain-mangrove": "have", "b-glow-rain": "have", "c-storm-cancel": "have", "d-dark-clear": "have"}  new paid tasks this run: 0

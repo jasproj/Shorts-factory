@@ -7,3 +7,9 @@
 18:42:01 c-crystal-2: saved out/16-culebra-private-boat/c-crystal-2.mp4 (6650 KB, 61s)
 18:42:01 d-people-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:42:01 === result: {"a-a-0": "new", "b-group-1": "new", "c-crystal-2": "new", "d-people-3": "failed"}  new paid tasks this run: 3
+18:59:57 === 16-culebra-private-boat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:59:57 a-a-0: SKIP — already have out/16-culebra-private-boat/a-a-0.mp4
+18:59:57 b-group-1: SKIP — already have out/16-culebra-private-boat/b-group-1.mp4
+18:59:57 c-crystal-2: SKIP — already have out/16-culebra-private-boat/c-crystal-2.mp4
+18:59:57 d-people-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+18:59:57 === result: {"a-a-0": "have", "b-group-1": "have", "c-crystal-2": "have", "d-people-3": "failed"}  new paid tasks this run: 0

@@ -1,3 +1,6 @@
 18:36:56 === 21-culebra-aquafari: 1 voices, model=eleven_v3, len(vo)=44w
 18:37:01 21-culebra-aquafari / serena-intimate: saved 314KB, 44 words, 20.08s
 18:37:01 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+18:42:49 === 21-culebra-aquafari: 1 voices, model=eleven_v3, len(vo)=44w
+18:42:49 21-culebra-aquafari / serena-intimate: SKIP — already have out/voices/21-culebra-aquafari/serena-intimate-91cf1c34.mp3
+18:42:49 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

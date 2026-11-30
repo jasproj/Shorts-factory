@@ -54,3 +54,6 @@
 18:36:24 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_v3, len(vo)=43w
 18:36:24 02-why-your-tour-got-cancelled / serena-intimate: SKIP — already have out/voices/02-why-your-tour-got-cancelled/serena-intimate-699d7059.mp3
 18:36:24 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+18:42:48 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_v3, len(vo)=43w
+18:42:48 02-why-your-tour-got-cancelled / serena-intimate: SKIP — already have out/voices/02-why-your-tour-got-cancelled/serena-intimate-699d7059.mp3
+18:42:48 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

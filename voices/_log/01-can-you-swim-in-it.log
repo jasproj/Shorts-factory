@@ -66,3 +66,6 @@
 18:36:24 === 01-can-you-swim-in-it: 1 voices, model=eleven_v3, len(vo)=42w
 18:36:24 01-can-you-swim-in-it / serena-intimate: SKIP — already have out/voices/01-can-you-swim-in-it/serena-intimate-fac4ade7.mp3
 18:36:24 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+18:42:47 === 01-can-you-swim-in-it: 1 voices, model=eleven_v3, len(vo)=42w
+18:42:47 01-can-you-swim-in-it / serena-intimate: SKIP — already have out/voices/01-can-you-swim-in-it/serena-intimate-fac4ade7.mp3
+18:42:47 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

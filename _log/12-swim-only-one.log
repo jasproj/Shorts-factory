@@ -19,3 +19,9 @@
 15:12:47 c-swimmer-glow: SKIP — already have out/12-swim-only-one/c-swimmer-glow.mp4
 15:12:47 d-kayak-ban: SKIP — already have out/12-swim-only-one/d-kayak-ban.mp4
 15:12:47 === result: {"a-boat-sw": "have", "b-anchor-drop": "have", "c-swimmer-glow": "have", "d-kayak-ban": "have"}  new paid tasks this run: 0
+15:32:45 === 12-swim-only-one: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+15:32:45 a-boat-sw: SKIP — already have out/12-swim-only-one/a-boat-sw.mp4
+15:32:45 b-anchor-drop: SKIP — already have out/12-swim-only-one/b-anchor-drop.mp4
+15:32:45 c-swimmer-glow: SKIP — already have out/12-swim-only-one/c-swimmer-glow.mp4
+15:32:45 d-kayak-ban: SKIP — already have out/12-swim-only-one/d-kayak-ban.mp4
+15:32:45 === result: {"a-boat-sw": "have", "b-anchor-drop": "have", "c-swimmer-glow": "have", "d-kayak-ban": "have"}  new paid tasks this run: 0

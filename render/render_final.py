@@ -229,7 +229,7 @@ def main():
         end = ov[i + 1][1] if (i + 1) in ov else (audio_end + 0.3)
         tag = f"w{i}" if i < len(wt) - 1 else "wlast"
         fc.append(f"[{src}:v]setpts=PTS-STARTPTS[ov_w{i}]")
-        fc.append(f"[{cur}][ov_w{i}]overlay=enable='between(t,{a:.3f},{end:.3f})':x=0:y=0[{tag}]")
+        fc.append(f"[{cur}][ov_w{i}]overlay=enable='gte(t,{a:.3f})*lt(t,{end:.3f})':x=0:y=0[{tag}]")
         cur = tag
     # CTA overlay at the end
     fc.append(f"[{cta_input_idx}:v]setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.3:alpha=1[ov_cta]")

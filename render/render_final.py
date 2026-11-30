@@ -192,6 +192,14 @@ def main():
     if not os.path.exists(bed_path):
         candidates = sorted(glob.glob(os.path.join(sfx_dir, "bed-*.mp3")))
         bed_path = candidates[-1] if candidates else None
+    # Music (clips branch music/*.mp3, YouTube Audio Library, no attribution) replaces the ambient bed.
+    # Track is picked deterministically per script so a re-render keeps the same song.
+    music = sorted(glob.glob(os.path.join(clips_root, "music", "*.mp3")))
+    is_music = bool(music) and os.environ.get("MUSIC", "on") != "off"
+    if is_music:
+        import hashlib
+        bed_path = music[int(hashlib.md5(s["id"].encode()).hexdigest(), 16) % len(music)]
+        print(f"[final] music: {os.path.basename(bed_path)}")
     whoosh_path = os.path.join(sfx_dir, "whoosh.mp3")
     whoosh_path = whoosh_path if os.path.exists(whoosh_path) else None
 
@@ -206,7 +214,7 @@ def main():
         inputs += ["-loop", "1", "-i", ov[i][0]]  # index n+3+i
     bed_idx = None; whoosh_idx = None
     if bed_path:
-        inputs += ["-i", bed_path]
+        inputs += (["-ss", "6"] if is_music else []) + ["-i", bed_path]
         bed_idx = n + 3 + len(wt)  # clips(n) + voice(1) + bubble(1) + cta(1) + word overlays(len(wt))
     if whoosh_path:
         inputs += ["-stream_loop", "-1", "-i", whoosh_path]
@@ -246,7 +254,7 @@ def main():
     audio_parts.append(f"[{n}:a]atempo={SPEED},adelay={int(LEAD*1000)}:all=1,volume=1.0[voice]")
     amap = ["[voice]"]
     if bed_idx is not None:
-        audio_parts.append(f"[{bed_idx}:a]volume=0.12,atrim=duration={total:.2f},afade=t=out:st={total-0.6:.2f}:d=0.6[bed]")
+        audio_parts.append(f"[{bed_idx}:a]volume={0.16 if is_music else 0.12},atrim=duration={total:.2f},afade=t=in:st=0:d=0.4,afade=t=out:st={total-0.6:.2f}:d=0.6[bed]")
         amap.append("[bed]")
     # Whoosh at each clip transition (every per_clip seconds, from clip 1 onward)
     whoosh_tags = []

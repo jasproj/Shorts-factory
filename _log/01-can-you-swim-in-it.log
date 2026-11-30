@@ -123,3 +123,10 @@
 19:19:18 d-boat: SKIP — already have out/01-can-you-swim-in-it/d-boat.mp4
 19:19:18 e-swim: SKIP — already have out/01-can-you-swim-in-it/e-swim.mp4
 19:19:18 === result: {"a-paddle": "have", "b-mangrove": "have", "c-hand": "have", "d-boat": "have", "e-swim": "have"}  new paid tasks this run: 0
+19:22:08 === 01-can-you-swim-in-it: 5 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:22:08 a-paddle: SKIP — already have out/01-can-you-swim-in-it/a-paddle.mp4
+19:22:08 b-mangrove: SKIP — already have out/01-can-you-swim-in-it/b-mangrove.mp4
+19:22:08 c-hand: SKIP — already have out/01-can-you-swim-in-it/c-hand.mp4
+19:22:08 d-boat: SKIP — already have out/01-can-you-swim-in-it/d-boat.mp4
+19:22:08 e-swim: SKIP — already have out/01-can-you-swim-in-it/e-swim.mp4
+19:22:08 === result: {"a-paddle": "have", "b-mangrove": "have", "c-hand": "have", "d-boat": "have", "e-swim": "have"}  new paid tasks this run: 0

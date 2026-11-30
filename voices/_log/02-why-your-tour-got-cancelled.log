@@ -15,3 +15,6 @@
 19:21:02 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_multilingual_v2, len(vo)=43w
 19:21:02 02-why-your-tour-got-cancelled / laura-upbeat: SKIP — already have out/voices/02-why-your-tour-got-cancelled/laura-upbeat-85acbc14.mp3
 19:21:02 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+01:59:30 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_multilingual_v2, len(vo)=43w
+01:59:30 02-why-your-tour-got-cancelled / laura-upbeat: SKIP — already have out/voices/02-why-your-tour-got-cancelled/laura-upbeat-85acbc14.mp3
+01:59:30 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

@@ -1,0 +1,8 @@
+18:37:19 === 14-private-catamaran: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:37:19 a-aerial-0: request 01a22dbf-45db-7310-816c-529f542cf4a0 queued
+18:39:21 a-aerial-0: saved out/14-private-catamaran/a-aerial-0.mp4 (4706 KB, 121s)
+18:39:21 b-group-1: request 01a22dc1-2075-7fd1-ad8c-e89aad37622e queued
+18:41:07 b-group-1: saved out/14-private-catamaran/b-group-1.mp4 (5326 KB, 106s)
+18:41:07 c-person-2: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:07 d-friends-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:07 === result: {"a-aerial-0": "new", "b-group-1": "new", "c-person-2": "failed", "d-friends-3": "failed"}  new paid tasks this run: 2

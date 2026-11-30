@@ -1,0 +1,12 @@
+{
+ "a-aerial-0-1426cf0c": {
+  "request_id": "01a22dbf-45db-7310-816c-529f542cf4a0",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dbf-45db-7310-816c-529f542cf4a0/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dbf-45db-7310-816c-529f542cf4a0"
+ },
+ "b-group-1-782b6845": {
+  "request_id": "01a22dc1-2075-7fd1-ad8c-e89aad37622e",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dc1-2075-7fd1-ad8c-e89aad37622e/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dc1-2075-7fd1-ad8c-e89aad37622e"
+ }
+}

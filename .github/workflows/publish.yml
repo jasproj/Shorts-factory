@@ -7,6 +7,11 @@ on:
   push:
     branches: [main]
     paths: ["render/render_final.py", ".github/workflows/publish.yml"]
+  schedule:
+    # 9:07a, 1:07p, 6:07p EST — one Short per slot
+    - cron: "7 14 * * *"
+    - cron: "7 18 * * *"
+    - cron: "7 23 * * *"
   workflow_dispatch:
     inputs:
       privacy:
@@ -47,12 +52,14 @@ jobs:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           PRIVACY: ${{ github.event.inputs.privacy || 'public' }}
+          PER_RUN: ${{ github.event_name == 'schedule' && '1' || '99' }}
         run: |
           mkdir -p out/shorts
           any=0
           DAILY_CAP=${DAILY_CAP:-3}
           uploaded_today=$(grep -l "^$(date -u +%Y-%m-%d)" uploaded_markers/*.txt 2>/dev/null | wc -l)
-          echo "Daily cap: $DAILY_CAP, uploaded today so far: $uploaded_today"
+          echo "Daily cap: $DAILY_CAP, uploaded today so far: $uploaded_today, per-run: $PER_RUN"
+          uploaded_run=0
           for shots in clips/shots/*.json; do
             sid=$(basename "$shots" .json)
             key=$(echo "$sid" | cut -d- -f1)
@@ -60,6 +67,10 @@ jobs:
             # already uploaded?
             if [ -f "$marker" ]; then
               echo "skip $sid (uploaded: $(cat "$marker"))"
+              continue
+            fi
+            if [ "$uploaded_run" -ge "$PER_RUN" ]; then
+              echo "skip $sid (per-run limit $PER_RUN hit)"
               continue
             fi
             if [ "$uploaded_today" -ge "$DAILY_CAP" ]; then
@@ -103,6 +114,7 @@ jobs:
               date -u +"%Y-%m-%dT%H:%M:%SZ $url" > "$marker"
               any=1
               uploaded_today=$((uploaded_today + 1))
+              uploaded_run=$((uploaded_run + 1))
             fi
           done
           # Push upload markers

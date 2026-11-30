@@ -21,3 +21,6 @@
 19:20:45 === 17-sportfishing: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
 19:20:45 a-a-0: SKIP — already have out/17-sportfishing/a-a-0.mp4
 19:20:45 b-close-up-1: SKIP — already have out/17-sportfishing/b-close-up-1.mp4
+19:23:02 === 17-sportfishing: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:23:02 a-a-0: SKIP — already have out/17-sportfishing/a-a-0.mp4
+19:23:02 b-close-up-1: SKIP — already have out/17-sportfishing/b-close-up-1.mp4

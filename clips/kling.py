@@ -239,7 +239,12 @@ def main():
             if not files: continue
             tmp = dest + ".src.mp4"
             os.makedirs(os.path.dirname(dest), exist_ok=True)
-            urllib.request.urlretrieve(files[0]["link"], tmp)
+            try:
+                rq = urllib.request.Request(files[0]["link"], headers={"User-Agent": "shorts-factory/1.0 (+https://github.com/jasproj/Shorts-factory)"})
+                with urllib.request.urlopen(rq, timeout=120) as r, open(tmp, "wb") as fo:
+                    shutil.copyfileobj(r, fo)
+            except Exception as e:
+                log(f"{shot['id']}: pexels video {v['id']} download failed ({e}), trying next"); continue
             rc = subprocess.call(["ffmpeg", "-loglevel", "error", "-y", "-ss", "0.5", "-i", tmp, "-t", "6", "-an",
                                   "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30",
                                   "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", dest])

@@ -18,5 +18,10 @@
   "request_id": "01a22a36-a7ec-7952-bad9-1437ba5ba895",
   "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22a36-a7ec-7952-bad9-1437ba5ba895/status",
   "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22a36-a7ec-7952-bad9-1437ba5ba895"
+ },
+ "b-ferry-471343af": {
+  "request_id": "01a22a3a-434d-7900-b8d1-46010fa3d485",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22a3a-434d-7900-b8d1-46010fa3d485/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22a3a-434d-7900-b8d1-46010fa3d485"
  }
 }

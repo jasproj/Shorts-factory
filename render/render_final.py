@@ -15,7 +15,7 @@ Polish applied here:
 - Dynamic clip trim so background matches voice length (min 1.8s/clip).
 - Sound design: subtle ambient bed under voice, soft whooshes at each clip cut.
 
-  python3 render/render_final.py 01 laura-upbeat out/
+  python3 render/render_final.py 01 serena-intimate out/
 """
 import glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

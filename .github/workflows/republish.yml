@@ -75,7 +75,7 @@ jobs:
           # remove stale voice MP3 on clips branch so voices workflow regenerates
           git fetch origin clips:clips-local
           git worktree add clips_wt clips-local
-          rm -f clips_wt/voices/${key}/laura-upbeat-*.mp3 2>/dev/null || true
+          rm -f clips_wt/voices/${key}/serena-intimate-*.mp3 2>/dev/null || true
           if [ -n "$(cd clips_wt && git status --porcelain)" ]; then
             (cd clips_wt && git add -A && git commit -qm "republish: drop stale voice for $key")
             for i in 1 2 3 4 5; do

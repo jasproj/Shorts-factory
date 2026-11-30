@@ -74,12 +74,12 @@ jobs:
               continue
             fi
             # voice present?
-            if ! ls clips_out/voices/"$sid"/laura-upbeat-*.mp3 >/dev/null 2>&1; then
+            if ! ls clips_out/voices/"$sid"/serena-intimate-*.mp3 >/dev/null 2>&1; then
               echo "skip $sid (no voice yet)"
               continue
             fi
             echo "=== building $sid ==="
-            python3 render/render_final.py "$key" "laura-upbeat" out/shorts
+            python3 render/render_final.py "$key" "serena-intimate" out/shorts
             mp4="out/shorts/${sid}.mp4"
             ls -l "$mp4"
             # Title/description per script — pull bubble+vo hook into title

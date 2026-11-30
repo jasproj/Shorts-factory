@@ -30,22 +30,26 @@ jobs:
       - name: Generate voice samples for every shot list
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_MODEL: eleven_v3
+          VOICE_ID: pMsXgVXv3BLzUgSXRplE
+          VOICE_SLUG: serena-intimate
         run: |
           rc=0
           for f in clips/shots/*.json; do
             key=$(basename "$f" .json | cut -d- -f1)
-            python3 voice/tts.py scripts/batch-01.json "$key" --voices "FGY2WhTYpPnrIDTdsKH5" --out out/voices || rc=$?
+            python3 voice/tts.py scripts/batch-01.json "$key" --voices "$VOICE_ID" --out out/voices || rc=$?
           done
           exit $rc
       - name: Generate ambient beds for needed durations + whoosh
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          VOICE_SLUG: serena-intimate
         run: |
           mkdir -p out/sfx
           # One whoosh, reused
           [ -f out/sfx/whoosh.mp3 ] || python3 voice/sfx.py whoosh out/sfx/whoosh.mp3 || true
           # Per-voice-duration bed: round to nearest integer
-          for j in out/voices/*/laura-upbeat-*.json; do
+          for j in out/voices/*/${VOICE_SLUG}-*.json; do
             [ -f "$j" ] || continue
             dur=$(python3 -c "import json,sys; print(int(round(json.load(open(sys.argv[1]))['duration']+1)))" "$j")
             [ -f "out/sfx/bed-${dur}.mp3" ] || python3 voice/sfx.py bed "$dur" "out/sfx/bed-${dur}.mp3" || true

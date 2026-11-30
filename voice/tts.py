@@ -8,12 +8,15 @@ Spend guards: a matching (voice_id, text) file already present is skipped; MAX_T
 import argparse, base64, hashlib, json, os, sys, time, urllib.error, urllib.request
 
 BASE = "https://api.elevenlabs.io/v1"
-MODEL = os.environ.get("ELEVEN_MODEL", "eleven_multilingual_v2")
+MODEL = os.environ.get("ELEVEN_MODEL", "eleven_v3")
 MAX_TTS = int(os.environ.get("MAX_TTS", "10"))
 LOG = None
 
 VOICES = {
     "FGY2WhTYpPnrIDTdsKH5": "laura-upbeat",
+    "pMsXgVXv3BLzUgSXRplE": "serena-intimate",
+    "XB0fDUnXU5powFXDhCwa": "charlotte-sultry",
+    "piTKgcLEGmPE4e6mEKli": "nicole-whisper",
     "cgSgspJ2msm6clMCkdW9": "jessica-expressive",
     "9BWtsMINqrJLrRacOk9x": "aria-expressive",
     "21m00Tcm4TlvDq8ikWAM": "rachel-calm",
@@ -102,7 +105,7 @@ def make(script, voice_id, out_dir):
     if make.spent >= MAX_TTS:
         log(f"{script['id']} / {label}: NOT STARTED — MAX_TTS={MAX_TTS} reached this run"); return "capped"
     req_body = {"text": script["vo"], "model_id": MODEL,
-                "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.35, "use_speaker_boost": True}}
+                "voice_settings": {"stability": 0.5 if MODEL != "eleven_v3" else 0.5, "similarity_boost": 0.75, "style": 0.35, "use_speaker_boost": True}}
     if make.pron:
         req_body["pronunciation_dictionary_locators"] = [make.pron]
     code, resp = call(
@@ -132,7 +135,7 @@ def main():
     global LOG
     ap = argparse.ArgumentParser()
     ap.add_argument("queue"); ap.add_argument("key")
-    ap.add_argument("--voices", default="FGY2WhTYpPnrIDTdsKH5,cgSgspJ2msm6clMCkdW9,9BWtsMINqrJLrRacOk9x")
+    ap.add_argument("--voices", default="pMsXgVXv3BLzUgSXRplE")
     ap.add_argument("--out", default="out/voices")
     a = ap.parse_args()
     q = json.load(open(a.queue))

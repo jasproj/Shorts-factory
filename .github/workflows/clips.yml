@@ -3,7 +3,7 @@ name: Generate clips (Kling)
 on:
   push:
     branches: [main]
-    paths: ["clips/shots/**", "clips/kling.py"]
+    paths: ["clips/shots/**", "clips/kling.py", ".github/workflows/clips.yml"]
   workflow_dispatch:
 
 permissions:
@@ -12,9 +12,26 @@ permissions:
 concurrency: clips
 
 jobs:
-  generate:
+  list:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    outputs:
+      shots: ${{ steps.ls.outputs.shots }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ls
+        run: echo "shots=$(ls clips/shots/*.json | python3 -c 'import sys,json;print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"
+
+  # one job per script: no single job can hit the 1h limit, and finished
+  # scripts cost nothing (kling.py skips clips it already has)
+  generate:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shots: ${{ fromJSON(needs.list.outputs.shots) }}
     steps:
       - uses: actions/checkout@v4
       - name: Open the clips branch
@@ -32,9 +49,7 @@ jobs:
           KLING_ACCESS_KEY: ${{ secrets.KLING_ACCESS_KEY }}
           KLING_SECRET_KEY: ${{ secrets.KLING_SECRET_KEY }}
         run: |
-          rc=0
-          for f in clips/shots/*.json; do python3 clips/kling.py "$f" --out out || rc=$?; done
-          exit $rc
+          python3 clips/kling.py "${{ matrix.shots }}" --out out
       - name: Save clips and log
         if: always()
         run: |
@@ -42,7 +57,7 @@ jobs:
           git config user.name "shorts-factory"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -qm "Clips run ${GITHUB_RUN_ID}"
+          git diff --cached --quiet || git commit -qm "Clips run ${GITHUB_RUN_ID} $(basename ${{ matrix.shots }} .json)"
           # Retry push with rebase if clips branch moved during our run
           for i in 1 2 3 4 5; do
             if git push origin clips; then break; fi

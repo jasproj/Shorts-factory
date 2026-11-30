@@ -32,3 +32,13 @@
 01:59:13 d-fajardo-mangrove: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 01:59:14 e-san-juan-night: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 01:59:14 === result: {"a-bright-glow": "have", "b-ferry": "failed", "c-plane-vieques": "failed", "d-fajardo-mangrove": "failed", "e-san-juan-night": "failed"}  new paid tasks this run: 0
+02:01:21 === 03-which-one-is-brightest: 5 shots, provider=fal, model=fal-ai/kling-video/v3/pro/text-to-video
+02:01:21 a-bright-glow: SKIP — already have out/03-which-one-is-brightest/a-bright-glow.mp4
+02:01:22 b-ferry: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+02:01:22 c-plane-vieques: request 01a22a2f-738c-7b92-a5b5-9c6c152dc043 queued
+02:07:11 c-plane-vieques: saved out/03-which-one-is-brightest/c-plane-vieques.mp4 (5209 KB, 348s)
+02:07:11 d-fajardo-mangrove: request 01a22a34-c75c-7b13-93fe-bfdf6652b7a3 queued
+02:09:14 d-fajardo-mangrove: saved out/03-which-one-is-brightest/d-fajardo-mangrove.mp4 (11345 KB, 122s)
+02:09:14 e-san-juan-night: request 01a22a36-a7ec-7952-bad9-1437ba5ba895 queued
+02:12:16 e-san-juan-night: saved out/03-which-one-is-brightest/e-san-juan-night.mp4 (5089 KB, 181s)
+02:12:16 === result: {"a-bright-glow": "have", "b-ferry": "failed", "c-plane-vieques": "new", "d-fajardo-mangrove": "new", "e-san-juan-night": "new"}  new paid tasks this run: 3

@@ -27,3 +27,9 @@
 19:22:53 a-aerial-0: SKIP — already have out/15-yacht-65/a-aerial-0.mp4
 19:22:53 b-group-1: SKIP — already have out/15-yacht-65/b-group-1.mp4
 19:22:53 c-captain-2: SKIP — already have out/15-yacht-65/c-captain-2.mp4
+19:28:28 === 15-yacht-65: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:28:28 a-aerial-0: SKIP — already have out/15-yacht-65/a-aerial-0.mp4
+19:28:28 b-group-1: SKIP — already have out/15-yacht-65/b-group-1.mp4
+19:28:28 c-captain-2: SKIP — already have out/15-yacht-65/c-captain-2.mp4
+19:28:32 d-grilled-3: PEXELS 9750732 by KoolShooters (https://www.pexels.com/video/a-person-grilling-barbeques-9750732/) $0
+19:28:32 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-captain-2": "have", "d-grilled-3": "have"}  new paid tasks this run: 0

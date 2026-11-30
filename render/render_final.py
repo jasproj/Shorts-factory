@@ -29,8 +29,8 @@ GLOW = (90, 255, 220)     # highlight colour
 WHITE = (255, 255, 255)
 font = lambda p, sz: ImageFont.truetype(p, sz)
 
-WORDS_ON_SCREEN = 3   # rolling window of recent words
-WORD_FONT_PX = 110
+WORDS_PER_PAGE = 6    # caption page size (was a 3-word rolling window)
+WORD_FONT_PX = 96
 BUBBLE_TOP = 330
 
 
@@ -64,40 +64,45 @@ def is_highlight(word, highlights):
     return False
 
 
+def pages_of(words, max_words=WORDS_PER_PAGE):
+    """Group words into caption pages: up to max_words, and a sentence end closes a page."""
+    pages, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(i)
+        ends = lambda k: k < len(words) and re.search(r"[.?!]$", words[k])
+        # don't strand 1-2 words: stretch the page to finish a sentence that ends within 2 words
+        if re.search(r"[.?!]$", w) or (len(cur) >= max_words and not ((ends(i + 1) or ends(i + 2)) and len(cur) < max_words + 2)):
+            pages.append(cur); cur = []
+    return pages + ([cur] if cur else [])
+
+
 def word_card_png(word_states, current_idx, highlights, out):
-    """Render the caption frame for the word at current_idx.
-    word_states is the list of all spoken words in order. We show a rolling window
-    ending at the current word, with the current word highlighted."""
-    start = max(0, current_idx - WORDS_ON_SCREEN + 1)
-    visible = word_states[start:current_idx + 1]
+    """Render the caption frame for the word at current_idx: the whole page that contains
+    it stays on screen (readable ahead), with the current word highlighted."""
+    page = next(p for p in pages_of(word_states) if current_idx in p)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     f = font(FB, WORD_FONT_PX)
-    # Layout: single centered line of up to 3 words, wraps to a second line if too wide
     sp = d.textlength(" ", font=f)
-    total = sum(d.textlength(w, font=f) for w in visible) + sp * (len(visible) - 1)
-    if total <= W - 100:
-        y = 1100
-        x = W // 2 - total / 2
-        for i, w in enumerate(visible):
-            absolute_idx = start + i
-            col = GLOW if (absolute_idx == current_idx or is_highlight(w, highlights)) else WHITE
-            d.text((x, y), w, font=f, fill=col + (255,), stroke_width=9, stroke_fill=(0, 0, 0, 255))
+    # wrap by pixel width
+    lines, cur, cw = [], [], 0.0
+    for i in page:
+        ww = d.textlength(word_states[i], font=f)
+        if cur and cw + sp + ww > W - 120:
+            lines.append(cur); cur, cw = [], 0.0
+        cw = cw + (sp if cur else 0) + ww; cur.append(i)
+    if cur: lines.append(cur)
+    lh = int(WORD_FONT_PX * 1.2)
+    y = 1120 - lh * (len(lines) - 1) // 2
+    for line in lines:
+        tw = sum(d.textlength(word_states[i], font=f) for i in line) + sp * (len(line) - 1)
+        x = W // 2 - tw / 2
+        for i in line:
+            w = word_states[i]
+            col = GLOW if (i == current_idx or is_highlight(w, highlights)) else WHITE
+            d.text((x, y), w, font=f, fill=col + (255,), stroke_width=8, stroke_fill=(0, 0, 0, 255))
             x += d.textlength(w, font=f) + sp
-    else:
-        # wrap to 2 lines when too wide (edge case for long words)
-        lines = wrap_words(visible, 14)
-        y = 1040
-        for line in lines:
-            ws = line.split()
-            tw = sum(d.textlength(w, font=f) for w in ws) + sp * (len(ws) - 1)
-            x = W // 2 - tw / 2
-            for w in ws:
-                absolute_idx = start + visible.index(w) if w in visible else current_idx
-                col = GLOW if (absolute_idx == current_idx or is_highlight(w, highlights)) else WHITE
-                d.text((x, y), w, font=f, fill=col + (255,), stroke_width=9, stroke_fill=(0, 0, 0, 255))
-                x += d.textlength(w, font=f) + sp
-            y += int(WORD_FONT_PX * 1.15)
+        y += lh
     lay.save(out)
 
 

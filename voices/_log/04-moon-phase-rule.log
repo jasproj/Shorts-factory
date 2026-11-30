@@ -13,3 +13,6 @@
 14:26:05 === 04-moon-phase-rule: 1 voices, model=eleven_v3, len(vo)=42w
 14:26:09 04-moon-phase-rule / serena-intimate: saved 234KB, 42 words, 14.96s
 14:26:09 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+15:13:52 === 04-moon-phase-rule: 1 voices, model=eleven_v3, len(vo)=42w
+15:13:52 04-moon-phase-rule / serena-intimate: SKIP — already have out/voices/04-moon-phase-rule/serena-intimate-4411d612.mp3
+15:13:52 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

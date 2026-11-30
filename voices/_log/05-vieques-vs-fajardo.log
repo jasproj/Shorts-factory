@@ -13,3 +13,6 @@
 14:26:10 === 05-vieques-vs-fajardo: 1 voices, model=eleven_v3, len(vo)=41w
 14:26:15 05-vieques-vs-fajardo / serena-intimate: saved 288KB, 41 words, 18.40s
 14:26:15 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+15:13:52 === 05-vieques-vs-fajardo: 1 voices, model=eleven_v3, len(vo)=41w
+15:13:52 05-vieques-vs-fajardo / serena-intimate: SKIP — already have out/voices/05-vieques-vs-fajardo/serena-intimate-081a1ba0.mp3
+15:13:52 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

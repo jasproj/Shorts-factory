@@ -51,3 +51,6 @@
 14:25:51 === 01-can-you-swim-in-it: 1 voices, model=eleven_v3, len(vo)=42w
 14:25:56 01-can-you-swim-in-it / serena-intimate: saved 258KB, 42 words, 16.48s
 14:25:56 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+15:13:52 === 01-can-you-swim-in-it: 1 voices, model=eleven_v3, len(vo)=42w
+15:13:52 01-can-you-swim-in-it / serena-intimate: SKIP — already have out/voices/01-can-you-swim-in-it/serena-intimate-fac4ade7.mp3
+15:13:52 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

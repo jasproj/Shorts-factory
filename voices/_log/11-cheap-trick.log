@@ -13,3 +13,6 @@
 14:26:38 === 11-cheap-trick: 1 voices, model=eleven_v3, len(vo)=42w
 14:26:43 11-cheap-trick / serena-intimate: saved 259KB, 42 words, 16.56s
 14:26:43 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+15:13:52 === 11-cheap-trick: 1 voices, model=eleven_v3, len(vo)=42w
+15:13:52 11-cheap-trick / serena-intimate: SKIP — already have out/voices/11-cheap-trick/serena-intimate-2055241d.mp3
+15:13:52 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

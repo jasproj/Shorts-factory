@@ -4,3 +4,9 @@
 18:42:11 c-sea-2: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:42:11 d-smiling-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:42:11 === result: {"a-instructor-0": "failed", "b-beginner-1": "failed", "c-sea-2": "failed", "d-smiling-3": "failed"}  new paid tasks this run: 0
+19:00:39 === 22-try-scuba: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:00:39 a-instructor-0: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:00:39 b-beginner-1: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:00:39 c-sea-2: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:00:39 d-smiling-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:00:39 === result: {"a-instructor-0": "failed", "b-beginner-1": "failed", "c-sea-2": "failed", "d-smiling-3": "failed"}  new paid tasks this run: 0

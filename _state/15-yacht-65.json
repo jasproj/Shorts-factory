@@ -1,0 +1,17 @@
+{
+ "a-aerial-0-6d8fba2c": {
+  "request_id": "01a22dbf-4e15-7f90-b551-8df88be425cc",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dbf-4e15-7f90-b551-8df88be425cc/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dbf-4e15-7f90-b551-8df88be425cc"
+ },
+ "b-group-1-6f344565": {
+  "request_id": "01a22dc0-f1d8-73d2-be8c-34fa413d169a",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dc0-f1d8-73d2-be8c-34fa413d169a/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dc0-f1d8-73d2-be8c-34fa413d169a"
+ },
+ "c-captain-2-4ce0135d": {
+  "request_id": "01a22dc2-200b-7651-aad4-c790c9f8bca9",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dc2-200b-7651-aad4-c790c9f8bca9/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22dc2-200b-7651-aad4-c790c9f8bca9"
+ }
+}

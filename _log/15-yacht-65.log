@@ -1,0 +1,9 @@
+18:37:21 === 15-yacht-65: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:37:21 a-aerial-0: request 01a22dbf-4e15-7f90-b551-8df88be425cc queued
+18:39:09 a-aerial-0: saved out/15-yacht-65/a-aerial-0.mp4 (6177 KB, 107s)
+18:39:09 b-group-1: request 01a22dc0-f1d8-73d2-be8c-34fa413d169a queued
+18:40:26 b-group-1: saved out/15-yacht-65/b-group-1.mp4 (3593 KB, 77s)
+18:40:26 c-captain-2: request 01a22dc2-200b-7651-aad4-c790c9f8bca9 queued
+18:41:58 c-captain-2: saved out/15-yacht-65/c-captain-2.mp4 (3873 KB, 92s)
+18:41:58 d-grilled-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:58 === result: {"a-aerial-0": "new", "b-group-1": "new", "c-captain-2": "new", "d-grilled-3": "failed"}  new paid tasks this run: 3

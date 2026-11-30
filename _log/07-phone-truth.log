@@ -50,3 +50,9 @@
 19:19:44 c-sparkles-real: SKIP — already have out/07-phone-truth/c-sparkles-real.mp4
 19:19:44 d-phone-away: SKIP — already have out/07-phone-truth/d-phone-away.mp4
 19:19:44 === result: {"a-dark-struggle": "have", "b-eye-watching": "have", "c-sparkles-real": "have", "d-phone-away": "have"}  new paid tasks this run: 0
+19:22:25 === 07-phone-truth: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:22:25 a-dark-struggle: SKIP — already have out/07-phone-truth/a-dark-struggle.mp4
+19:22:25 b-eye-watching: SKIP — already have out/07-phone-truth/b-eye-watching.mp4
+19:22:25 c-sparkles-real: SKIP — already have out/07-phone-truth/c-sparkles-real.mp4
+19:22:25 d-phone-away: SKIP — already have out/07-phone-truth/d-phone-away.mp4
+19:22:25 === result: {"a-dark-struggle": "have", "b-eye-watching": "have", "c-sparkles-real": "have", "d-phone-away": "have"}  new paid tasks this run: 0

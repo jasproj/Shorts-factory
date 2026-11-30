@@ -7,3 +7,9 @@
 18:41:58 c-captain-2: saved out/15-yacht-65/c-captain-2.mp4 (3873 KB, 92s)
 18:41:58 d-grilled-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:41:58 === result: {"a-aerial-0": "new", "b-group-1": "new", "c-captain-2": "new", "d-grilled-3": "failed"}  new paid tasks this run: 3
+18:59:54 === 15-yacht-65: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:59:54 a-aerial-0: SKIP — already have out/15-yacht-65/a-aerial-0.mp4
+18:59:54 b-group-1: SKIP — already have out/15-yacht-65/b-group-1.mp4
+18:59:54 c-captain-2: SKIP — already have out/15-yacht-65/c-captain-2.mp4
+18:59:54 d-grilled-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+18:59:54 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-captain-2": "have", "d-grilled-3": "failed"}  new paid tasks this run: 0

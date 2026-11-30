@@ -1,5 +1,5 @@
 name: Generate clips (Kling)
-# pexels key rotated 2026-11-30
+# pexels key set via gh prompt 2026-11-30
 
 on:
   push:

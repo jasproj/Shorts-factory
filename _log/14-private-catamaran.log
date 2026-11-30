@@ -6,3 +6,9 @@
 18:41:07 c-person-2: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:41:07 d-friends-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
 18:41:07 === result: {"a-aerial-0": "new", "b-group-1": "new", "c-person-2": "failed", "d-friends-3": "failed"}  new paid tasks this run: 2
+18:59:49 === 14-private-catamaran: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:59:49 a-aerial-0: SKIP — already have out/14-private-catamaran/a-aerial-0.mp4
+18:59:49 b-group-1: SKIP — already have out/14-private-catamaran/b-group-1.mp4
+18:59:49 c-person-2: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+18:59:50 d-friends-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+18:59:50 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-person-2": "failed", "d-friends-3": "failed"}  new paid tasks this run: 0

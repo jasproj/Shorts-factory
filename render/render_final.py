@@ -131,7 +131,8 @@ def main():
 
     LEAD = 0.3
     timings = json.load(open(tim))["words"]
-    wt = [(w, round(a + LEAD, 3), round(b + LEAD, 3)) for w, a, b in timings]
+    SPEED = float(os.environ.get("VOICE_SPEED", "1.2"))  # pitch-preserving speedup; captions scale with it
+    wt = [(w, round(a / SPEED + LEAD, 3), round(b / SPEED + LEAD, 3)) for w, a, b in timings]
     audio_end = wt[-1][2]
     total = audio_end + 0.6
 
@@ -237,7 +238,7 @@ def main():
 
     # Audio mixing
     audio_parts = []
-    audio_parts.append(f"[{n}:a]adelay={int(LEAD*1000)}:all=1,volume=1.0[voice]")
+    audio_parts.append(f"[{n}:a]atempo={SPEED},adelay={int(LEAD*1000)}:all=1,volume=1.0[voice]")
     amap = ["[voice]"]
     if bed_idx is not None:
         audio_parts.append(f"[{bed_idx}:a]volume=0.12,atrim=duration={total:.2f},afade=t=out:st={total-0.6:.2f}:d=0.6[bed]")

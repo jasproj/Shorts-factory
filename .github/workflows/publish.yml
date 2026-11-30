@@ -57,7 +57,15 @@ jobs:
           mkdir -p out/shorts
           any=0
           DAILY_CAP=${DAILY_CAP:-3}
-          uploaded_today=$(grep -l "^$(date -u +%Y-%m-%d)" uploaded_markers/*.txt 2>/dev/null | wc -l)
+          # count by Eastern-time day (matches YouTube Studio), not UTC
+          uploaded_today=$(python3 -c "
+          import glob,datetime as d,zoneinfo as z
+          ny=z.ZoneInfo('America/New_York'); today=d.datetime.now(ny).date(); n=0
+          for f in glob.glob('uploaded_markers/*.txt'):
+              ts=open(f).read().split()[0]
+              try: n+=d.datetime.fromisoformat(ts.replace('Z','+00:00')).astimezone(ny).date()==today
+              except Exception: pass
+          print(n)")
           echo "Daily cap: $DAILY_CAP, uploaded today so far: $uploaded_today, per-run: $PER_RUN"
           uploaded_run=0
           for shots in clips/shots/*.json; do

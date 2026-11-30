@@ -1,4 +1,5 @@
 name: Generate clips (Kling)
+# pexels key rotated 2026-11-30
 
 on:
   push:

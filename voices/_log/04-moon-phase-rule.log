@@ -1,3 +1,6 @@
 11:20:41 === 04-moon-phase-rule: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
 11:20:43 04-moon-phase-rule / laura-upbeat: saved 210KB, 42 words, 13.42s
 11:20:43 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 04-moon-phase-rule: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
+12:21:41 04-moon-phase-rule / laura-upbeat: SKIP — already have out/voices/04-moon-phase-rule/laura-upbeat-1601f43b.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

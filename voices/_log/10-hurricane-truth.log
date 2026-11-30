@@ -1,3 +1,6 @@
 11:20:49 === 10-hurricane-truth: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
 11:20:51 10-hurricane-truth / laura-upbeat: saved 251KB, 42 words, 16.02s
 11:20:51 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 10-hurricane-truth: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
+12:21:41 10-hurricane-truth / laura-upbeat: SKIP — already have out/voices/10-hurricane-truth/laura-upbeat-a1b28d99.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

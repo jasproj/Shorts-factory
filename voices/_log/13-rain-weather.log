@@ -1,3 +1,6 @@
 11:20:54 === 13-rain-weather: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
 11:20:55 13-rain-weather / laura-upbeat: saved 232KB, 42 words, 14.81s
 11:20:55 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 13-rain-weather: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
+12:21:41 13-rain-weather / laura-upbeat: SKIP — already have out/voices/13-rain-weather/laura-upbeat-81c861bb.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

@@ -1,3 +1,6 @@
 11:20:44 === 06-glow-science: 1 voices, model=eleven_multilingual_v2, len(vo)=40w
 11:20:46 06-glow-science / laura-upbeat: saved 265KB, 40 words, 16.90s
 11:20:46 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 06-glow-science: 1 voices, model=eleven_multilingual_v2, len(vo)=40w
+12:21:41 06-glow-science / laura-upbeat: SKIP — already have out/voices/06-glow-science/laura-upbeat-79df8f6a.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

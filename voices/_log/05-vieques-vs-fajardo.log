@@ -1,3 +1,6 @@
 11:20:43 === 05-vieques-vs-fajardo: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
 11:20:44 05-vieques-vs-fajardo / laura-upbeat: saved 276KB, 41 words, 17.65s
 11:20:44 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 05-vieques-vs-fajardo: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
+12:21:41 05-vieques-vs-fajardo / laura-upbeat: SKIP — already have out/voices/05-vieques-vs-fajardo/laura-upbeat-78a4299b.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

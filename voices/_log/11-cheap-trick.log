@@ -1,3 +1,6 @@
 11:20:51 === 11-cheap-trick: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
 11:20:52 11-cheap-trick / laura-upbeat: saved 252KB, 42 words, 16.11s
 11:20:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 11-cheap-trick: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
+12:21:41 11-cheap-trick / laura-upbeat: SKIP — already have out/voices/11-cheap-trick/laura-upbeat-87feb2f6.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

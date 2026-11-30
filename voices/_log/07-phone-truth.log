@@ -1,3 +1,6 @@
 11:20:46 === 07-phone-truth: 1 voices, model=eleven_multilingual_v2, len(vo)=40w
 11:20:47 07-phone-truth / laura-upbeat: saved 222KB, 40 words, 14.21s
 11:20:47 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 07-phone-truth: 1 voices, model=eleven_multilingual_v2, len(vo)=40w
+12:21:41 07-phone-truth / laura-upbeat: SKIP — already have out/voices/07-phone-truth/laura-upbeat-521f47e6.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

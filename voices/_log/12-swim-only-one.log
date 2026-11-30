@@ -1,3 +1,6 @@
 11:20:52 === 12-swim-only-one: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
 11:20:54 12-swim-only-one / laura-upbeat: saved 258KB, 41 words, 16.49s
 11:20:54 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+12:21:41 === 12-swim-only-one: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
+12:21:41 12-swim-only-one / laura-upbeat: SKIP — already have out/voices/12-swim-only-one/laura-upbeat-f05ced64.mp3
+12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

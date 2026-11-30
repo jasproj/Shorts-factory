@@ -10,3 +10,6 @@
 14:14:38 === 07-phone-truth: 1 voices, model=eleven_v3, len(vo)=40w
 14:14:38 07-phone-truth / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "1a1069f31eae7c870a967cdf9b5faa68"}}
 14:14:38 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0
+14:26:20 === 07-phone-truth: 1 voices, model=eleven_v3, len(vo)=40w
+14:26:24 07-phone-truth / serena-intimate: saved 237KB, 40 words, 15.12s
+14:26:24 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1

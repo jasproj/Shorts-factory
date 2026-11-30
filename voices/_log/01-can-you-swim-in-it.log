@@ -48,3 +48,6 @@
 14:14:37 === 01-can-you-swim-in-it: 1 voices, model=eleven_v3, len(vo)=42w
 14:14:37 01-can-you-swim-in-it / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "f1f55f64512f55d290e50bb5ee9b4fad"}}
 14:14:37 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0
+14:25:51 === 01-can-you-swim-in-it: 1 voices, model=eleven_v3, len(vo)=42w
+14:25:56 01-can-you-swim-in-it / serena-intimate: saved 258KB, 42 words, 16.48s
+14:25:56 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1

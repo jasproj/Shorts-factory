@@ -10,3 +10,6 @@
 14:14:39 === 10-hurricane-truth: 1 voices, model=eleven_v3, len(vo)=42w
 14:14:39 10-hurricane-truth / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "608b889a007b53a2be5d6e098b8c5fe6"}}
 14:14:39 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0
+14:26:33 === 10-hurricane-truth: 1 voices, model=eleven_v3, len(vo)=42w
+14:26:38 10-hurricane-truth / serena-intimate: saved 287KB, 42 words, 18.32s
+14:26:38 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1

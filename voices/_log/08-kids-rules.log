@@ -4,3 +4,6 @@
 12:21:41 === 08-kids-rules: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
 12:21:41 08-kids-rules / laura-upbeat: SKIP — already have out/voices/08-kids-rules/laura-upbeat-fca3bd49.mp3
 12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:09:52 === 08-kids-rules: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
+14:09:52 08-kids-rules / laura-upbeat: SKIP — already have out/voices/08-kids-rules/laura-upbeat-fca3bd49.mp3
+14:09:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

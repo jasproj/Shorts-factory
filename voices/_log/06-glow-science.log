@@ -4,3 +4,6 @@
 12:21:41 === 06-glow-science: 1 voices, model=eleven_multilingual_v2, len(vo)=40w
 12:21:41 06-glow-science / laura-upbeat: SKIP — already have out/voices/06-glow-science/laura-upbeat-79df8f6a.mp3
 12:21:41 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:09:52 === 06-glow-science: 1 voices, model=eleven_multilingual_v2, len(vo)=40w
+14:09:52 06-glow-science / laura-upbeat: SKIP — already have out/voices/06-glow-science/laura-upbeat-79df8f6a.mp3
+14:09:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0

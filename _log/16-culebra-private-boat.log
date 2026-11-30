@@ -19,3 +19,7 @@
 19:07:15 c-crystal-2: SKIP — already have out/16-culebra-private-boat/c-crystal-2.mp4
 19:07:15 d-people-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
 19:07:15 === result: {"a-a-0": "have", "b-group-1": "have", "c-crystal-2": "have", "d-people-3": "failed"}  new paid tasks this run: 0
+19:20:40 === 16-culebra-private-boat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:20:40 a-a-0: SKIP — already have out/16-culebra-private-boat/a-a-0.mp4
+19:20:40 b-group-1: SKIP — already have out/16-culebra-private-boat/b-group-1.mp4
+19:20:40 c-crystal-2: SKIP — already have out/16-culebra-private-boat/c-crystal-2.mp4

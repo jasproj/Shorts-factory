@@ -19,3 +19,6 @@
 15:33:26 === 06-glow-science: 1 voices, model=eleven_v3, len(vo)=40w
 15:33:26 06-glow-science / serena-intimate: SKIP — already have out/voices/06-glow-science/serena-intimate-8a36e4a2.mp3
 15:33:26 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+16:16:49 === 06-glow-science: 1 voices, model=eleven_v3, len(vo)=42w
+16:16:55 06-glow-science / serena-intimate: saved 304KB, 42 words, 19.44s
+16:16:55 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1

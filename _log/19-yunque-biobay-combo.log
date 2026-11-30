@@ -1,0 +1,6 @@
+18:41:36 === 19-yunque-biobay-combo: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:41:36 a-tall-0: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:36 b-guide-1: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:36 c-fresh-2: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:36 d-kayakers-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:41:36 === result: {"a-tall-0": "failed", "b-guide-1": "failed", "c-fresh-2": "failed", "d-kayakers-3": "failed"}  new paid tasks this run: 0

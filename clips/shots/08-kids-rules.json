@@ -1,0 +1,26 @@
+{
+  "style": "Warm, family-safe, dusk tropical setting, cinematic",
+  "shots": [
+    {
+      "id": "a-family-kayak",
+      "seconds": 4,
+      "prompt": "Family of four in a tandem sit-on-top kayak on a calm Puerto Rico mangrove lagoon at dusk, parents paddling, two kids safely between them, warm sunset light."
+    },
+    {
+      "id": "b-helmet-vest",
+      "seconds": 4,
+      "prompt": "Close-up of small kids' yellow life vests being adjusted by a parent on a tropical beach dock, warm golden hour light."
+    },
+    {
+      "id": "c-tour-boat",
+      "seconds": 4,
+      "prompt": "A small open covered tour boat with families on board cruising calm Caribbean turquoise water in Puerto Rico at golden hour, wake behind."
+    },
+    {
+      "id": "d-mangrove-paddle",
+      "seconds": 4,
+      "prompt": "POV from a kayak paddling through a narrow mangrove channel at dusk, other kayaks ahead in silhouette, peaceful tropical scene."
+    }
+  ],
+  "id": "08-kids-rules"
+}

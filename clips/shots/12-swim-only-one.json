@@ -1,0 +1,26 @@
+{
+  "style": "Open-water tropical, cinematic travel look",
+  "shots": [
+    {
+      "id": "a-boat-sw",
+      "seconds": 4,
+      "prompt": "A small open tour boat with a few passengers heading out across calm Caribbean turquoise water in southwest Puerto Rico just after sunset, low mangrove islands on horizon."
+    },
+    {
+      "id": "b-anchor-drop",
+      "seconds": 4,
+      "prompt": "Close-up of a small boat anchor splashing into calm dark lagoon water at night with faint blue-green ripples, cinematic."
+    },
+    {
+      "id": "c-swimmer-glow",
+      "seconds": 4,
+      "prompt": "Seen from a boat deck: a swimmer treading dark lagoon water at night with faint blue-green sparkles appearing around their arms, cinematic subtle glow."
+    },
+    {
+      "id": "d-kayak-ban",
+      "seconds": 4,
+      "prompt": "A silhouetted kayak gliding quietly across dark water at night in a protected mangrove bay, no swimmers, moody cinematic."
+    }
+  ],
+  "id": "12-swim-only-one"
+}

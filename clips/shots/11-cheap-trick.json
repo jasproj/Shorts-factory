@@ -1,0 +1,26 @@
+{
+  "style": "Golden hour, warm travel vlog feel",
+  "shots": [
+    {
+      "id": "a-kayak-group",
+      "seconds": 4,
+      "prompt": "A small group of tourist kayaks pulled up on a calm Puerto Rico lagoon beach at sunset, no people in frame, warm golden light."
+    },
+    {
+      "id": "b-highway-drive",
+      "seconds": 4,
+      "prompt": "POV driving a car down a scenic tropical Puerto Rico highway at sunset, palm trees lining the road, Caribbean coast in the distance."
+    },
+    {
+      "id": "c-wallet-cheap",
+      "seconds": 4,
+      "prompt": "Close-up of hands counting American dollar bills under warm lamp light on a wooden tropical hotel table, casual travel feel."
+    },
+    {
+      "id": "d-mangrove-paddle",
+      "seconds": 4,
+      "prompt": "POV from a kayak gliding through a narrow mangrove tunnel at dusk in Fajardo Puerto Rico, other kayakers ahead in silhouette, deep blue twilight."
+    }
+  ],
+  "id": "11-cheap-trick"
+}

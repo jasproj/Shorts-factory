@@ -1,0 +1,26 @@
+{
+  "style": "Realistic, slightly imperfect handheld phone footage, night",
+  "shots": [
+    {
+      "id": "a-dark-struggle",
+      "seconds": 4,
+      "prompt": "POV of a person holding up a smartphone at night over dark lagoon water trying to film, screen showing mostly black, hand slightly shaky."
+    },
+    {
+      "id": "b-eye-watching",
+      "seconds": 4,
+      "prompt": "Close-up of an adult eye reflecting faint blue-green light, dark surroundings, awe-struck expression, cinematic."
+    },
+    {
+      "id": "c-sparkles-real",
+      "seconds": 4,
+      "prompt": "Hand in dark water with real blue-green bioluminescent sparkles flashing around fingers, phone camera couldn't do this justice, cinematic macro."
+    },
+    {
+      "id": "d-phone-away",
+      "seconds": 4,
+      "prompt": "A smartphone being placed face-down on a wooden kayak seat at night, person's silhouette turning to look at the water beyond, cinematic."
+    }
+  ],
+  "id": "07-phone-truth"
+}

@@ -19,6 +19,7 @@ Spend guards:
 Every step is logged to <out>/_log/<list>.log, including API error bodies, because the run happens
 in GitHub Actions and the log file is the only thing that comes back.
 """
+import shutil
 import argparse, base64, hashlib, hmac, json, os, sys, time, urllib.error, urllib.request
 
 BASE = os.environ.get("KLING_BASE", "https://api-singapore.klingai.com")
@@ -213,7 +214,21 @@ def main():
             log("NO KEYS — set FAL_KEY (or KLING_API_KEY, or KLING_ACCESS_KEY + KLING_SECRET_KEY) as a repo secret. Nothing generated."); sys.exit(2)
         log(f"auth: {kind}")
         fn = make
-    results = {s["id"]: fn(s, list_id, spec.get("style", ""), a.out) for s in spec["shots"]}
+    def reuse_or(shot):
+        # "reuse": "<script_id>/<shot_id>" copies an already-paid clip instead of generating ($0)
+        ref = shot.get("reuse")
+        if not ref:
+            return fn(shot, list_id, spec.get("style", ""), a.out)
+        src = os.path.join(a.out, f"{ref}.mp4")
+        dest = os.path.join(a.out, list_id, f"{shot['id']}.mp4")
+        if os.path.exists(dest):
+            log(f"{shot['id']}: SKIP — already have {dest}"); return "have"
+        if not os.path.exists(src):
+            log(f"{shot['id']}: REUSE FAILED — {src} not in library"); return "failed"
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        shutil.copyfile(src, dest)
+        log(f"{shot['id']}: REUSED {ref} ($0)"); return "have"
+    results = {s["id"]: reuse_or(s) for s in spec["shots"]}
     log(f"=== result: {json.dumps(results)}  new paid tasks this run: {make.bought}")
     sys.exit(0 if all(v in ("new", "have") for v in results.values()) else 1)
 

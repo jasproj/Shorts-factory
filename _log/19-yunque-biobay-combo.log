@@ -10,3 +10,9 @@
 19:00:15 c-fresh-2: PEXELS FAILED — search error HTTP Error 401: Unauthorized
 19:00:15 d-kayakers-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
 19:00:15 === result: {"a-tall-0": "failed", "b-guide-1": "failed", "c-fresh-2": "failed", "d-kayakers-3": "failed"}  new paid tasks this run: 0
+19:07:53 === 19-yunque-biobay-combo: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:07:53 a-tall-0: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:07:53 b-guide-1: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:07:53 c-fresh-2: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:07:53 d-kayakers-3: PEXELS FAILED — search error HTTP Error 401: Unauthorized
+19:07:53 === result: {"a-tall-0": "failed", "b-guide-1": "failed", "c-fresh-2": "failed", "d-kayakers-3": "failed"}  new paid tasks this run: 0

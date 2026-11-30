@@ -141,6 +141,11 @@ def main():
     per_clip = total / n
     print(f"[final] {n} clips, {per_clip:.2f}s each (voice {total:.2f}s)", file=sys.stderr)
 
+    # CTA: white pill at bottom with the booking URL in brand accent colour, last 2s of voice
+    CTA_END = audio_end + 0.3
+    CTA_START = max(0.0, CTA_END - 2.2)
+    cta_path = os.path.join(out_dir, "_ov_cache", f"{s['id']}_cta.png")
+
     # Pre-render word overlays: one PNG per spoken word
     ov = {}
     cache_dir = os.path.join(out_dir, "_ov_cache")
@@ -155,6 +160,22 @@ def main():
     bubble_path = os.path.join(cache_dir, f"{s['id']}_bubble.png")
     bubble_png(s, bubble_path)
     bubble_end = min(audio_end * 0.6, 6.5)
+
+    # CTA pill with bookings URL — shown at the end
+    cta_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    cd = ImageDraw.Draw(cta_lay)
+    cta_text = "→  wanderpuertorico.com"
+    f_cta = font(FB, 64)
+    tw = cd.textlength(cta_text, font=f_cta)
+    th = 100
+    pill_pad = 50
+    pill_x0 = W // 2 - int(tw / 2) - pill_pad
+    pill_y0 = 1500
+    pill_x1 = W // 2 + int(tw / 2) + pill_pad
+    pill_y1 = pill_y0 + th + 20
+    cd.rounded_rectangle((pill_x0, pill_y0, pill_x1, pill_y1), 60, fill=GLOW + (255,))
+    cd.text((W // 2, pill_y0 + (th + 20) // 2), cta_text, font=f_cta, fill=(10, 30, 35, 255), anchor="mm")
+    cta_lay.save(cta_path)
 
     # Optional SFX
     sfx_dir = os.path.join(clips_root, "sfx")
@@ -171,8 +192,10 @@ def main():
     for c in clips: inputs += ["-i", c]
     inputs += ["-i", mp3]                     # audio input index = n
     inputs += ["-loop", "1", "-i", bubble_path]  # index n+1
+    inputs += ["-loop", "1", "-i", cta_path]     # index n+2
+    cta_input_idx = n + 2
     for i in range(len(wt)):
-        inputs += ["-loop", "1", "-i", ov[i][0]]  # index n+2+i
+        inputs += ["-loop", "1", "-i", ov[i][0]]  # index n+3+i
     bed_idx = None; whoosh_idx = None
     if bed_path:
         inputs += ["-i", bed_path]
@@ -198,13 +221,17 @@ def main():
     cur = out_tag
 
     for i, (p, a, b) in ov.items():
-        src = n + 2 + i
+        src = n + 3 + i  # +1 to account for CTA input slot
         # Extend each word until the next word's start (or audio end for the last word)
         end = ov[i + 1][1] if (i + 1) in ov else (audio_end + 0.3)
-        tag = f"w{i}" if i < len(wt) - 1 else "vout"
+        tag = f"w{i}" if i < len(wt) - 1 else "wlast"
         fc.append(f"[{src}:v]setpts=PTS-STARTPTS[ov_w{i}]")
         fc.append(f"[{cur}][ov_w{i}]overlay=enable='between(t,{a:.3f},{end:.3f})':x=0:y=0[{tag}]")
         cur = tag
+    # CTA overlay at the end
+    fc.append(f"[{cta_input_idx}:v]setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.3:alpha=1[ov_cta]")
+    fc.append(f"[{cur}][ov_cta]overlay=enable='between(t,{CTA_START:.2f},{CTA_END:.2f})':x=0:y=0[vout]")
+    cur = "vout" 
 
     # Audio mixing
     audio_parts = []

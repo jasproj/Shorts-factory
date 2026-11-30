@@ -89,6 +89,9 @@ jobs:
               --privacy "$PRIVACY" | tee upload.log
             url=$(grep -o 'https://www.youtube.com/shorts/[A-Za-z0-9_-]*' upload.log | tail -1)
             if [ -n "$url" ]; then
+              vid=$(echo "$url" | cut -d/ -f5)
+              # Auto-post a top-level comment with the booking link (visibility channels through pinning in Studio)
+              python3 upload/pin_comment.py "$vid" "👉 Book your bio bay tour here: ${BOOK_URL}  —  real answers to real traveler questions, new Shorts daily." || true
               date -u +"%Y-%m-%dT%H:%M:%SZ $url" > "$marker"
               any=1
             fi

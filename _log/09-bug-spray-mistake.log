@@ -56,3 +56,9 @@
 19:22:35 c-glow-protected: SKIP — already have out/09-bug-spray-mistake/c-glow-protected.mp4
 19:22:35 d-scratch-morning: SKIP — already have out/09-bug-spray-mistake/d-scratch-morning.mp4
 19:22:35 === result: {"a-spray-bottle": "have", "b-stop-hand": "have", "c-glow-protected": "have", "d-scratch-morning": "have"}  new paid tasks this run: 0
+19:27:16 === 09-bug-spray-mistake: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:27:16 a-spray-bottle: SKIP — already have out/09-bug-spray-mistake/a-spray-bottle.mp4
+19:27:16 b-stop-hand: SKIP — already have out/09-bug-spray-mistake/b-stop-hand.mp4
+19:27:16 c-glow-protected: SKIP — already have out/09-bug-spray-mistake/c-glow-protected.mp4
+19:27:16 d-scratch-morning: SKIP — already have out/09-bug-spray-mistake/d-scratch-morning.mp4
+19:27:16 === result: {"a-spray-bottle": "have", "b-stop-hand": "have", "c-glow-protected": "have", "d-scratch-morning": "have"}  new paid tasks this run: 0

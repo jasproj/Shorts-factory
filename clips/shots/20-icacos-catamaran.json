@@ -4,22 +4,26 @@
     {
       "id": "a-sailing-0",
       "seconds": 4,
-      "prompt": "Sailing catamaran with white sails gliding toward a small sandy island with turquoise shallows."
+      "prompt": "Sailing catamaran with white sails gliding toward a small sandy island with turquoise shallows.",
+      "pexels": "catamaran sailing"
     },
     {
       "id": "b-guests-1",
       "seconds": 4,
-      "prompt": "Guests snorkeling in very clear shallow turquoise water near a sandbar."
+      "prompt": "Guests snorkeling in very clear shallow turquoise water near a sandbar.",
+      "pexels": "snorkeling clear water"
     },
     {
       "id": "c-deli-2",
       "seconds": 4,
-      "prompt": "Deli buffet with sandwiches, salads and fruit trays laid out on a boat table, sea behind."
+      "prompt": "Deli buffet with sandwiches, salads and fruit trays laid out on a boat table, sea behind.",
+      "pexels": "buffet lunch boat"
     },
     {
       "id": "d-people-3",
       "seconds": 4,
-      "prompt": "People relaxing on a white sand beach of a small cay, catamaran anchored offshore."
+      "prompt": "People relaxing on a white sand beach of a small cay, catamaran anchored offshore.",
+      "pexels": "tropical island beach"
     }
   ],
   "id": "20-icacos-catamaran"

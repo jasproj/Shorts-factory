@@ -14,12 +14,14 @@
     {
       "id": "c-angler-2",
       "seconds": 4,
-      "prompt": "Angler fighting a fish from a fighting chair on the back deck, crew cheering."
+      "prompt": "Angler fighting a fish from a fighting chair on the back deck, crew cheering.",
+      "pexels": "deep sea fishing"
     },
     {
       "id": "d-a-3",
       "seconds": 4,
-      "prompt": "A happy group holding up a big mahi-mahi on the boat deck, deep blue ocean behind."
+      "prompt": "A happy group holding up a big mahi-mahi on the boat deck, deep blue ocean behind.",
+      "pexels": "fisherman holding fish"
     }
   ],
   "id": "17-sportfishing"

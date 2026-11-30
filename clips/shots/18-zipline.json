@@ -4,22 +4,26 @@
     {
       "id": "a-first-person-0",
       "seconds": 4,
-      "prompt": "First-person view zipping along a cable over lush green tropical rainforest canopy."
+      "prompt": "First-person view zipping along a cable over lush green tropical rainforest canopy.",
+      "pexels": "zipline jungle"
     },
     {
       "id": "b-person-1",
       "seconds": 4,
-      "prompt": "Person in a helmet and harness crossing a hanging suspension bridge between rainforest trees."
+      "prompt": "Person in a helmet and harness crossing a hanging suspension bridge between rainforest trees.",
+      "pexels": "suspension bridge forest"
     },
     {
       "id": "c-person-2",
       "seconds": 4,
-      "prompt": "Person swinging on a Tarzan rope swing through jungle foliage, laughing."
+      "prompt": "Person swinging on a Tarzan rope swing through jungle foliage, laughing.",
+      "pexels": "rope swing jungle"
     },
     {
       "id": "d-person-3",
       "seconds": 4,
-      "prompt": "Person riding a surfboard-style platform along a cable through the jungle, arms out."
+      "prompt": "Person riding a surfboard-style platform along a cable through the jungle, arms out.",
+      "pexels": "zipline forest"
     }
   ],
   "id": "18-zipline"

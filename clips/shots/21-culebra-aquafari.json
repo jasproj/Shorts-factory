@@ -4,22 +4,26 @@
     {
       "id": "a-sea-0",
       "seconds": 4,
-      "prompt": "Sea turtle swimming over seagrass in clear turquoise water, snorkeler watching from above."
+      "prompt": "Sea turtle swimming over seagrass in clear turquoise water, snorkeler watching from above.",
+      "pexels": "sea turtle swimming"
     },
     {
       "id": "b-ferry-1",
       "seconds": 4,
-      "prompt": "Ferry crossing blue Caribbean water toward a green hilly island."
+      "prompt": "Ferry crossing blue Caribbean water toward a green hilly island.",
+      "pexels": "ferry caribbean"
     },
     {
       "id": "c-snorkelers-2",
       "seconds": 4,
-      "prompt": "Snorkelers with a guide floating over a coral reef, bright fish."
+      "prompt": "Snorkelers with a guide floating over a coral reef, bright fish.",
+      "pexels": "snorkeling reef group"
     },
     {
       "id": "d-wide-3",
       "seconds": 4,
-      "prompt": "Wide white sand crescent beach with turquoise water and palm trees, people swimming."
+      "prompt": "Wide white sand crescent beach with turquoise water and palm trees, people swimming.",
+      "pexels": "white sand beach palm trees"
     }
   ],
   "id": "21-culebra-aquafari"

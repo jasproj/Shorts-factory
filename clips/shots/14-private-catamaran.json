@@ -14,12 +14,14 @@
     {
       "id": "c-person-2",
       "seconds": 4,
-      "prompt": "Person snorkeling over shallow reef in clear turquoise water, colorful fish, sunlight rays."
+      "prompt": "Person snorkeling over shallow reef in clear turquoise water, colorful fish, sunlight rays.",
+      "pexels": "snorkeling coral reef"
     },
     {
       "id": "d-friends-3",
       "seconds": 4,
-      "prompt": "Friends toasting with tropical drinks on the deck of a catamaran, island in background, relaxed afternoon."
+      "prompt": "Friends toasting with tropical drinks on the deck of a catamaran, island in background, relaxed afternoon.",
+      "pexels": "toast drinks boat sunset"
     }
   ],
   "id": "14-private-catamaran"

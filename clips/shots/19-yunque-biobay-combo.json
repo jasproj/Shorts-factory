@@ -4,22 +4,26 @@
     {
       "id": "a-tall-0",
       "seconds": 4,
-      "prompt": "Tall tropical waterfall in a lush green rainforest, mist, people at a viewpoint."
+      "prompt": "Tall tropical waterfall in a lush green rainforest, mist, people at a viewpoint.",
+      "pexels": "tropical waterfall rainforest"
     },
     {
       "id": "b-guide-1",
       "seconds": 4,
-      "prompt": "Guide leading a small group along a rainforest trail with giant ferns, dappled light."
+      "prompt": "Guide leading a small group along a rainforest trail with giant ferns, dappled light.",
+      "pexels": "rainforest hiking trail"
     },
     {
       "id": "c-fresh-2",
       "seconds": 4,
-      "prompt": "Fresh tropical fruit stand with mangos, papaya and pineapple at a roadside in Puerto Rico."
+      "prompt": "Fresh tropical fruit stand with mangos, papaya and pineapple at a roadside in Puerto Rico.",
+      "pexels": "tropical fruit market"
     },
     {
       "id": "d-kayakers-3",
       "seconds": 4,
-      "prompt": "Kayakers paddling at night on a dark lagoon, faint blue-green glow around the paddles, stars above."
+      "prompt": "Kayakers paddling at night on a dark lagoon, faint blue-green glow around the paddles, stars above.",
+      "pexels": "kayak night"
     }
   ],
   "id": "19-yunque-biobay-combo"

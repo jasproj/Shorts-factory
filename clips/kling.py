@@ -19,7 +19,7 @@ Spend guards:
 Every step is logged to <out>/_log/<list>.log, including API error bodies, because the run happens
 in GitHub Actions and the log file is the only thing that comes back.
 """
-import shutil
+import shutil, subprocess, urllib.parse
 import argparse, base64, hashlib, hmac, json, os, sys, time, urllib.error, urllib.request
 
 BASE = os.environ.get("KLING_BASE", "https://api-singapore.klingai.com")
@@ -214,7 +214,45 @@ def main():
             log("NO KEYS — set FAL_KEY (or KLING_API_KEY, or KLING_ACCESS_KEY + KLING_SECRET_KEY) as a repo secret. Nothing generated."); sys.exit(2)
         log(f"auth: {kind}")
         fn = make
+    def pexels(shot):
+        # "pexels": "<search query>" -> free stock video (Pexels license: commercial use, no attribution),
+        # cropped to 1080x1920, 6s, no audio. Deterministic pick; skips videos already used in this script.
+        dest = os.path.join(a.out, list_id, f"{shot['id']}.mp4")
+        if os.path.exists(dest):
+            log(f"{shot['id']}: SKIP — already have {dest}"); return "have"
+        key = os.environ.get("PEXELS_API_KEY", "").strip()
+        if not key:
+            log(f"{shot['id']}: PEXELS FAILED — no PEXELS_API_KEY secret"); return "failed"
+        q = urllib.parse.quote(shot["pexels"])
+        req = urllib.request.Request(f"https://api.pexels.com/videos/search?query={q}&orientation=portrait&size=medium&per_page=15",
+                                     headers={"Authorization": key, "User-Agent": "shorts-factory"})
+        try:
+            vids = json.load(urllib.request.urlopen(req, timeout=30)).get("videos", [])
+        except Exception as e:
+            log(f"{shot['id']}: PEXELS FAILED — search error {e}"); return "failed"
+        used_path = os.path.join(a.out, "_state", f"{list_id}.pexels.json")
+        used = json.load(open(used_path)) if os.path.exists(used_path) else []
+        for v in vids:
+            if v["id"] in used or v.get("duration", 0) < 4: continue
+            files = sorted([f for f in v["video_files"] if (f.get("height") or 0) >= 1280 and f.get("file_type") == "video/mp4"],
+                           key=lambda f: f["height"])
+            if not files: continue
+            tmp = dest + ".src.mp4"
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            urllib.request.urlretrieve(files[0]["link"], tmp)
+            rc = subprocess.call(["ffmpeg", "-loglevel", "error", "-y", "-ss", "0.5", "-i", tmp, "-t", "6", "-an",
+                                  "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30",
+                                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", dest])
+            os.remove(tmp)
+            if rc != 0 or not os.path.exists(dest): continue
+            used.append(v["id"]); os.makedirs(os.path.dirname(used_path), exist_ok=True); json.dump(used, open(used_path, "w"))
+            log(f"{shot['id']}: PEXELS {v['id']} by {v.get('user', {}).get('name')} ({v.get('url')}) $0")
+            return "have"
+        log(f"{shot['id']}: PEXELS FAILED — no usable portrait video for '{shot['pexels']}'"); return "failed"
+
     def reuse_or(shot):
+        if shot.get("pexels"):
+            return pexels(shot)
         # "reuse": "<script_id>/<shot_id>" copies an already-paid clip instead of generating ($0)
         ref = shot.get("reuse")
         if not ref:

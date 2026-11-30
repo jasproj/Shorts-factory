@@ -4,22 +4,26 @@
     {
       "id": "a-instructor-0",
       "seconds": 4,
-      "prompt": "Instructor and beginner in scuba gear kneeling in waist-deep clear water practicing breathing, beach behind."
+      "prompt": "Instructor and beginner in scuba gear kneeling in waist-deep clear water practicing breathing, beach behind.",
+      "pexels": "scuba diving beginner"
     },
     {
       "id": "b-beginner-1",
       "seconds": 4,
-      "prompt": "Beginner diver following an instructor over a shallow coral reef, bubbles rising."
+      "prompt": "Beginner diver following an instructor over a shallow coral reef, bubbles rising.",
+      "pexels": "scuba diver reef"
     },
     {
       "id": "c-sea-2",
       "seconds": 4,
-      "prompt": "Sea turtle gliding past divers over the reef in clear blue water."
+      "prompt": "Sea turtle gliding past divers over the reef in clear blue water.",
+      "pexels": "sea turtle diver"
     },
     {
       "id": "d-smiling-3",
       "seconds": 4,
-      "prompt": "Smiling new diver surfacing and giving an OK sign, sunny beach in background."
+      "prompt": "Smiling new diver surfacing and giving an OK sign, sunny beach in background.",
+      "pexels": "scuba diver surface"
     }
   ],
   "id": "22-try-scuba"

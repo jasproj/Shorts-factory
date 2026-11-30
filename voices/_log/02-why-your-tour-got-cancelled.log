@@ -33,3 +33,6 @@
 14:09:50 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_multilingual_v2, len(vo)=43w
 14:09:50 02-why-your-tour-got-cancelled / laura-upbeat: SKIP — already have out/voices/02-why-your-tour-got-cancelled/laura-upbeat-85acbc14.mp3
 14:09:50 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:14:37 === 02-why-your-tour-got-cancelled: 1 voices, model=eleven_v3, len(vo)=43w
+14:14:38 02-why-your-tour-got-cancelled / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "67e9a3b3c04389e573d76c037e6e4dbc"}}
+14:14:38 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0

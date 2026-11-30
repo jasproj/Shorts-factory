@@ -7,3 +7,6 @@
 14:09:52 === 12-swim-only-one: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
 14:09:52 12-swim-only-one / laura-upbeat: SKIP — already have out/voices/12-swim-only-one/laura-upbeat-f05ced64.mp3
 14:09:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:14:39 === 12-swim-only-one: 1 voices, model=eleven_v3, len(vo)=41w
+14:14:39 12-swim-only-one / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "a772800b8b5198e45ed8336058db3deb"}}
+14:14:39 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0

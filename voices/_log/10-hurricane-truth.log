@@ -7,3 +7,6 @@
 14:09:52 === 10-hurricane-truth: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
 14:09:52 10-hurricane-truth / laura-upbeat: SKIP — already have out/voices/10-hurricane-truth/laura-upbeat-a1b28d99.mp3
 14:09:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:14:39 === 10-hurricane-truth: 1 voices, model=eleven_v3, len(vo)=42w
+14:14:39 10-hurricane-truth / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "608b889a007b53a2be5d6e098b8c5fe6"}}
+14:14:39 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0

@@ -7,3 +7,6 @@
 14:09:51 === 05-vieques-vs-fajardo: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
 14:09:52 05-vieques-vs-fajardo / laura-upbeat: saved 277KB, 41 words, 17.69s
 14:09:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "new"}  new TTS calls this run: 1
+14:14:38 === 05-vieques-vs-fajardo: 1 voices, model=eleven_v3, len(vo)=41w
+14:14:38 05-vieques-vs-fajardo / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "10a19394665d87af6825556688de843a"}}
+14:14:38 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0

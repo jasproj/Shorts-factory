@@ -33,3 +33,6 @@
 14:09:50 === 03-which-one-is-brightest: 1 voices, model=eleven_multilingual_v2, len(vo)=41w
 14:09:50 03-which-one-is-brightest / laura-upbeat: SKIP — already have out/voices/03-which-one-is-brightest/laura-upbeat-5395b19f.mp3
 14:09:50 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:14:38 === 03-which-one-is-brightest: 1 voices, model=eleven_v3, len(vo)=41w
+14:14:38 03-which-one-is-brightest / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "5b3d44dc5dab073e2cd9d7ccd63fc134"}}
+14:14:38 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0

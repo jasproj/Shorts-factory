@@ -7,3 +7,6 @@
 14:09:52 === 13-rain-weather: 1 voices, model=eleven_multilingual_v2, len(vo)=42w
 14:09:52 13-rain-weather / laura-upbeat: SKIP — already have out/voices/13-rain-weather/laura-upbeat-81c861bb.mp3
 14:09:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:14:39 === 13-rain-weather: 1 voices, model=eleven_v3, len(vo)=42w
+14:14:40 13-rain-weather / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "4c2bd2c08774c871131e1d945307bbb7"}}
+14:14:40 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0

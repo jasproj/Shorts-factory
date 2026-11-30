@@ -7,3 +7,6 @@
 14:09:52 === 09-bug-spray-mistake: 1 voices, model=eleven_multilingual_v2, len(vo)=37w
 14:09:52 09-bug-spray-mistake / laura-upbeat: SKIP — already have out/voices/09-bug-spray-mistake/laura-upbeat-bdec42fb.mp3
 14:09:52 === result: {"FGY2WhTYpPnrIDTdsKH5": "have"}  new TTS calls this run: 0
+14:14:39 === 09-bug-spray-mistake: 1 voices, model=eleven_v3, len(vo)=37w
+14:14:39 09-bug-spray-mistake / serena-intimate: FAILED http=402 body={"detail": {"type": "payment_required", "code": "paid_plan_required", "message": "Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.", "status": "payment_required", "request_id": "d6a9f8584e50215ed41700bdc2ba3029"}}
+14:14:39 === result: {"pMsXgVXv3BLzUgSXRplE": "failed"}  new TTS calls this run: 0

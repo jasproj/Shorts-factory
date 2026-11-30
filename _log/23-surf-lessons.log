@@ -1,0 +1,6 @@
+18:42:16 === 23-surf-lessons: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:42:16 a-surf-0: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:42:16 b-beginner-1: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:42:16 c-instructor-2: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:42:16 d-group-3: CREATE FAILED http=403 body={"detail": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+18:42:16 === result: {"a-surf-0": "failed", "b-beginner-1": "failed", "c-instructor-2": "failed", "d-group-3": "failed"}  new paid tasks this run: 0

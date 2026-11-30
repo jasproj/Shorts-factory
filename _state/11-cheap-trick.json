@@ -1,0 +1,22 @@
+{
+ "a-kayak-group-82148a26": {
+  "request_id": "01a22c5a-de8d-78a2-810c-594968021229",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c5a-de8d-78a2-810c-594968021229/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c5a-de8d-78a2-810c-594968021229"
+ },
+ "b-highway-drive-24141a96": {
+  "request_id": "01a22c5f-455f-7520-82ce-27c14b10b3fd",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c5f-455f-7520-82ce-27c14b10b3fd/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c5f-455f-7520-82ce-27c14b10b3fd"
+ },
+ "c-wallet-cheap-64e4ec94": {
+  "request_id": "01a22c5f-f999-7f53-9f02-9128f8c1c756",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c5f-f999-7f53-9f02-9128f8c1c756/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c5f-f999-7f53-9f02-9128f8c1c756"
+ },
+ "d-mangrove-paddle-f807762e": {
+  "request_id": "01a22c60-b1a1-7571-b868-7172435f4f00",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c60-b1a1-7571-b868-7172435f4f00/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c60-b1a1-7571-b868-7172435f4f00"
+ }
+}

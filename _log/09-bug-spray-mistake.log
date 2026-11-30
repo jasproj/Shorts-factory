@@ -1,0 +1,10 @@
+11:57:03 === 09-bug-spray-mistake: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+11:57:03 a-spray-bottle: request 01a22c50-d125-7931-9a72-c2a14f25415f queued
+11:58:20 a-spray-bottle: saved out/09-bug-spray-mistake/a-spray-bottle.mp4 (2265 KB, 76s)
+11:58:20 b-stop-hand: request 01a22c51-fca2-76c0-a716-32170ab4c577 queued
+11:59:36 b-stop-hand: saved out/09-bug-spray-mistake/b-stop-hand.mp4 (3129 KB, 76s)
+11:59:36 c-glow-protected: request 01a22c53-25ee-7a02-8f4c-7deba85598b2 queued
+12:01:37 c-glow-protected: saved out/09-bug-spray-mistake/c-glow-protected.mp4 (3248 KB, 121s)
+12:01:38 d-scratch-morning: request 01a22c55-00d8-7bf0-8c70-11d937793862 queued
+12:02:39 d-scratch-morning: saved out/09-bug-spray-mistake/d-scratch-morning.mp4 (3815 KB, 61s)
+12:02:39 === result: {"a-spray-bottle": "new", "b-stop-hand": "new", "c-glow-protected": "new", "d-scratch-morning": "new"}  new paid tasks this run: 4

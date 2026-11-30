@@ -1,0 +1,22 @@
+{
+ "a-mangroves-day-8be2f69f": {
+  "request_id": "01a22c55-f3af-7661-87e6-83f7d571e256",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c55-f3af-7661-87e6-83f7d571e256/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c55-f3af-7661-87e6-83f7d571e256"
+ },
+ "b-storm-clouds-9367632e": {
+  "request_id": "01a22c56-e8d7-7e80-87f5-6b7bdab1c492",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c56-e8d7-7e80-87f5-6b7bdab1c492/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c56-e8d7-7e80-87f5-6b7bdab1c492"
+ },
+ "c-recovery-sparkle-e20fde3c": {
+  "request_id": "01a22c57-9d36-7fd3-b11a-357445b8e350",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c57-9d36-7fd3-b11a-357445b8e350/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c57-9d36-7fd3-b11a-357445b8e350"
+ },
+ "d-full-glow-56a6dd11": {
+  "request_id": "01a22c58-520e-71e2-95a5-bec47a374f75",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c58-520e-71e2-95a5-bec47a374f75/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a22c58-520e-71e2-95a5-bec47a374f75"
+ }
+}

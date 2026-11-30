@@ -21,3 +21,6 @@
 19:20:31 === 14-private-catamaran: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
 19:20:31 a-aerial-0: SKIP — already have out/14-private-catamaran/a-aerial-0.mp4
 19:20:31 b-group-1: SKIP — already have out/14-private-catamaran/b-group-1.mp4
+19:23:05 === 14-private-catamaran: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:23:05 a-aerial-0: SKIP — already have out/14-private-catamaran/a-aerial-0.mp4
+19:23:05 b-group-1: SKIP — already have out/14-private-catamaran/b-group-1.mp4

@@ -2,6 +2,7 @@
 # rev 3 — re-kick chain
 # rev 4 — generate missing 03 clips after fal top-up
 # rev 5 — retry after balance confirmed
+# rev 6 — grab b-ferry
 """Clip generator — turns a shot list into vertical video clips with the Kling API.
 
   python3 clips/kling.py clips/shots/01-can-you-swim-in-it.json --out out/

@@ -1,5 +1,6 @@
 # rev 1 — retrigger
 # rev 3 — re-kick chain
+# rev 4 — kick publish after 03 is complete
 """End-to-end polished Short: script id + voice label -> finished Short MP4.
 
 Reads clips from <repo>/clips_out/<script_id>/*.mp4 and voice from

@@ -94,7 +94,8 @@ jobs:
               --title "$title" \
               --description "$DESC" \
               --tags "$(python3 -c "import json,sys; s=[x for x in json.load(open('scripts/batch-01.json')) if x['id']==sys.argv[1]][0]; print(','.join(h.lstrip('#') for h in s.get('hashtags',[])) + ',puerto rico,travel,travel tips,shorts' if s.get('hashtags') else 'bio bay,puerto rico,vieques,fajardo,la parguera,bioluminescent,travel,travel tips,shorts')" "$sid")" \
-              --publish-at "$slot" | tee upload.log
+              --publish-at "$slot" 2>&1 | tee upload.log
+            if grep -q uploadLimitExceeded upload.log; then echo "YouTube daily upload limit hit; stopping, the next run retries"; break; fi
             url=$(grep -o 'https://www.youtube.com/shorts/[A-Za-z0-9_-]*' upload.log | tail -1)
             if [ -n "$url" ]; then
               echo "$slot $url scheduled" > "$marker"

@@ -9,8 +9,8 @@ Slots: 9:00, 13:00, 18:00 America/New_York, max 3 per Eastern day (DST-safe).
 import datetime as dt, glob, os, re, sys, zoneinfo
 
 NY = zoneinfo.ZoneInfo("America/New_York")
-SLOT_HOURS = [9, 13, 18]
-CAP = int(os.environ.get("DAILY_CAP", "3"))
+SLOT_HOURS = [int(h) for h in os.environ.get("SLOT_HOURS", "18").split(",")]  # 1/day at 6pm ET (panel 2026-12-01)
+CAP = int(os.environ.get("DAILY_CAP", "1"))
 LEAD = dt.timedelta(minutes=30)  # never schedule closer than this to now
 
 
@@ -23,6 +23,7 @@ def markers(d):
             t = dt.datetime.fromisoformat(parts[0].replace("Z", "+00:00"))
         except ValueError:
             continue
+        if "parked" in parts: continue  # parked (private, unscheduled) Shorts don't hold a slot
         out.append((f, t, parts))
     return out
 

@@ -30,3 +30,9 @@
 14:35:51 c-snorkelers-2: PEXELS 30070781 by Asad Photo Maldives (https://www.pexels.com/video/aerial-view-of-snorkelers-in-crystal-clear-ocean-30070781/) $0
 14:35:51 d-wide-3: SKIP — already have out/21-culebra-aquafari/d-wide-3.mp4
 14:35:51 === result: {"a-sea-0": "have", "b-ferry-1": "have", "c-snorkelers-2": "have", "d-wide-3": "have"}  new paid tasks this run: 0
+14:50:13 === 21-culebra-aquafari: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:50:13 a-sea-0: SKIP — already have out/21-culebra-aquafari/a-sea-0.mp4
+14:50:13 b-ferry-1: SKIP — already have out/21-culebra-aquafari/b-ferry-1.mp4
+14:50:13 c-snorkelers-2: SKIP — already have out/21-culebra-aquafari/c-snorkelers-2.mp4
+14:50:13 d-wide-3: SKIP — already have out/21-culebra-aquafari/d-wide-3.mp4
+14:50:13 === result: {"a-sea-0": "have", "b-ferry-1": "have", "c-snorkelers-2": "have", "d-wide-3": "have"}  new paid tasks this run: 0

@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths: ["render/render_final.py", ".github/workflows/publish.yml", "scripts/queue.txt"]
   schedule:
-    # 15 min after each release slot (9a/1p/6p EST): post the booking comment on the Short that just went live
+    # retry slots (uploads blocked by YouTube's daily limit get picked up here)
     - cron: "15 14 * * *"
     - cron: "15 18 * * *"
     - cron: "15 23 * * *"
@@ -59,19 +59,15 @@ jobs:
           book_url() { u=$(sval "$1" book_url); [ -n "$u" ] && echo "$u" || echo "https://wanderpuertorico.com/?utm_source=youtube&utm_medium=shorts&utm_campaign=$1"; }
           comment_for() { c=$(sval "$1" comment); u=$(book_url "$1"); [ -n "$c" ] && echo "${c//\{url\}/$u}" || echo "👉 Book your bio bay tour here: $u  —  real answers to real traveler questions, new Shorts daily."; }
 
-          # 1) Shorts whose scheduled time has passed: post the booking comment now (comments can't go on private videos)
-          python3 upload/slots.py due uploaded_markers | while read -r mk vid; do
-            sid=$(basename "$mk" .txt)
-            if python3 upload/pin_comment.py "$vid" "$(comment_for "$sid")"; then
-              sed -i 's/$/ commented/' "$mk"; echo "commented $sid ($vid)"
-            fi
-          done
+          # Auto-comments removed 2026-12-01: links in Shorts comments are not clickable and an automated
+          # affiliate comment per upload reads as spam. The CTA is the channel profile link -> /shorts/.
           any=1
 
           # 2) Render + schedule every ready Short that has no marker, in queue order
           order=$( (cat scripts/queue.txt 2>/dev/null; ls clips/shots/*.json | xargs -n1 basename | sed 's/\.json$//') | awk 'NF && !seen[$0]++')
           for sid in $order; do
             shots="clips/shots/${sid}.json"; [ -f "$shots" ] || continue
+            if [ "$(sval "$sid" hold)" = "True" ]; then echo "skip $sid (on hold)"; continue; fi
             key=$(echo "$sid" | cut -d- -f1)
             marker="uploaded_markers/${sid}.txt"
             if [ -f "$marker" ]; then echo "skip $sid ($(cat "$marker"))"; continue; fi

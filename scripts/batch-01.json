@@ -343,7 +343,8 @@
    "FH-live:caribbeanbookings/754265 $1980 Boat charter experience"
   ],
   "link": "FareHarbor item (affiliate)",
-  "hook": "Private fishing boat.|$330 a person"
+  "hook": "Private fishing boat.|$330 a person",
+  "hold": true
  },
  {
   "id": "18-zipline",
@@ -421,7 +422,7 @@
   "id": "21-culebra-aquafari",
   "title": "Culebra turtles and Flamenco Beach",
   "bubble": "how do we get to Flamenco Beach??",
-  "vo": "Turtles, Flamenco Beach, and the ferry is included. Kayaking Puerto Rico's Culebra Aquafari is a full day from Ceiba. Guided snorkeling in the Luis Peña reserve, a chance to swim with sea turtles, then Flamenco. One oh nine per person. Link in the comments.",
+  "vo": "Turtles, Flamenco Beach, and the ferry is included. Kayaking Puerto Rico's Culebra Aquafari is a full day from Ceiba. Guided snorkeling in the Luis Peña reserve, a chance to swim with sea turtles, then Flamenco. One oh nine per person. Tap our profile for the link.",
   "highlights": [
    "ferry is included",
    "sea turtles",
@@ -435,7 +436,7 @@
    "#flamencobeach"
   ],
   "comment": "🐢 Culebra Aquafari, ferry included (Kayaking Puerto Rico) — check availability: {url}",
-  "words": 44,
+  "words": 46,
   "facts": [
    "FH-live:kayakingpuertorico/3727 Adult $109"
   ],
@@ -446,7 +447,7 @@
   "id": "22-try-scuba",
   "title": "Scuba for total beginners",
   "bubble": "can you scuba dive if you've never done it??",
-  "vo": "Never been diving? This one is built for beginners. Try Scuba Diving in San Juan starts you in waist-deep water, then your instructor leads a dive on the reef, with a chance to see turtles. Videos included. Eighty-nine dollars. Link in the comments.",
+  "vo": "Never been diving? This one is built for beginners. Try Scuba Diving in San Juan starts you in waist-deep water, then your instructor leads a dive on the reef, with a chance to see turtles. Videos included. Eighty-nine dollars. Tap our profile for the link.",
   "highlights": [
    "beginners",
    "waist-deep",
@@ -460,7 +461,7 @@
    "#sanjuan"
   ],
   "comment": "🤿 Beginner scuba in San Juan, videos included — check availability: {url}",
-  "words": 43,
+  "words": 45,
   "facts": [
    "FH-live:tryscuba-puertorico/34540 Adult $89"
   ],
@@ -471,7 +472,7 @@
   "id": "23-surf-lessons",
   "title": "Learn to surf in Luquillo",
   "bubble": "can beginners actually surf in Puerto Rico??",
-  "vo": "Yes, beginners surf here. Surfing Puerto Rico teaches at La Pared in Luquillo, about forty-five minutes from San Juan. Two hour group lessons, ages eight and up, boards included. Seventy per lesson, or one sixty for three. Link in the comments.",
+  "vo": "Yes, beginners surf here. Surfing Puerto Rico teaches at La Pared in Luquillo, about forty-five minutes from San Juan. Two hour group lessons, ages eight and up, boards included. Seventy per lesson, or one sixty for three. Tap our profile for the link.",
   "highlights": [
    "beginners",
    "La Pared",
@@ -485,7 +486,7 @@
    "#luquillo"
   ],
   "comment": "🏄 Surf lessons at La Pared, Luquillo — check availability: {url}",
-  "words": 41,
+  "words": 43,
   "facts": [
    "FH-live:surfingpuertorico/2977 Person $70, 3-pack $160"
   ],

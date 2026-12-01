@@ -208,7 +208,7 @@ def main():
     # CTA pill with bookings URL — shown at the end
     cta_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     cd = ImageDraw.Draw(cta_lay)
-    cta_text = "→  wanderpuertorico.com"
+    cta_text = os.environ.get("CTA_TEXT", "Tap our profile → tours")
     f_cta = font(FB, 64)
     tw = cd.textlength(cta_text, font=f_cta)
     th = 100
@@ -219,6 +219,9 @@ def main():
     pill_y1 = pill_y0 + th + 20
     cd.rounded_rectangle((pill_x0, pill_y0, pill_x1, pill_y1), 60, fill=GLOW + (255,))
     cd.text((W // 2, pill_y0 + (th + 20) // 2), cta_text, font=f_cta, fill=(10, 30, 35, 255), anchor="mm")
+    # affiliate disclosure + spoken-URL fallback under the pill
+    cd.text((W // 2, pill_y1 + 46), "wanderpuertorico.com/shorts · affiliate links", font=font(FB, 38),
+            fill=(255, 255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0, 255))
     cta_lay.save(cta_path)
 
     # Optional SFX

@@ -39,3 +39,9 @@
 14:33:22 c-captain-2: SKIP — already have out/15-yacht-65/c-captain-2.mp4
 14:33:22 d-grilled-3: SKIP — already have out/15-yacht-65/d-grilled-3.mp4
 14:33:22 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-captain-2": "have", "d-grilled-3": "have"}  new paid tasks this run: 0
+14:48:20 === 15-yacht-65: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:48:20 a-aerial-0: SKIP — already have out/15-yacht-65/a-aerial-0.mp4
+14:48:20 b-group-1: SKIP — already have out/15-yacht-65/b-group-1.mp4
+14:48:20 c-captain-2: SKIP — already have out/15-yacht-65/c-captain-2.mp4
+14:48:20 d-grilled-3: SKIP — already have out/15-yacht-65/d-grilled-3.mp4
+14:48:20 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-captain-2": "have", "d-grilled-3": "have"}  new paid tasks this run: 0

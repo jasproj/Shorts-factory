@@ -49,3 +49,6 @@
 00:24:19 === 07-phone-truth: 1 voices, model=eleven_v3, len(vo)=40w
 00:24:19 07-phone-truth / serena-intimate: SKIP — already have out/voices/07-phone-truth/serena-intimate-327b998e.mp3
 00:24:19 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+14:26:38 === 07-phone-truth: 1 voices, model=eleven_v3, len(vo)=40w
+14:26:38 07-phone-truth / serena-intimate: SKIP — already have out/voices/07-phone-truth/serena-intimate-327b998e.mp3
+14:26:38 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

@@ -62,3 +62,9 @@
 19:27:48 c-wallet-cheap: SKIP — already have out/11-cheap-trick/c-wallet-cheap.mp4
 19:27:48 d-mangrove-paddle: SKIP — already have out/11-cheap-trick/d-mangrove-paddle.mp4
 19:27:48 === result: {"a-kayak-group": "have", "b-highway-drive": "have", "c-wallet-cheap": "have", "d-mangrove-paddle": "have"}  new paid tasks this run: 0
+14:31:34 === 11-cheap-trick: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:31:34 a-kayak-group: SKIP — already have out/11-cheap-trick/a-kayak-group.mp4
+14:31:34 b-highway-drive: SKIP — already have out/11-cheap-trick/b-highway-drive.mp4
+14:31:34 c-wallet-cheap: SKIP — already have out/11-cheap-trick/c-wallet-cheap.mp4
+14:31:34 d-mangrove-paddle: SKIP — already have out/11-cheap-trick/d-mangrove-paddle.mp4
+14:31:34 === result: {"a-kayak-group": "have", "b-highway-drive": "have", "c-wallet-cheap": "have", "d-mangrove-paddle": "have"}  new paid tasks this run: 0

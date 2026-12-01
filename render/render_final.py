@@ -106,7 +106,43 @@ def word_card_png(word_states, current_idx, highlights, out):
     lay.save(out)
 
 
+def hook_png(script, out):
+    """Frame-one hook: big bold line in the top third (no comment bubble). Uses script["hook"],
+    falling back to the bubble question. Last word(s) after '|' are drawn in the glow colour."""
+    text = script.get("hook") or script["bubble"].rstrip("?") + "?"
+    main_txt, _, accent = text.partition("|")
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    size = 118
+    words = [(w, WHITE) for w in main_txt.split()] + [(w, GLOW) for w in accent.split()]
+    while True:
+        f = font(FB, size); sp = d.textlength(" ", font=f)
+        lines, cur, cw = [], [], 0.0
+        for w, c in words:
+            ww = d.textlength(w, font=f)
+            if cur and cw + sp + ww > W - 140:
+                lines.append(cur); cur, cw = [], 0.0
+            cw += (sp if cur else 0) + ww; cur.append((w, c))
+        if cur: lines.append(cur)
+        if len(lines) <= 3 or size <= 80: break
+        size -= 8
+    lh = int(size * 1.15)
+    top = 300
+    d.rounded_rectangle((40, top - 40, W - 40, top + lh * len(lines) + 30), 40, fill=(0, 0, 0, 120))
+    y = top
+    for line in lines:
+        tw = sum(d.textlength(w, font=f) for w, _ in line) + sp * (len(line) - 1)
+        x = W / 2 - tw / 2
+        for w, c in line:
+            d.text((x, y), w, font=f, fill=c + (255,), stroke_width=9, stroke_fill=(0, 0, 0, 255))
+            x += d.textlength(w, font=f) + sp
+        y += lh
+    lay.save(out)
+
+
 def bubble_png(script, out):
+    if os.environ.get("OPENER", "hook") == "hook":
+        return hook_png(script, out)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     draw_bubble(d, script["bubble"])
@@ -167,7 +203,7 @@ def main():
     # Bubble as a static overlay (shown during first 60% of voice, then fades)
     bubble_path = os.path.join(cache_dir, f"{s['id']}_bubble.png")
     bubble_png(s, bubble_path)
-    bubble_end = min(audio_end * 0.6, 6.5)
+    bubble_end = min(audio_end * 0.6, 6.5) if os.environ.get("OPENER", "hook") != "hook" else min(audio_end * 0.4, 3.2)
 
     # CTA pill with bookings URL — shown at the end
     cta_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))

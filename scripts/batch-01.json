@@ -147,7 +147,8 @@
   ],
   "link": "Laguna Grande page",
   "words": 41,
-  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)"
+  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)",
+  "hook": "Kids at the bio bay?|Know the age rule"
  },
  {
   "id": "09-bug-spray-mistake",
@@ -184,7 +185,8 @@
   ],
   "link": "Vieques page",
   "words": 44,
-  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)"
+  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)",
+  "hook": "Did Hurricane Maria|kill the bio bay?"
  },
  {
   "id": "11-cheap-trick",
@@ -203,7 +205,8 @@
   ],
   "link": "Laguna Grande page",
   "words": 41,
-  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)"
+  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)",
+  "hook": "Cheapest bio bay|in Puerto Rico"
  },
  {
   "id": "12-swim-only-one",
@@ -224,7 +227,8 @@
   ],
   "link": "La Parguera page",
   "words": 45,
-  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)"
+  "factcheck": "2026-11-30: claims checked vs sources (NPR 2017-12-27; discoverpuertorico.com; FareHarbor ecoactiontours/215093 live $64, min age 6)",
+  "hook": "The bio bay you can|swim in"
  },
  {
   "id": "13-rain-weather",
@@ -241,7 +245,8 @@
    "F17"
   ],
   "link": "PR bio bay comparison page",
-  "words": 46
+  "words": 46,
+  "hook": "Rain on your|bio bay night?"
  },
  {
   "id": "14-private-catamaran",
@@ -337,7 +342,8 @@
   "facts": [
    "FH-live:caribbeanbookings/754265 $1980 Boat charter experience"
   ],
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "hook": "Private fishing boat.|$330 a person"
  },
  {
   "id": "18-zipline",
@@ -433,7 +439,8 @@
   "facts": [
    "FH-live:kayakingpuertorico/3727 Adult $109"
   ],
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "hook": "Turtles + Flamenco Beach,|ferry included"
  },
  {
   "id": "22-try-scuba",
@@ -457,7 +464,8 @@
   "facts": [
    "FH-live:tryscuba-puertorico/34540 Adult $89"
   ],
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "hook": "Never dived?|$89 in San Juan"
  },
  {
   "id": "23-surf-lessons",
@@ -481,6 +489,7 @@
   "facts": [
    "FH-live:surfingpuertorico/2977 Person $70, 3-pack $160"
   ],
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "hook": "Learn to surf|in Puerto Rico"
  }
 ]

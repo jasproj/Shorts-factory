@@ -36,3 +36,9 @@
 14:31:47 c-person-2: SKIP — already have out/14-private-catamaran/c-person-2.mp4
 14:31:47 d-friends-3: SKIP — already have out/14-private-catamaran/d-friends-3.mp4
 14:31:47 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-person-2": "have", "d-friends-3": "have"}  new paid tasks this run: 0
+14:47:57 === 14-private-catamaran: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:47:57 a-aerial-0: SKIP — already have out/14-private-catamaran/a-aerial-0.mp4
+14:47:57 b-group-1: SKIP — already have out/14-private-catamaran/b-group-1.mp4
+14:47:57 c-person-2: SKIP — already have out/14-private-catamaran/c-person-2.mp4
+14:47:57 d-friends-3: SKIP — already have out/14-private-catamaran/d-friends-3.mp4
+14:47:57 === result: {"a-aerial-0": "have", "b-group-1": "have", "c-person-2": "have", "d-friends-3": "have"}  new paid tasks this run: 0

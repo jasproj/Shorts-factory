@@ -58,3 +58,6 @@
 14:53:22 === 12-swim-only-one: 1 voices, model=eleven_v3, len(vo)=45w
 14:53:22 12-swim-only-one / serena-intimate: SKIP — already have out/voices/12-swim-only-one/serena-intimate-a85909ab.mp3
 14:53:22 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+17:18:53 === 12-swim-only-one: 1 voices, model=eleven_v3, len(vo)=45w
+17:18:53 12-swim-only-one / serena-intimate: SKIP — already have out/voices/12-swim-only-one/serena-intimate-a85909ab.mp3
+17:18:53 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

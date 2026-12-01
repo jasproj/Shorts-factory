@@ -58,3 +58,6 @@
 14:53:21 === 09-bug-spray-mistake: 1 voices, model=eleven_v3, len(vo)=37w
 14:53:21 09-bug-spray-mistake / serena-intimate: SKIP — already have out/voices/09-bug-spray-mistake/serena-intimate-dbae0ab8.mp3
 14:53:21 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+17:18:53 === 09-bug-spray-mistake: 1 voices, model=eleven_v3, len(vo)=37w
+17:18:53 09-bug-spray-mistake / serena-intimate: SKIP — already have out/voices/09-bug-spray-mistake/serena-intimate-dbae0ab8.mp3
+17:18:53 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

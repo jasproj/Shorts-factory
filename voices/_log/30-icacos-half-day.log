@@ -1,3 +1,6 @@
 17:35:55 === 30-icacos-half-day: 1 voices, model=eleven_v3, len(vo)=45w
 17:36:00 30-icacos-half-day / serena-intimate: saved 282KB, 45 words, 18.00s
 17:36:00 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+17:41:27 === 30-icacos-half-day: 1 voices, model=eleven_v3, len(vo)=45w
+17:41:27 30-icacos-half-day / serena-intimate: SKIP — already have out/voices/30-icacos-half-day/serena-intimate-5f1ba1c5.mp3
+17:41:27 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

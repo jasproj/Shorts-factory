@@ -24,3 +24,9 @@
 19:31:11 c-sea-2: PEXELS 39688103 by JUN HO LEE (https://www.pexels.com/video/diver-swimming-with-sea-turtle-underwater-39688103/) $0
 19:31:15 d-smiling-3: PEXELS 39630288 by JUN HO LEE (https://www.pexels.com/video/underwater-adventure-with-scuba-divers-39630288/) $0
 19:31:15 === result: {"a-instructor-0": "have", "b-beginner-1": "have", "c-sea-2": "have", "d-smiling-3": "have"}  new paid tasks this run: 0
+14:35:45 === 22-try-scuba: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:35:45 a-instructor-0: SKIP — already have out/22-try-scuba/a-instructor-0.mp4
+14:35:45 b-beginner-1: SKIP — already have out/22-try-scuba/b-beginner-1.mp4
+14:35:45 c-sea-2: SKIP — already have out/22-try-scuba/c-sea-2.mp4
+14:35:45 d-smiling-3: SKIP — already have out/22-try-scuba/d-smiling-3.mp4
+14:35:45 === result: {"a-instructor-0": "have", "b-beginner-1": "have", "c-sea-2": "have", "d-smiling-3": "have"}  new paid tasks this run: 0

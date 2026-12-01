@@ -36,3 +36,9 @@
 14:50:06 c-person-2: SKIP — already have out/18-zipline/c-person-2.mp4
 14:50:06 d-person-3: SKIP — already have out/18-zipline/d-person-3.mp4
 14:50:06 === result: {"a-first-person-0": "have", "b-person-1": "have", "c-person-2": "have", "d-person-3": "have"}  new paid tasks this run: 0
+17:43:57 === 18-zipline: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:43:57 a-first-person-0: SKIP — already have out/18-zipline/a-first-person-0.mp4
+17:43:57 b-person-1: SKIP — already have out/18-zipline/b-person-1.mp4
+17:43:57 c-person-2: SKIP — already have out/18-zipline/c-person-2.mp4
+17:43:57 d-person-3: SKIP — already have out/18-zipline/d-person-3.mp4
+17:43:57 === result: {"a-first-person-0": "have", "b-person-1": "have", "c-person-2": "have", "d-person-3": "have"}  new paid tasks this run: 0

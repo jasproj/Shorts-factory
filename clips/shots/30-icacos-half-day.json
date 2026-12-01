@@ -1,0 +1,30 @@
+{
+  "style": "Bright Caribbean travel, natural light",
+  "id": "30-icacos-half-day",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Catamaran anchored in clear water",
+      "pexels": "catamaran snorkeling"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Snorkeler with reef fish",
+      "pexels": "snorkeling reef fish"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Small tropical island beach",
+      "pexels": "tropical island beach"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Catamaran sailing",
+      "pexels": "catamaran sailing"
+    }
+  ]
+}

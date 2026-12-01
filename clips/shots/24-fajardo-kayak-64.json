@@ -1,0 +1,30 @@
+{
+  "style": "Bright Caribbean travel, natural light",
+  "id": "24-fajardo-kayak-64",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Kayak gliding through a mangrove channel",
+      "pexels": "mangrove kayak"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Kayakers paddling at dusk",
+      "pexels": "kayaking at night"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Glowing water at night",
+      "pexels": "glowing water night"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Calm lagoon at sunset",
+      "pexels": "lagoon sunset puerto rico"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "style": "Bright Caribbean travel, natural light",
+  "id": "28-wheelchair-bio-bay",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Kayak in mangroves",
+      "pexels": "kayak mangrove"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Kayakers at night",
+      "pexels": "night kayaking"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Glowing water",
+      "pexels": "glowing water"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Lagoon at night",
+      "pexels": "lagoon night"
+    }
+  ]
+}

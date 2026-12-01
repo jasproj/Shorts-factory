@@ -1,0 +1,30 @@
+{
+  "style": "Bright Caribbean travel, natural light",
+  "id": "25-vieques-clear-kayak",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Clear-bottom kayak on calm water",
+      "pexels": "clear kayak"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Caribbean island beach",
+      "pexels": "vieques beach"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Kayak on dark water at night",
+      "pexels": "kayak night water"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Stars over the sea",
+      "pexels": "starry night sea"
+    }
+  ]
+}

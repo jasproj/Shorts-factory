@@ -1,0 +1,30 @@
+{
+  "style": "Bright Caribbean travel, natural light",
+  "id": "26-old-san-juan-food",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Colorful colonial street",
+      "pexels": "old san juan street"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Plate of local food",
+      "pexels": "puerto rican food"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Rum cocktail on a bar",
+      "pexels": "rum cocktail"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "People walking cobblestone street",
+      "pexels": "cobblestone street walking"
+    }
+  ]
+}

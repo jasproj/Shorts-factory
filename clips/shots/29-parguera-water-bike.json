@@ -1,0 +1,30 @@
+{
+  "style": "Bright Caribbean travel, natural light",
+  "id": "29-parguera-water-bike",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Pedal boat on turquoise water",
+      "pexels": "pedal boat ocean"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Shallow turquoise water",
+      "pexels": "turquoise shallow water"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "People swimming in clear water",
+      "pexels": "people swimming caribbean"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Small mangrove cay",
+      "pexels": "mangrove island"
+    }
+  ]
+}

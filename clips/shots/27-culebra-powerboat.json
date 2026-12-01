@@ -1,0 +1,30 @@
+{
+  "style": "Bright Caribbean travel, natural light",
+  "id": "27-culebra-powerboat",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Snorkeler over coral reef",
+      "pexels": "coral reef snorkeling"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Power boat on open water",
+      "pexels": "speed boat ocean"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Tropical fish on reef",
+      "pexels": "tropical fish reef"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "White sand beach",
+      "pexels": "white sand beach turquoise"
+    }
+  ]
+}

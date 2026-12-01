@@ -15,3 +15,10 @@
 23-surf-lessons
 12-swim-only-one
 13-rain-weather
+24-fajardo-kayak-64
+25-vieques-clear-kayak
+26-old-san-juan-food
+27-culebra-powerboat
+28-wheelchair-bio-bay
+29-parguera-water-bike
+30-icacos-half-day

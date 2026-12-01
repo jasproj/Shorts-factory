@@ -33,3 +33,9 @@
 19:28:43 c-crystal-2: SKIP — already have out/16-culebra-private-boat/c-crystal-2.mp4
 19:28:47 d-people-3: PEXELS 12544148 by AVIRAJ BHADAURIA (https://www.pexels.com/video/man-jumping-into-river-in-slow-motion-12544148/) $0
 19:28:47 === result: {"a-a-0": "have", "b-group-1": "have", "c-crystal-2": "have", "d-people-3": "have"}  new paid tasks this run: 0
+14:33:14 === 16-culebra-private-boat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+14:33:14 a-a-0: SKIP — already have out/16-culebra-private-boat/a-a-0.mp4
+14:33:14 b-group-1: SKIP — already have out/16-culebra-private-boat/b-group-1.mp4
+14:33:14 c-crystal-2: SKIP — already have out/16-culebra-private-boat/c-crystal-2.mp4
+14:33:14 d-people-3: SKIP — already have out/16-culebra-private-boat/d-people-3.mp4
+14:33:14 === result: {"a-a-0": "have", "b-group-1": "have", "c-crystal-2": "have", "d-people-3": "have"}  new paid tasks this run: 0

@@ -74,3 +74,9 @@
 14:47:13 c-tour-boat: SKIP — already have out/08-kids-rules/c-tour-boat.mp4
 14:47:13 d-mangrove-paddle: SKIP — already have out/08-kids-rules/d-mangrove-paddle.mp4
 14:47:13 === result: {"a-family-kayak": "have", "b-helmet-vest": "have", "c-tour-boat": "have", "d-mangrove-paddle": "have"}  new paid tasks this run: 0
+17:38:47 === 08-kids-rules: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:38:47 a-family-kayak: SKIP — already have out/08-kids-rules/a-family-kayak.mp4
+17:38:47 b-helmet-vest: SKIP — already have out/08-kids-rules/b-helmet-vest.mp4
+17:38:47 c-tour-boat: SKIP — already have out/08-kids-rules/c-tour-boat.mp4
+17:38:47 d-mangrove-paddle: SKIP — already have out/08-kids-rules/d-mangrove-paddle.mp4
+17:38:47 === result: {"a-family-kayak": "have", "b-helmet-vest": "have", "c-tour-boat": "have", "d-mangrove-paddle": "have"}  new paid tasks this run: 0

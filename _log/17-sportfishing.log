@@ -42,3 +42,9 @@
 14:49:06 c-angler-2: PEXELS 20620475 by paashuu (https://www.pexels.com/video/a-boat-is-traveling-on-the-water-with-a-city-in-the-background-20620475/) $0
 14:49:06 d-a-3: SKIP — already have out/17-sportfishing/d-a-3.mp4
 14:49:06 === result: {"a-a-0": "have", "b-close-up-1": "have", "c-angler-2": "have", "d-a-3": "have"}  new paid tasks this run: 0
+17:55:27 === 17-sportfishing: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:55:27 a-a-0: SKIP — already have out/17-sportfishing/a-a-0.mp4
+17:55:27 b-close-up-1: SKIP — already have out/17-sportfishing/b-close-up-1.mp4
+17:55:27 c-angler-2: SKIP — already have out/17-sportfishing/c-angler-2.mp4
+17:55:27 d-a-3: SKIP — already have out/17-sportfishing/d-a-3.mp4
+17:55:27 === result: {"a-a-0": "have", "b-close-up-1": "have", "c-angler-2": "have", "d-a-3": "have"}  new paid tasks this run: 0

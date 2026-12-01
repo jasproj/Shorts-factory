@@ -1,0 +1,22 @@
+name: Reschedule Shorts (one-off)
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/reschedule.yml"]
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move 9am Shorts to 6pm slots
+        env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          git fetch -q origin uploaded && git worktree add -q m origin/uploaded
+          # 10 -> Dec 4 6pm ET; 08, 09 -> after batch 2 (Dec 18, 19 6pm ET)
+          python3 upload/reschedule.py m 10-hurricane-truth=2026-12-04T23:00:00Z 08-kids-rules=2026-12-18T23:00:00Z 09-bug-spray-mistake=2026-12-19T23:00:00Z
+          cd m && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qam "reschedule 08 09 10 to 6pm ET" && git push -q origin HEAD:uploaded

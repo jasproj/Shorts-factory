@@ -47,6 +47,19 @@ jobs:
             git -C uploaded_markers add README.md
             git -C uploaded_markers -c user.name="sf" -c user.email="a@b" commit -qm "init"
           }
+      - name: Park scheduled Shorts whose price changed
+        env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python3 upload/price_check.py --scheduled uploaded_markers > stale.txt || true
+          while read -r sid vid; do
+            [ -n "$vid" ] || continue
+            python3 upload/park.py "$vid" && sed -i 's/$/ parked price-changed/' "uploaded_markers/${sid}.txt"
+            echo "::warning::parked $sid ($vid): price changed on FareHarbor"
+            echo "- ⚠️ parked $sid: price changed before air" >> "$GITHUB_STEP_SUMMARY"
+            (cd uploaded_markers && git add -A && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "park $sid (price changed)" || true)
+          done < stale.txt
       - name: Build + upload any ready, not-yet-uploaded Shorts
         env:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
@@ -75,6 +88,11 @@ jobs:
             actual=$(ls clips_out/"$sid"/*.mp4 2>/dev/null | wc -l)
             if [ "$actual" -lt "$expected" ]; then echo "skip $sid ($actual/$expected clips ready)"; echo "holding the queue at $sid so release order stays as planned"; break; fi
             if ! ls clips_out/voices/"$sid"/serena-intimate-*.mp3 >/dev/null 2>&1; then echo "skip $sid (no voice yet)"; echo "holding the queue at $sid so release order stays as planned"; break; fi
+            if ! python3 upload/price_check.py "$sid"; then
+              echo "::warning::$sid price changed on FareHarbor; NOT uploading. Fix the script's vo + price_check."
+              echo "- ⚠️ $sid skipped: spoken price no longer matches FareHarbor" >> "$GITHUB_STEP_SUMMARY"
+              continue
+            fi
             slot=$(python3 upload/slots.py next uploaded_markers)
             echo "=== building $sid for $slot ==="
             BOOK_URL=$(book_url "$sid")

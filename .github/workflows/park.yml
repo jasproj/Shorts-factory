@@ -14,9 +14,9 @@ jobs:
       - env:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: python3 upload/park.py kdgHMApF4qs KMUVsltJ_uQ ObWW1T08nxU   # 14, 15, 16 (charters)
+        run: python3 upload/park.py Tk4OtarkfDM myy7Lcm_FaE 9GXZfAPOId8 PVmerIPza_o -FhkCMUIx50 hEvLYsRGW4c   # 19-24 (wrong Pexels footage; redo with Kling)
       - name: Mark markers parked
         run: |
           git fetch -q origin uploaded && git worktree add -q m origin/uploaded && cd m
-          for f in 14-private-catamaran.txt 15-yacht-65.txt 16-culebra-private-boat.txt; do grep -q parked "$f" || sed -i 's/$/ parked/' "$f"; done
-          git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qam "park 14 15 16 (charters)" && git push -q origin HEAD:uploaded
+          for f in 19-yunque-biobay-combo.txt 20-icacos-catamaran.txt 21-culebra-aquafari.txt 22-try-scuba.txt 23-surf-lessons.txt 24-fajardo-kayak-64.txt; do grep -q parked "$f" || sed -i 's/$/ parked/' "$f"; done
+          git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qam "park 19-24 (bad stock footage)" && git push -q origin HEAD:uploaded

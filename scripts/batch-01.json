@@ -398,7 +398,7 @@
   "id": "20-icacos-catamaran",
   "title": "Icacos catamaran that isn't packed",
   "bubble": "which Icacos boat isn't packed??",
-  "vo": "Sail Getaways' sailing catamaran is certified for twenty-six passengers, max. Five hours at Icacos Island, snorkel gear, deli buffet lunch, rum drinks. One fifty-five per person, plus a three dollar cash nature reserve fee. Link in the comments.",
+  "vo": "Sail Getaways' sailing catamaran is certified for twenty-six passengers, max. Five hours at Icacos Island, snorkel gear, deli buffet lunch, rum drinks. One fifty-five per person, plus a three dollar cash nature reserve fee. Tap our profile for the link.",
   "highlights": [
    "twenty-six passengers",
    "Icacos Island",
@@ -412,7 +412,7 @@
    "#catamaran"
   ],
   "comment": "⛵ Icacos catamaran day, 26 guests max (Sail Getaways) — check availability: {url}",
-  "words": 38,
+  "words": 40,
   "facts": [
    "FH-live:sailgetaway/34808 $155 Person"
   ],
@@ -497,11 +497,11 @@
   "id": "24-fajardo-kayak-64",
   "title": "The $64 bio bay kayak in Fajardo",
   "bubble": "cheapest way to see the bio bay??",
-  "vo": "Sixty-four dollars. Eco Action Tours paddles you through a red mangrove channel into Laguna Grande in Fajardo, and the water sparkles with every stroke. Two hours, safety briefing included. Ages six and up. Tap our profile for the link.",
+  "vo": "Sixty-four dollars to paddle a mangrove tunnel at night, and every stroke lights up the water. That's Laguna Grande in Fajardo. Two hours, ages six and up. On our profile, look for Eco Action, sixty-four dollars.",
   "highlights": [
    "Sixty-four dollars",
-   "red mangrove",
-   "every stroke"
+   "lights up the water",
+   "Eco Action"
   ],
   "price_check": "ecoactiontours/215093 Guests $64",
   "hashtags": [
@@ -513,20 +513,21 @@
    "FH-live:ecoactiontours/215093 $64 Guests",
    "FH-desc: red mangroves channel to Laguna Grande; sparkling with every paddle stroke; 2 hours incl. safety orientation; minimum age 6"
   ],
-  "hook": "$64 bio bay kayak|in Fajardo",
+  "hook": "$64|glowing water",
   "book_url": "https://fareharbor.com/embeds/book/ecoactiontours/items/215093/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
   "comment": "check availability: {url}",
-  "words": 39,
+  "words": 36,
   "link": "FareHarbor item (affiliate)",
-  "factcheck": "every claim checked against FareHarbor item API + live price-preview 2026-12-01"
+  "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "25-vieques-clear-kayak",
   "title": "Mosquito Bay in a clear kayak",
   "bubble": "is the Vieques bio bay worth it??",
-  "vo": "Already on Vieques? This is the one. Mosquito Bay in a clear-bottom kayak with a local guide. About an hour on the water. Pickup from Lazy Jack's in Esperanza. Leave the DEET bug spray at home, it's not allowed. Sixty dollars. Tap our profile for the link.",
+  "vo": "Skip this unless you're already on Vieques. Pickup is at Lazy Jack's in Esperanza. If you are there, this is the one: Mosquito Bay in a clear-bottom kayak with a local guide. Leave the DEET at home. Sixty dollars, on our profile.",
   "highlights": [
-   "Mosquito Bay",
+   "Skip this",
    "clear-bottom kayak",
    "Sixty dollars"
   ],
@@ -540,22 +541,23 @@
    "FH-live:melayastours/118202 $60 Person",
    "FH-desc: Mosquito Bay, Vieques; clear bottom kayaks; local guide; 45 min-1 hour kayaking; pick-up Lazy Jacks Restaurant, Esperanza; no mosquito repellent with DEET"
   ],
-  "hook": "Vieques bio bay|in a clear kayak",
+  "hook": "Skip this|unless you're on Vieques",
   "book_url": "https://fareharbor.com/embeds/book/melayastours/items/118202/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
   "comment": "check availability: {url}",
-  "words": 47,
+  "words": 42,
   "link": "FareHarbor item (affiliate)",
-  "factcheck": "every claim checked against FareHarbor item API + live price-preview 2026-12-01"
+  "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "26-old-san-juan-food",
   "title": "Where to eat in Old San Juan",
   "bubble": "where do we eat in Old San Juan??",
-  "vo": "Three hours, several local spots, two rum cocktails. Spoon's food tour starts near El Morro and eats its way through Old San Juan, only independently owned places. Small groups, rain or shine. One thirty-nine for adults. Tap our profile for the link.",
+  "vo": "Skip this if you want one big sit-down dinner. This is three hours of small tastes at independently owned spots in Old San Juan, plus two rum cocktails. It starts near El Morro, rain or shine. One thirty-nine. Spoon's food tour is on our profile.",
   "highlights": [
+   "Skip this",
    "two rum cocktails",
-   "El Morro",
-   "independently owned"
+   "One thirty-nine"
   ],
   "price_check": "spoonfoodtours/36714 Adult $139 Child $109",
   "hashtags": [
@@ -567,22 +569,23 @@
    "FH-live:spoonfoodtours/36714 Adult $139",
    "FH-desc: ~3 hours; tastings at several local eateries; two rum cocktails; meets near El Morro; independently owned establishments; limited group size; rain or shine"
   ],
-  "hook": "Eat your way through|Old San Juan",
+  "hook": "Skip this|if you want one big dinner",
   "book_url": "https://fareharbor.com/embeds/book/spoonfoodtours/items/36714/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
   "comment": "check availability: {url}",
-  "words": 42,
+  "words": 45,
   "link": "FareHarbor item (affiliate)",
-  "factcheck": "every claim checked against FareHarbor item API + live price-preview 2026-12-01"
+  "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "27-culebra-powerboat",
   "title": "Snorkel Culebra without the crowd",
   "bubble": "best way to snorkel Culebra??",
-  "vo": "Capped at forty guests. Sail Getaways runs a forty-six-foot power boat to Culebra. About an hour and a half snorkeling a living coral reef, then beach time. Buffet lunch and rum drinks included. Six hours. One sixty-five per person. Tap our profile for the link.",
+  "vo": "Culebra for one oh nine, or one sixty-five? One oh nine includes the ferry from Ceiba, a snorkel in the Luis Peña reserve with a chance at sea turtles, then Flamenco Beach. One sixty-five is six hours on a power boat capped at forty, with lunch and rum drinks. Both are on our profile.",
   "highlights": [
-   "forty guests",
-   "coral reef",
-   "rum drinks included"
+   "one oh nine",
+   "sea turtles",
+   "One sixty-five"
   ],
   "price_check": "sailgetaway/34807 Person $165",
   "hashtags": [
@@ -594,21 +597,22 @@
    "FH-live:sailgetaway/34807 $165 Person",
    "FH-desc: 46 ft Newton power boat; USCG certified up to 40 passengers max; ~1.5 hours moored over living coral reef; beach; deli buffet lunch; tropical rum beverages; 6 hours; ($3 DRNA cash fee not mentioned in VO)"
   ],
-  "hook": "Culebra snorkel trip,|40 guests max",
+  "hook": "Culebra:|$109 or $165?",
   "book_url": "https://fareharbor.com/embeds/book/sailgetaway/items/34807/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
   "comment": "check availability: {url}",
-  "words": 45,
+  "words": 54,
   "link": "FareHarbor item (affiliate)",
-  "factcheck": "every claim checked against FareHarbor item API + live price-preview 2026-12-01"
+  "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "28-wheelchair-bio-bay",
   "title": "Wheelchair-accessible bio bay",
   "bubble": "can you do the bio bay in a wheelchair??",
-  "vo": "Yes. Puerto Rico Access Tours runs a night kayak tour into the Laguna Grande bio bay in Fajardo with adaptations for guests with disabilities, including wheelchair users. Two hours through the mangroves. Bring a waterproof phone case or leave it. Sixty-five dollars. Tap our profile for the link.",
+  "vo": "Don't write off the bio bay if you use a wheelchair. Puerto Rico Access Tours adapts its night kayak in Fajardo's Laguna Grande for guests with disabilities, wheelchair users included. Two hours through the mangroves. Sixty-five dollars, on our profile.",
   "highlights": [
-   "Yes",
-   "wheelchair users",
+   "wheelchair",
+   "Laguna Grande",
    "Sixty-five dollars"
   ],
   "price_check": "accesstourspr/8754 Bio Bay Night Kayaking $65",
@@ -621,22 +625,23 @@
    "FH-live:accesstourspr/8754 $65 Bio Bay Night Kayaking",
    "FH-desc: Laguna Grande Reserve, Fajardo; night kayaking through mangrove forest; 'Wheelchair Accessible – Attainable Adaptations for guest with special needs and disabilities'; 2 hours; leave phone at home or bring water protecting case"
   ],
-  "hook": "Bio bay kayak,|wheelchair accessible",
+  "hook": "Bio bay in a wheelchair?|Yes.",
   "book_url": "https://fareharbor.com/embeds/book/accesstourspr/items/8754/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
   "comment": "check availability: {url}",
-  "words": 48,
+  "words": 40,
   "link": "FareHarbor item (affiliate)",
-  "factcheck": "every claim checked against FareHarbor item API + live price-preview 2026-12-01"
+  "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "29-parguera-water-bike",
   "title": "Pedal to a natural pool in La Parguera",
   "bubble": "what is there to do in La Parguera during the day??",
-  "vo": "Pedal a water bike out to Los Cayos, a turquoise natural pool off La Parguera. Twenty minutes out, an hour swimming, then back. If you can walk ninety minutes, you can do this. Two and a half hours total. Sixty-nine dollars. Tap our profile for the link.",
+  "vo": "Sixty-nine dollars to pedal out to a natural pool. It's twenty minutes on a water bike from La Parguera to Los Cayos, then an hour swimming in turquoise water. If you can walk ninety minutes without a break, you're ready. Caribbean Chiliboats is on our profile.",
   "highlights": [
+   "Sixty-nine dollars",
    "Los Cayos",
-   "natural pool",
-   "Sixty-nine dollars"
+   "you're ready"
   ],
   "price_check": "caribbeanchiliboatspuertorico/286798 Participant $69",
   "hashtags": [
@@ -648,22 +653,23 @@
    "FH-live:caribbeanchiliboatspuertorico/286798 $69 Participant",
    "FH-desc: pedal 20 minutes to Los Cayos, natural pool with turquoise waters; relax an hour swimming; 'If you can walk for 90 minutes without a break, you're ready'; ~2:30 total"
   ],
-  "hook": "Pedal to a|natural pool",
+  "hook": "$69|to a natural pool",
   "book_url": "https://fareharbor.com/embeds/book/caribbeanchiliboatspuertorico/items/286798/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
   "comment": "check availability: {url}",
-  "words": 47,
+  "words": 46,
   "link": "FareHarbor item (affiliate)",
-  "factcheck": "every claim checked against FareHarbor item API + live price-preview 2026-12-01"
+  "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "30-icacos-half-day",
   "title": "Half-day snorkel trip from Fajardo",
   "bubble": "only have half a day in Fajardo??",
-  "vo": "Four hours, morning or afternoon. Sail Getaways' Double Dip snorkels a reef in the Cordillera Cays reserve, then anchors at a beach off Icacos. Buffet lunch, sodas, and rum drinks included. Up to thirty people. One ten per person. Tap our profile for the link.",
+  "vo": "Icacos for one ten, or one fifty-five? Same company, Sail Getaways. One ten is four hours, morning or afternoon: a reef snorkel, a beach stop, lunch and rum drinks. One fifty-five is five hours on a sailing catamaran, twenty-six people max. Short on time? Take the cheaper one. Both are on our profile.",
   "highlights": [
-   "morning or afternoon",
-   "Cordillera Cays",
-   "rum drinks included"
+   "one ten",
+   "one fifty-five",
+   "Short on time"
   ],
   "price_check": "sailgetaway/45148 Person $110",
   "hashtags": [
@@ -675,11 +681,12 @@
    "FH-live:sailgetaway/45148 $110 Person",
    "FH-desc: 4 hours; 8am-12pm or 1pm-5pm; snorkel Cordillera Cays Nature Reserve reefs; anchor at beach (surrounding Icacos island); deli buffet lunch, sodas, tropical rum beverages; up to 30 people"
   ],
-  "hook": "Half-day snorkel trip,|$110",
+  "hook": "Icacos:|$110 or $155?",
   "book_url": "https://fareharbor.com/embeds/book/sailgetaway/items/45148/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
   "comment": "check availability: {url}",
-  "words": 45,
+  "words": 53,
   "link": "FareHarbor item (affiliate)",
-  "factcheck": "every claim checked against FareHarbor item API + live price-preview 2026-12-01"
+  "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
+  "format": "one-decision (panel 2026-12-01)"
  }
 ]

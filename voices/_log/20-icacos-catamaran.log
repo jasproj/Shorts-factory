@@ -46,3 +46,6 @@
 09:25:58 === 20-icacos-catamaran: 1 voices, model=eleven_v3, len(vo)=40w
 09:26:06 20-icacos-catamaran / serena-intimate: saved 268KB, 40 words, 17.12s
 09:26:06 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+15:45:47 === 20-icacos-catamaran: 1 voices, model=eleven_v3, len(vo)=40w
+15:45:47 20-icacos-catamaran / serena-intimate: SKIP — already have out/voices/20-icacos-catamaran/serena-intimate-9cdad913.mp3
+15:45:47 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

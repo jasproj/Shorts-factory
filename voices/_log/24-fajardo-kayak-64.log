@@ -10,3 +10,6 @@
 09:26:06 === 24-fajardo-kayak-64: 1 voices, model=eleven_v3, len(vo)=36w
 09:26:11 24-fajardo-kayak-64 / serena-intimate: saved 229KB, 36 words, 14.64s
 09:26:11 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+15:45:47 === 24-fajardo-kayak-64: 1 voices, model=eleven_v3, len(vo)=36w
+15:45:47 24-fajardo-kayak-64 / serena-intimate: SKIP — already have out/voices/24-fajardo-kayak-64/serena-intimate-0f443bbe.mp3
+15:45:47 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

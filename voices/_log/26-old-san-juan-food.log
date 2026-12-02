@@ -10,3 +10,6 @@
 09:26:16 === 26-old-san-juan-food: 1 voices, model=eleven_v3, len(vo)=45w
 09:26:21 26-old-san-juan-food / serena-intimate: saved 272KB, 45 words, 17.36s
 09:26:21 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+15:45:47 === 26-old-san-juan-food: 1 voices, model=eleven_v3, len(vo)=45w
+15:45:47 26-old-san-juan-food / serena-intimate: SKIP — already have out/voices/26-old-san-juan-food/serena-intimate-deef8132.mp3
+15:45:47 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

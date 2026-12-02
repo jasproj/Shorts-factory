@@ -7,3 +7,6 @@
 18:05:20 === 29-parguera-water-bike: 1 voices, model=eleven_v3, len(vo)=47w
 18:05:20 29-parguera-water-bike / serena-intimate: SKIP — already have out/voices/29-parguera-water-bike/serena-intimate-68f1106a.mp3
 18:05:20 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+09:26:34 === 29-parguera-water-bike: 1 voices, model=eleven_v3, len(vo)=46w
+09:26:41 29-parguera-water-bike / serena-intimate: saved 259KB, 46 words, 16.56s
+09:26:41 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1

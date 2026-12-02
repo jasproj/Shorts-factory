@@ -7,3 +7,6 @@
 18:05:19 === 25-vieques-clear-kayak: 1 voices, model=eleven_v3, len(vo)=47w
 18:05:19 25-vieques-clear-kayak / serena-intimate: SKIP — already have out/voices/25-vieques-clear-kayak/serena-intimate-d87009a5.mp3
 18:05:19 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+09:26:11 === 25-vieques-clear-kayak: 1 voices, model=eleven_v3, len(vo)=42w
+09:26:16 25-vieques-clear-kayak / serena-intimate: saved 226KB, 42 words, 14.40s
+09:26:16 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1

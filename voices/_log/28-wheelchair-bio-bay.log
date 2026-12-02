@@ -7,3 +7,6 @@
 18:05:19 === 28-wheelchair-bio-bay: 1 voices, model=eleven_v3, len(vo)=48w
 18:05:19 28-wheelchair-bio-bay / serena-intimate: SKIP — already have out/voices/28-wheelchair-bio-bay/serena-intimate-c90e0d9f.mp3
 18:05:19 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+09:26:28 === 28-wheelchair-bio-bay: 1 voices, model=eleven_v3, len(vo)=40w
+09:26:34 28-wheelchair-bio-bay / serena-intimate: saved 266KB, 40 words, 16.96s
+09:26:34 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1

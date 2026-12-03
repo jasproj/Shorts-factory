@@ -1,0 +1,30 @@
+name: Swap 19-24 to Kling versions (one-off)
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/swap.yml"]
+permissions:
+  contents: write
+  actions: write
+concurrency: publish
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Delete old Pexels uploads (private, parked) and drop their markers
+        env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          git fetch -q origin uploaded && git worktree add -q m origin/uploaded
+          for sid in 19-yunque-biobay-combo 20-icacos-catamaran 21-culebra-aquafari 22-try-scuba 23-surf-lessons 24-fajardo-kayak-64; do
+            f="m/${sid}.txt"; grep -q parked "$f" || { echo "skip $sid (not parked)"; continue; }
+            vid=$(grep -oE 'shorts/[A-Za-z0-9_-]+' "$f" | cut -d/ -f2)
+            python3 upload/delete_video.py "$vid"
+            git -C m rm -q "${sid}.txt"
+          done
+          cd m && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "drop 19-24 Pexels uploads (Kling re-render)" && git push -q origin HEAD:uploaded
+      - name: Kick publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run publish.yml || true

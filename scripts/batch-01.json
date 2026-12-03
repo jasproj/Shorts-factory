@@ -549,9 +549,7 @@
   "words": 42,
   "link": "FareHarbor item (affiliate)",
   "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
-  "format": "one-decision (panel 2026-12-01)",
-  "hold": true,
-  "hold_reason": "waiting on Kling footage (Pexels picks were wrong)"
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "26-old-san-juan-food",
@@ -579,9 +577,7 @@
   "words": 45,
   "link": "FareHarbor item (affiliate)",
   "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
-  "format": "one-decision (panel 2026-12-01)",
-  "hold": true,
-  "hold_reason": "waiting on Kling footage (Pexels picks were wrong)"
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "27-culebra-powerboat",
@@ -609,9 +605,7 @@
   "words": 54,
   "link": "FareHarbor item (affiliate)",
   "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
-  "format": "one-decision (panel 2026-12-01)",
-  "hold": true,
-  "hold_reason": "waiting on Kling footage (Pexels picks were wrong)"
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "28-wheelchair-bio-bay",
@@ -639,9 +633,7 @@
   "words": 40,
   "link": "FareHarbor item (affiliate)",
   "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
-  "format": "one-decision (panel 2026-12-01)",
-  "hold": true,
-  "hold_reason": "waiting on Kling footage (Pexels picks were wrong)"
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "29-parguera-water-bike",
@@ -669,9 +661,7 @@
   "words": 46,
   "link": "FareHarbor item (affiliate)",
   "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
-  "format": "one-decision (panel 2026-12-01)",
-  "hold": true,
-  "hold_reason": "waiting on Kling footage (Pexels picks were wrong)"
+  "format": "one-decision (panel 2026-12-01)"
  },
  {
   "id": "30-icacos-half-day",
@@ -699,8 +689,6 @@
   "words": 53,
   "link": "FareHarbor item (affiliate)",
   "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
-  "format": "one-decision (panel 2026-12-01)",
-  "hold": true,
-  "hold_reason": "waiting on Kling footage (Pexels picks were wrong)"
+  "format": "one-decision (panel 2026-12-01)"
  }
 ]

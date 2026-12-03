@@ -102,3 +102,6 @@
 15:45:46 === 03-which-one-is-brightest: 1 voices, model=eleven_v3, len(vo)=41w
 15:45:46 03-which-one-is-brightest / serena-intimate: SKIP — already have out/voices/03-which-one-is-brightest/serena-intimate-eb28fa3e.mp3
 15:45:46 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+15:04:52 === 03-which-one-is-brightest: 1 voices, model=eleven_v3, len(vo)=41w
+15:04:52 03-which-one-is-brightest / serena-intimate: SKIP — already have out/voices/03-which-one-is-brightest/serena-intimate-eb28fa3e.mp3
+15:04:52 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

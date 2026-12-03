@@ -42,3 +42,13 @@
 17:50:43 c-instructor-2: SKIP — already have out/23-surf-lessons/c-instructor-2.mp4
 17:50:43 d-group-3: SKIP — already have out/23-surf-lessons/d-group-3.mp4
 17:50:43 === result: {"a-surf-0": "have", "b-beginner-1": "have", "c-instructor-2": "have", "d-group-3": "have"}  new paid tasks this run: 0
+15:21:17 === 23-surf-lessons: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+15:21:17 a-surf-0: request 01a23c7e-df68-7c23-afa4-897126709d79 queued
+15:23:04 a-surf-0: saved out/23-surf-lessons/a-surf-0.mp4 (4029 KB, 106s)
+15:23:04 b-beginner-1: request 01a23c80-8077-7892-9b8d-069c23a4deeb queued
+15:25:06 b-beginner-1: saved out/23-surf-lessons/b-beginner-1.mp4 (7021 KB, 122s)
+15:25:06 c-instructor-2: request 01a23c82-5ddc-7ce3-9e8a-83baf5fa05cd queued
+15:26:23 c-instructor-2: saved out/23-surf-lessons/c-instructor-2.mp4 (5467 KB, 76s)
+15:26:23 d-group-3: request 01a23c83-89ee-7581-98c2-5a43ffcbaaa5 queued
+15:27:24 d-group-3: saved out/23-surf-lessons/d-group-3.mp4 (5820 KB, 61s)
+15:27:24 === result: {"a-surf-0": "new", "b-beginner-1": "new", "c-instructor-2": "new", "d-group-3": "new"}  new paid tasks this run: 4

@@ -4,3 +4,13 @@
 17:56:47 c-2: PEXELS 34633077 by JUN HO LEE (https://www.pexels.com/video/underwater-school-of-colorful-coral-reef-fish-34633077/) $0
 17:56:52 d-3: PEXELS 18159927 by Taty  Gkiozos (https://www.pexels.com/video/top-view-on-amazing-myrtos-beach-kefalonia-greece-18159927/) $0
 17:56:52 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+15:29:21 === 27-culebra-powerboat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+15:29:21 a-0: request 01a23c86-42a8-7462-8fe4-e98fd5524c76 queued
+15:30:39 a-0: saved out/27-culebra-powerboat/a-0.mp4 (4427 KB, 77s)
+15:30:39 b-1: request 01a23c87-725d-7753-837a-bcd528fe84fb queued
+15:32:57 b-1: saved out/27-culebra-powerboat/b-1.mp4 (8227 KB, 137s)
+15:32:57 c-2: request 01a23c89-8cec-7c01-9788-dfcb67737d15 queued
+15:35:15 c-2: saved out/27-culebra-powerboat/c-2.mp4 (8724 KB, 137s)
+15:35:15 d-3: request 01a23c8b-a7ed-7c62-9c8f-ce9e5f5a0b1c queued
+15:37:02 d-3: saved out/27-culebra-powerboat/d-3.mp4 (4197 KB, 107s)
+15:37:02 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

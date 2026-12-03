@@ -4,3 +4,13 @@
 18:03:38 c-2: PEXELS 18194461 by Taty  Gkiozos (https://www.pexels.com/video/aerial-view-on-fteri-beach-kefalonia-greece-18194461/) $0
 18:03:45 d-3: PEXELS 34380683 by Chris  The Island (https://www.pexels.com/video/aerial-view-of-lush-green-mangrove-islands-34380683/) $0
 18:03:45 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+15:33:05 === 29-parguera-water-bike: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+15:33:05 a-0: request 01a23c89-ad03-70f2-bdd8-ea854b7b2f07 queued
+15:35:22 a-0: saved out/29-parguera-water-bike/a-0.mp4 (6738 KB, 136s)
+15:35:22 b-1: request 01a23c8b-c3da-7523-9f86-49ce8c3cf7f6 queued
+15:37:08 b-1: saved out/29-parguera-water-bike/b-1.mp4 (7828 KB, 106s)
+15:37:08 c-2: request 01a23c8d-640c-7823-a5f3-bd4cf11eda78 queued
+15:38:10 c-2: saved out/29-parguera-water-bike/c-2.mp4 (6004 KB, 61s)
+15:38:10 d-3: request 01a23c8e-53ae-7230-8d1b-fe1ef4afca54 queued
+15:39:11 d-3: saved out/29-parguera-water-bike/d-3.mp4 (9584 KB, 61s)
+15:39:11 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

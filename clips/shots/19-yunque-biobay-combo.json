@@ -1,29 +1,25 @@
 {
-  "style": "Rainforest to night lagoon, cinematic travel",
+  "style": "Photorealistic handheld travel footage, natural daylight colors, Puerto Rico, no text, no logos",
   "shots": [
     {
       "id": "a-tall-0",
       "seconds": 4,
-      "prompt": "Tall tropical waterfall in a lush green rainforest, mist, people at a viewpoint.",
-      "pexels": "tropical waterfall rainforest"
+      "prompt": "Tall tropical waterfall in a lush green rainforest, mist, people at a viewpoint."
     },
     {
       "id": "b-guide-1",
       "seconds": 4,
-      "prompt": "Guide leading a small group along a rainforest trail with giant ferns, dappled light.",
-      "pexels": "rainforest hiking trail"
+      "prompt": "Guide leading a small group along a rainforest trail with giant ferns, dappled light."
     },
     {
       "id": "c-fresh-2",
       "seconds": 4,
-      "prompt": "Fresh tropical fruit stand with mangos, papaya and pineapple at a roadside in Puerto Rico.",
-      "pexels": "tropical fruit market"
+      "prompt": "Fresh tropical fruit stand with mangos, papaya and pineapple at a roadside in Puerto Rico."
     },
     {
       "id": "d-kayakers-3",
       "seconds": 4,
-      "prompt": "Kayakers paddling at night on a dark lagoon, faint blue-green glow around the paddles, stars above.",
-      "pexels": "kayak night"
+      "prompt": "Kayakers paddling at night on a dark lagoon, faint blue-green glow around the paddles, stars above."
     }
   ],
   "id": "19-yunque-biobay-combo"

@@ -1,30 +1,26 @@
 {
-  "style": "Bright Caribbean travel, natural light",
+  "style": "Photorealistic handheld travel footage, natural daylight colors, Puerto Rico, no text, no logos",
   "id": "24-fajardo-kayak-64",
   "shots": [
     {
       "id": "a-0",
       "seconds": 4,
-      "prompt": "Kayak gliding through a mangrove channel",
-      "pexels": "mangrove kayak"
+      "prompt": "Two-person kayak gliding through a narrow red mangrove channel at dusk, tangled roots on both sides."
     },
     {
       "id": "b-1",
       "seconds": 4,
-      "prompt": "Kayakers paddling at dusk",
-      "pexels": "kayaking at night"
+      "prompt": "Group of kayakers with headlamps paddling into a calm lagoon at twilight, Puerto Rico coastline."
     },
     {
       "id": "c-2",
       "seconds": 4,
-      "prompt": "Glowing water at night",
-      "pexels": "glowing water night"
+      "prompt": "Close-up of a kayak paddle stroke at night making faint blue-green sparkles in dark water."
     },
     {
       "id": "d-3",
       "seconds": 4,
-      "prompt": "Calm lagoon at sunset",
-      "pexels": "lagoon sunset puerto rico"
+      "prompt": "Calm mangrove-lined lagoon at sunset, still water reflecting pink sky."
     }
   ]
 }

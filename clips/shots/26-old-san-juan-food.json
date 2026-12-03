@@ -1,30 +1,26 @@
 {
-  "style": "Bright Caribbean travel, natural light",
+  "style": "Photorealistic handheld travel footage, natural daylight colors, Puerto Rico, no text, no logos",
   "id": "26-old-san-juan-food",
   "shots": [
     {
       "id": "a-0",
       "seconds": 4,
-      "prompt": "Colorful colonial street",
-      "pexels": "old san juan street"
+      "prompt": "Colorful colonial buildings and blue cobblestone street in Old San Juan, daytime, people walking."
     },
     {
       "id": "b-1",
       "seconds": 4,
-      "prompt": "Plate of local food",
-      "pexels": "puerto rican food"
+      "prompt": "Small plates of Puerto Rican food: mofongo, tostones and pork, on a rustic wooden table."
     },
     {
       "id": "c-2",
       "seconds": 4,
-      "prompt": "Rum cocktail on a bar",
-      "pexels": "rum cocktail"
+      "prompt": "Bartender pouring a rum cocktail with lime in a small local bar."
     },
     {
       "id": "d-3",
       "seconds": 4,
-      "prompt": "People walking cobblestone street",
-      "pexels": "cobblestone street walking"
+      "prompt": "Small group of tourists walking past pastel buildings in Old San Juan with a local guide."
     }
   ]
 }

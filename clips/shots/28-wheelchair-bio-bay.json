@@ -1,30 +1,26 @@
 {
-  "style": "Bright Caribbean travel, natural light",
+  "style": "Photorealistic handheld travel footage, natural daylight colors, Puerto Rico, no text, no logos",
   "id": "28-wheelchair-bio-bay",
   "shots": [
     {
       "id": "a-0",
       "seconds": 4,
-      "prompt": "Kayak in mangroves",
-      "pexels": "kayak mangrove"
+      "prompt": "Calm mangrove channel at dusk seen from a kayak, red mangrove roots."
     },
     {
       "id": "b-1",
       "seconds": 4,
-      "prompt": "Kayakers at night",
-      "pexels": "night kayaking"
+      "prompt": "Guide and guests launching kayaks from a flat dock at twilight."
     },
     {
       "id": "c-2",
       "seconds": 4,
-      "prompt": "Glowing water",
-      "pexels": "glowing water"
+      "prompt": "Kayakers paddling slowly on a dark lagoon at night under stars."
     },
     {
       "id": "d-3",
       "seconds": 4,
-      "prompt": "Lagoon at night",
-      "pexels": "lagoon night"
+      "prompt": "Close-up of paddle in dark water with faint blue-green sparkles."
     }
   ]
 }

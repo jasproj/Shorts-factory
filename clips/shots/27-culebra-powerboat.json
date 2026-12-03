@@ -1,30 +1,26 @@
 {
-  "style": "Bright Caribbean travel, natural light",
+  "style": "Photorealistic handheld travel footage, natural daylight colors, Puerto Rico, no text, no logos",
   "id": "27-culebra-powerboat",
   "shots": [
     {
       "id": "a-0",
       "seconds": 4,
-      "prompt": "Snorkeler over coral reef",
-      "pexels": "coral reef snorkeling"
+      "prompt": "Large white power boat cruising fast over turquoise Caribbean water, wake behind, island ahead."
     },
     {
       "id": "b-1",
       "seconds": 4,
-      "prompt": "Power boat on open water",
-      "pexels": "speed boat ocean"
+      "prompt": "Snorkeler floating over a shallow coral reef with tropical fish."
     },
     {
       "id": "c-2",
       "seconds": 4,
-      "prompt": "Tropical fish on reef",
-      "pexels": "tropical fish reef"
+      "prompt": "Sea turtle swimming over seagrass in clear shallow water."
     },
     {
       "id": "d-3",
       "seconds": 4,
-      "prompt": "White sand beach",
-      "pexels": "white sand beach turquoise"
+      "prompt": "White sand crescent beach with turquoise water, boat anchored offshore."
     }
   ]
 }

@@ -98,7 +98,7 @@ jobs:
             BOOK_URL=$(book_url "$sid")
             python3 render/render_final.py "$key" "serena-intimate" out/shorts
             mp4="out/shorts/${sid}.mp4"
-            title=$(python3 -c "import json,sys; q=json.load(open('scripts/batch-01.json')); s=[x for x in q if x['id']==sys.argv[1]][0]; vo=s['vo']; first=vo.split('.')[0]; print(first[:90] + ' #shorts')" "$sid")
+            title=$(python3 -c "import json,sys; q=json.load(open('scripts/batch-01.json')); s=[x for x in q if x['id']==sys.argv[1]][0]; h=s.get('hook','').replace('|',' ').strip(); t=h if h else s['vo'].split('.')[0]; print(t[:80] + ' | Puerto Rico #shorts')" "$sid")
             HASHTAGS=$(python3 upload/hashtags.py "$sid")
             DESC=$(printf '%s\n\n%s\n\n%s' \
               "Real answer to a question we get all the time. Check availability: ${BOOK_URL}" \

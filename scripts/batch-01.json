@@ -392,7 +392,8 @@
   "facts": [
    "FH-live:islandjourneys/170688 $165 Person"
   ],
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "hook": "Rainforest by day,|bio bay by night"
  },
  {
   "id": "20-icacos-catamaran",
@@ -416,7 +417,8 @@
   "facts": [
    "FH-live:sailgetaway/34808 $155 Person"
   ],
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "hook": "Icacos sailing day,|26 people max"
  },
  {
   "id": "21-culebra-aquafari",

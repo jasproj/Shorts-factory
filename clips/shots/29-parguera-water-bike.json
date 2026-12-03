@@ -1,30 +1,26 @@
 {
-  "style": "Bright Caribbean travel, natural light",
+  "style": "Photorealistic handheld travel footage, natural daylight colors, Puerto Rico, no text, no logos",
   "id": "29-parguera-water-bike",
   "shots": [
     {
       "id": "a-0",
       "seconds": 4,
-      "prompt": "Pedal boat on turquoise water",
-      "pexels": "pedal boat ocean"
+      "prompt": "Person riding a pedal-powered water bike over calm turquoise shallows, mangrove islets ahead."
     },
     {
       "id": "b-1",
       "seconds": 4,
-      "prompt": "Shallow turquoise water",
-      "pexels": "turquoise shallow water"
+      "prompt": "Shallow natural pool of bright turquoise water over sand, small mangrove cay."
     },
     {
       "id": "c-2",
       "seconds": 4,
-      "prompt": "People swimming in clear water",
-      "pexels": "people swimming caribbean"
+      "prompt": "Friends floating and swimming in waist-deep crystal-clear Caribbean water."
     },
     {
       "id": "d-3",
       "seconds": 4,
-      "prompt": "Small mangrove cay",
-      "pexels": "mangrove island"
+      "prompt": "Aerial view of small mangrove islands surrounded by turquoise shallows."
     }
   ]
 }

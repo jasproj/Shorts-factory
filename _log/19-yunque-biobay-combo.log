@@ -42,3 +42,13 @@
 17:50:10 c-fresh-2: SKIP — already have out/19-yunque-biobay-combo/c-fresh-2.mp4
 17:50:10 d-kayakers-3: SKIP — already have out/19-yunque-biobay-combo/d-kayakers-3.mp4
 17:50:10 === result: {"a-tall-0": "have", "b-guide-1": "have", "c-fresh-2": "have", "d-kayakers-3": "have"}  new paid tasks this run: 0
+15:12:04 === 19-yunque-biobay-combo: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+15:12:04 a-tall-0: request 01a23c76-6fbc-7b10-af3b-7ce77ee709a8 queued
+15:13:06 a-tall-0: saved out/19-yunque-biobay-combo/a-tall-0.mp4 (9423 KB, 62s)
+15:13:06 b-guide-1: request 01a23c77-633a-7a42-bd05-b595aea19ea2 queued
+15:15:09 b-guide-1: saved out/19-yunque-biobay-combo/b-guide-1.mp4 (15537 KB, 123s)
+15:15:10 c-fresh-2: request 01a23c79-447f-79d2-b2cc-cd63bb205603 queued
+15:17:42 c-fresh-2: saved out/19-yunque-biobay-combo/c-fresh-2.mp4 (5255 KB, 152s)
+15:17:43 d-kayakers-3: request 01a23c7b-9a3c-7c00-8979-b9f91be1ef8a queued
+15:20:01 d-kayakers-3: saved out/19-yunque-biobay-combo/d-kayakers-3.mp4 (4499 KB, 138s)
+15:20:01 === result: {"a-tall-0": "new", "b-guide-1": "new", "c-fresh-2": "new", "d-kayakers-3": "new"}  new paid tasks this run: 4

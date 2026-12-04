@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand, no text, no logos",
+  "id": "41-milford-big-or-small",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Large white cruise ship sailing in Milford Sound fiord, steep green cliffs and waterfall, overcast light"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Passengers on a wide open top deck of a boat looking at towering fiord cliffs"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Small passenger boat close to a tall waterfall in Milford Sound, mist"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Mitre Peak reflected in calm water of Milford Sound, morning"
+    }
+  ]
+}

@@ -22,3 +22,10 @@
 28-wheelchair-bio-bay
 29-parguera-water-bike
 30-icacos-half-day
+41-milford-big-or-small
+42-milford-or-doubtful
+43-doubtful-overnight
+44-gibbston-canyoning
+45-castle-to-cruise
+46-tarawera-crater
+47-bay-of-islands-kayak

@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand, no text, no logos",
+  "id": "43-doubtful-overnight",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Overnight cruise ship anchored in a calm remote fiord at dusk, warm cabin lights"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Kayakers paddling on glassy water in a fiord below steep forested cliffs"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Buffet dinner on board a ship, window view of mountains at dusk"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Sunrise mist over a still fiord seen from a ship deck, coffee cup on the rail"
+    }
+  ]
+}

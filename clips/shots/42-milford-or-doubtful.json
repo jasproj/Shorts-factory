@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand, no text, no logos",
+  "id": "42-milford-or-doubtful",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Boat crossing a wide calm lake surrounded by forested mountains, New Zealand"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Coach bus on a winding road through dense temperate rainforest over a mountain pass"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Remote quiet fiord with layered misty mountain ridges, small cruise boat"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Bottlenose dolphins swimming alongside a boat in a dark green fiord"
+    }
+  ]
+}

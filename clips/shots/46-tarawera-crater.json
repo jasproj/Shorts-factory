@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand, no text, no logos",
+  "id": "46-tarawera-crater",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "4x4 vehicle driving up a rough track through native New Zealand bush"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Hikers walking along the rim of a huge red-brown volcanic crater"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Wide panoramic view from a volcano summit over lakes and forest"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Guide pointing across a deep volcanic chasm to a group of hikers"
+    }
+  ]
+}

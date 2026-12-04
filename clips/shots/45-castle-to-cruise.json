@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand, no text, no logos",
+  "id": "45-castle-to-cruise",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Victorian stone castle with gardens on a green hilltop, New Zealand coast"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Ornate castle interior hallway with carved wooden staircase"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Small wildlife cruise boat on a harbour near rugged coastal headland"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Albatross gliding over the sea near a rocky headland"
+    }
+  ]
+}

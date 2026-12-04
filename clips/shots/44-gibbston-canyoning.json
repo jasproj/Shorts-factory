@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand, no text, no logos",
+  "id": "44-gibbston-canyoning",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Person in wetsuit and helmet abseiling down a waterfall in a narrow rock canyon"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Canyoneer sliding down a smooth natural rock waterslide into a clear pool"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Group in wetsuits and helmets wading through a mossy green gorge"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Vineyard rows in a mountain valley near Queenstown, autumn sun"
+    }
+  ]
+}

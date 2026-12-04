@@ -220,7 +220,7 @@ def main():
     cd.rounded_rectangle((pill_x0, pill_y0, pill_x1, pill_y1), 60, fill=GLOW + (255,))
     cd.text((W // 2, pill_y0 + (th + 20) // 2), cta_text, font=f_cta, fill=(10, 30, 35, 255), anchor="mm")
     # affiliate disclosure + spoken-URL fallback under the pill
-    cd.text((W // 2, pill_y1 + 46), "wanderpuertorico.com/shorts · affiliate links", font=font(FB, 38),
+    cd.text((W // 2, pill_y1 + 46), os.environ.get("CTA_SUB", "wanderpuertorico.com/shorts · affiliate links"), font=font(FB, 38),
             fill=(255, 255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0, 255))
     cta_lay.save(cta_path)
 

@@ -28,9 +28,23 @@ def markers(d):
     return out
 
 
-def next_slot(d, now=None):
+SERIES_HOURS = {"pr": [18], "nz": [21]}  # America/New_York; one Short per series per day
+
+
+def next_slot(d, now=None, series=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     ms = markers(d)
+    if series:
+        hours = SERIES_HOURS[series]
+        taken = {t.astimezone(NY).replace(second=0, microsecond=0) for _, t, _ in ms}
+        day = now.astimezone(NY).date()
+        for _ in range(90):
+            for h in hours:
+                slot = dt.datetime(day.year, day.month, day.day, h, tzinfo=NY)
+                if slot.astimezone(dt.timezone.utc) < now + LEAD or slot in taken: continue
+                return slot.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            day += dt.timedelta(days=1)
+        sys.exit("no slot in 90 days")
     taken = {t.astimezone(NY).replace(second=0, microsecond=0) for _, t, _ in ms}
     per_day = {}
     for _, t, _ in ms:
@@ -56,4 +70,5 @@ def due(d, now=None):
 
 if __name__ == "__main__":
     cmd, d = sys.argv[1], sys.argv[2]
-    print(next_slot(d)) if cmd == "next" else due(d)
+    series = sys.argv[3] if len(sys.argv) > 3 else None
+    print(next_slot(d, series=series)) if cmd == "next" else due(d)

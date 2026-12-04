@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand, no text, no logos",
+  "id": "47-bay-of-islands-kayak",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Kayakers paddling through a calm mangrove-lined river, New Zealand"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Wide waterfall pouring over a rock ledge into a tidal river"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Small safety motor boat beside a group of kayaks on calm water"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Seabirds nesting in trees hanging over a river"
+    }
+  ]
+}

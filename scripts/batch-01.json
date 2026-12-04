@@ -690,5 +690,171 @@
   "link": "FareHarbor item (affiliate)",
   "factcheck": "rewritten 2026-12-02; every claim from FareHarbor listings (comparisons use scripts 20/21 listing facts); prices live-checked 2026-12-01",
   "format": "one-decision (panel 2026-12-01)"
+ },
+ {
+  "id": "41-milford-big-or-small",
+  "series": "nz",
+  "title": "Milford Sound: NZ$179 or NZ$199?",
+  "hook": "Milford Sound:|NZ$179 or NZ$199?",
+  "vo": "Milford Sound for one seventy-nine, or one ninety-nine? RealNZ's Classic Cruise runs on their biggest boat, with extra-large viewing decks and a buffet. Cruise Milford is family owned and caps every cruise at half the boat's capacity, so it's never crowded. Both are on our profile.",
+  "highlights": [
+   "one seventy-nine",
+   "half the boat's capacity",
+   "Both are on our profile"
+  ],
+  "words": 46,
+  "book_url": "https://fareharbor.com/embeds/book/wayfaregroup/items/694946/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "wayfaregroup/694946 Adult $179",
+  "hashtags": [
+   "#newzealand",
+   "#milfordsound",
+   "#fiordland"
+  ],
+  "factcheck": "FH 694946 RealNZ Classic: most spacious vessel, extra-large viewing decks, international buffet, Adult NZ$179.00; FH 272184 Cruise Milford: family owned and operated, limits passengers to half the boat's capacity, Adult NZ$198.86 (2026-12-19 sample)",
+  "format": "one-decision (panel 2026-12-01)",
+  "link": "FareHarbor item (affiliate)",
+  "comment": "check availability: {url}"
+ },
+ {
+  "id": "42-milford-or-doubtful",
+  "series": "nz",
+  "title": "Milford or Doubtful Sound?",
+  "hook": "Milford or|Doubtful Sound?",
+  "vo": "Milford or Doubtful Sound? Milford is the short one, about an hour and forty minutes on the water. Doubtful is a full seven-hour day from Manapouri: a lake cruise, a coach over Wilmot Pass, then three hours in the Sound, where you might see dolphins, seals or penguins. The price changes by date, so check yours on our profile.",
+  "highlights": [
+   "Milford or Doubtful",
+   "seven-hour day",
+   "check yours"
+  ],
+  "words": 59,
+  "book_url": "https://fareharbor.com/embeds/book/wayfaregroup/items/257750/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "hashtags": [
+   "#newzealand",
+   "#doubtfulsound",
+   "#fiordland"
+  ],
+  "factcheck": "FH 694946 headline 1hr 40min; FH 257750 Doubtful Sound Wilderness Cruise: 7 hours, daily from Manapouri, Lake Manapouri cruise, coach over Wilmot Pass, 3 hours cruising, wildlife could include bottlenose dolphins, seals, penguins; Adult NZ$399.00 | price omitted from VO: RealNZ fares vary by date (257750 NZ$399 on 12-19 vs NZ$429 next open; 257752 NZ$999-1,949)",
+  "format": "one-decision (panel 2026-12-01)",
+  "link": "FareHarbor item (affiliate)",
+  "comment": "check availability: {url}"
+ },
+ {
+  "id": "43-doubtful-overnight",
+  "series": "nz",
+  "title": "Sleep in Doubtful Sound",
+  "hook": "Sleep in|Doubtful Sound",
+  "vo": "Skip this unless you want to wake up in Doubtful Sound. RealNZ's overnight cruise is two days and one night: a nature guide, kayaking when the weather allows, a three-course buffet dinner, and breakfast on board. Runs October to April. Prices change by date. Check yours on our profile.",
+  "highlights": [
+   "Skip this unless",
+   "two days and one night",
+   "Check yours"
+  ],
+  "words": 49,
+  "book_url": "https://fareharbor.com/embeds/book/wayfaregroup/items/257752/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "hashtags": [
+   "#newzealand",
+   "#doubtfulsound",
+   "#overnightcruise"
+  ],
+  "factcheck": "FH 257752 Doubtful Sound Overnight Cruise aboard The Navigator: 2 days 1 night, nature guide, kayaking and tender craft activities weather dependent, three-course buffet dinner, cooked and continental breakfast, season October-April; Adult Double Cabin NZ$1,299.00 | price omitted from VO: RealNZ fares vary by date (257750 NZ$399 on 12-19 vs NZ$429 next open; 257752 NZ$999-1,949)",
+  "format": "one-decision (panel 2026-12-01)",
+  "link": "FareHarbor item (affiliate)",
+  "comment": "check availability: {url}"
+ },
+ {
+  "id": "44-gibbston-canyoning",
+  "series": "nz",
+  "title": "NZ$242 to slide down a canyon",
+  "hook": "NZ$242|to slide down a canyon",
+  "vo": "Two hundred forty-two New Zealand dollars to climb, abseil and slide through a canyon in Gibbston Valley wine country. No experience needed. Four hours return from Queenstown, leaving at nine or two. Ages ten and up. Canyoning New Zealand is on our profile.",
+  "highlights": [
+   "Two hundred forty-two",
+   "No experience needed",
+   "Ages ten and up"
+  ],
+  "words": 43,
+  "book_url": "https://fareharbor.com/embeds/book/canyoningnewzealand/items/272823/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "canyoningnewzealand/272823 Per Person $242",
+  "hashtags": [
+   "#newzealand",
+   "#queenstown",
+   "#canyoning"
+  ],
+  "factcheck": "FH 272823 Gibbston Valley Canyoning Half Day: climb, abseil, slide and splash through sculpted rock and waterfalls, in wine country, no experience needed, departs daily from Queenstown 9am and 2pm, 4 hours return, ages 10+; Per Person (Hot Seats) NZ$242.00",
+  "format": "one-decision (panel 2026-12-01)",
+  "link": "FareHarbor item (affiliate)",
+  "comment": "check availability: {url}"
+ },
+ {
+  "id": "45-castle-to-cruise",
+  "series": "nz",
+  "title": "A castle and a wildlife cruise",
+  "hook": "A castle and|a wildlife cruise",
+  "vo": "Larnach Castle, built in 1871, then a wildlife cruise off the Otago Peninsula, all in one small-group tour. Five to five and a half hours. One eighty-four for adults. Monarch Wildlife Cruises is on our profile.",
+  "highlights": [
+   "Larnach Castle",
+   "wildlife cruise",
+   "One eighty-four"
+  ],
+  "words": 36,
+  "book_url": "https://fareharbor.com/embeds/book/wildlife/items/496185/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "wildlife/496185 Adult $184",
+  "hashtags": [
+   "#newzealand",
+   "#dunedin",
+   "#wildlife"
+  ],
+  "factcheck": "FH 496185 Castle to Cruise Tour (Monarch Wildlife Cruises & Tours): Larnach Castle built 1871, Otago Peninsula, wildlife cruise, small groups, 5-5.5 hours; Adult NZ$184.13",
+  "format": "one-decision (panel 2026-12-01)",
+  "link": "FareHarbor item (affiliate)",
+  "comment": "check availability: {url}"
+ },
+ {
+  "id": "46-tarawera-crater",
+  "series": "nz",
+  "title": "Hike the rim of a volcano",
+  "hook": "Hike the rim|of a volcano",
+  "vo": "Mount Tarawera erupted in 1886. Now a 4x4 takes you through native bush to the crater's edge for a guided hike with 360-degree views. Four and a half hours, ages seven and up. About two hundred twenty dollars. Kaitiaki Adventures is on our profile.",
+  "highlights": [
+   "erupted in 1886",
+   "crater's edge",
+   "two hundred twenty"
+  ],
+  "words": 44,
+  "book_url": "https://fareharbor.com/embeds/book/kaitiaki/items/196252/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "kaitiaki/196252 Hiker - Half Day $220",
+  "hashtags": [
+   "#newzealand",
+   "#rotorua",
+   "#volcano"
+  ],
+  "factcheck": "FH 196252 Mt Tarawera Volcanic Crater Experience Half Day (Kaitiaki Adventures): eruption June 10 1886, off-road 4x4 through native bush to the crater's edge, fully guided hike, 360 panoramic views, 4.5 hours, ages 7+; Hiker - Half Day NZ$219.90",
+  "format": "one-decision (panel 2026-12-01)",
+  "link": "FareHarbor item (affiliate)",
+  "comment": "check availability: {url}"
+ },
+ {
+  "id": "47-bay-of-islands-kayak",
+  "series": "nz",
+  "title": "NZ$103 to kayak to a waterfall",
+  "hook": "NZ$103|to kayak to a waterfall",
+  "vo": "A hundred and three New Zealand dollars to kayak through mangroves to a waterfall that drops into the sea, in the Bay of Islands. No experience needed, and a safety boat comes along if anyone needs a rest. Two and a half to three hours. Needs at least four people to run. On our profile.",
+  "highlights": [
+   "A hundred and three",
+   "waterfall",
+   "safety boat"
+  ],
+  "words": 55,
+  "book_url": "https://fareharbor.com/embeds/book/kayakcruises/items/409759/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "kayakcruises/409759 Adult $103",
+  "hashtags": [
+   "#newzealand",
+   "#bayofislands",
+   "#kayaking"
+  ],
+  "factcheck": "FH 409759 Waterfall Cruise & Kayaking Tour (Bay of Islands Night Kayaking LTD): paddle through mangrove forests, waterfall drops into the sea, no experience required, safety vessel on hand, 2.5-3 hours, minimum 4 people to operate; Adult NZ$103.11",
+  "format": "one-decision (panel 2026-12-01)",
+  "link": "FareHarbor item (affiliate)",
+  "comment": "check availability: {url}"
  }
 ]

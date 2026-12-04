@@ -63,3 +63,9 @@
 18:43:27 c-crystal-2: SKIP — already have out/16-culebra-private-boat/c-crystal-2.mp4
 18:43:27 d-people-3: SKIP — already have out/16-culebra-private-boat/d-people-3.mp4
 18:43:27 === result: {"a-a-0": "have", "b-group-1": "have", "c-crystal-2": "have", "d-people-3": "have"}  new paid tasks this run: 0
+20:10:19 === 16-culebra-private-boat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+20:10:19 a-a-0: SKIP — already have out/16-culebra-private-boat/a-a-0.mp4
+20:10:19 b-group-1: SKIP — already have out/16-culebra-private-boat/b-group-1.mp4
+20:10:19 c-crystal-2: SKIP — already have out/16-culebra-private-boat/c-crystal-2.mp4
+20:10:19 d-people-3: SKIP — already have out/16-culebra-private-boat/d-people-3.mp4
+20:10:19 === result: {"a-a-0": "have", "b-group-1": "have", "c-crystal-2": "have", "d-people-3": "have"}  new paid tasks this run: 0

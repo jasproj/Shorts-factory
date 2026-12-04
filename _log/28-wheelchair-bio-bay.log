@@ -14,3 +14,9 @@
 15:35:38 d-3: request 01a23c8c-021e-7680-8972-02fb478f239b queued
 15:37:24 d-3: saved out/28-wheelchair-bio-bay/d-3.mp4 (6492 KB, 106s)
 15:37:24 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:50:46 === 28-wheelchair-bio-bay: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:50:46 a-0: SKIP — already have out/28-wheelchair-bio-bay/a-0.mp4
+18:50:46 b-1: SKIP — already have out/28-wheelchair-bio-bay/b-1.mp4
+18:50:46 c-2: SKIP — already have out/28-wheelchair-bio-bay/c-2.mp4
+18:50:46 d-3: SKIP — already have out/28-wheelchair-bio-bay/d-3.mp4
+18:50:46 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

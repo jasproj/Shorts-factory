@@ -58,3 +58,9 @@
 18:45:43 c-fresh-2: SKIP — already have out/19-yunque-biobay-combo/c-fresh-2.mp4
 18:45:43 d-kayakers-3: SKIP — already have out/19-yunque-biobay-combo/d-kayakers-3.mp4
 18:45:43 === result: {"a-tall-0": "have", "b-guide-1": "have", "c-fresh-2": "have", "d-kayakers-3": "have"}  new paid tasks this run: 0
+20:11:14 === 19-yunque-biobay-combo: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+20:11:14 a-tall-0: SKIP — already have out/19-yunque-biobay-combo/a-tall-0.mp4
+20:11:14 b-guide-1: SKIP — already have out/19-yunque-biobay-combo/b-guide-1.mp4
+20:11:14 c-fresh-2: SKIP — already have out/19-yunque-biobay-combo/c-fresh-2.mp4
+20:11:14 d-kayakers-3: SKIP — already have out/19-yunque-biobay-combo/d-kayakers-3.mp4
+20:11:14 === result: {"a-tall-0": "have", "b-guide-1": "have", "c-fresh-2": "have", "d-kayakers-3": "have"}  new paid tasks this run: 0

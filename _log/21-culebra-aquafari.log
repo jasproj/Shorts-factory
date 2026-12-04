@@ -52,3 +52,9 @@
 15:18:42 d-wide-3: request 01a23c7c-812f-7272-9a46-31754b02f123 queued
 15:19:58 d-wide-3: saved out/21-culebra-aquafari/d-wide-3.mp4 (5007 KB, 76s)
 15:19:58 === result: {"a-sea-0": "new", "b-ferry-1": "new", "c-snorkelers-2": "new", "d-wide-3": "new"}  new paid tasks this run: 4
+18:45:24 === 21-culebra-aquafari: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:45:24 a-sea-0: SKIP — already have out/21-culebra-aquafari/a-sea-0.mp4
+18:45:24 b-ferry-1: SKIP — already have out/21-culebra-aquafari/b-ferry-1.mp4
+18:45:24 c-snorkelers-2: SKIP — already have out/21-culebra-aquafari/c-snorkelers-2.mp4
+18:45:24 d-wide-3: SKIP — already have out/21-culebra-aquafari/d-wide-3.mp4
+18:45:24 === result: {"a-sea-0": "have", "b-ferry-1": "have", "c-snorkelers-2": "have", "d-wide-3": "have"}  new paid tasks this run: 0

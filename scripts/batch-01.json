@@ -759,9 +759,7 @@
   "factcheck": "FH 257752 Doubtful Sound Overnight Cruise aboard The Navigator: 2 days 1 night, nature guide, kayaking and tender craft activities weather dependent, three-course buffet dinner, cooked and continental breakfast, season October-April; Adult Double Cabin NZ$1,299.00 | price omitted from VO: RealNZ fares vary by date (257750 NZ$399 on 12-19 vs NZ$429 next open; 257752 NZ$999-1,949)",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}",
-  "hold": true,
-  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-04); release after re-check"
+  "comment": "check availability: {url}"
  },
  {
   "id": "44-gibbston-canyoning",
@@ -833,9 +831,7 @@
   "factcheck": "FH 196252 Mt Tarawera Volcanic Crater Experience Half Day (Kaitiaki Adventures): eruption June 10 1886, off-road 4x4 through native bush to the crater's edge, fully guided hike, 360 panoramic views, 4.5 hours, ages 7+; Hiker - Half Day NZ$219.90",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}",
-  "hold": true,
-  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-04); release after re-check"
+  "comment": "check availability: {url}"
  },
  {
   "id": "47-bay-of-islands-kayak",

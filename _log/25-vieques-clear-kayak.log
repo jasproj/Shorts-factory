@@ -14,3 +14,9 @@
 15:27:48 d-3: request 01a23c84-d872-7541-8a7c-bce2941468a7 queued
 15:30:05 d-3: saved out/25-vieques-clear-kayak/d-3.mp4 (4381 KB, 136s)
 15:30:05 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:47:18 === 25-vieques-clear-kayak: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:47:18 a-0: SKIP — already have out/25-vieques-clear-kayak/a-0.mp4
+18:47:18 b-1: SKIP — already have out/25-vieques-clear-kayak/b-1.mp4
+18:47:18 c-2: SKIP — already have out/25-vieques-clear-kayak/c-2.mp4
+18:47:18 d-3: SKIP — already have out/25-vieques-clear-kayak/d-3.mp4
+18:47:18 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

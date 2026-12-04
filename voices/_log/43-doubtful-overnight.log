@@ -13,3 +13,6 @@
 20:27:04 === 43-doubtful-overnight: 1 voices, model=eleven_v3, len(vo)=49w
 20:27:04 43-doubtful-overnight / serena-intimate: SKIP — already have out/voices/43-doubtful-overnight/serena-intimate-5ad933de.mp3
 20:27:04 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+20:28:51 === 43-doubtful-overnight: 1 voices, model=eleven_v3, len(vo)=49w
+20:28:51 43-doubtful-overnight / serena-intimate: SKIP — already have out/voices/43-doubtful-overnight/serena-intimate-5ad933de.mp3
+20:28:51 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

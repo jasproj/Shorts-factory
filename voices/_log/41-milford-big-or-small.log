@@ -13,3 +13,6 @@
 20:27:04 === 41-milford-big-or-small: 1 voices, model=eleven_v3, len(vo)=46w
 20:27:04 41-milford-big-or-small / serena-intimate: SKIP — already have out/voices/41-milford-big-or-small/serena-intimate-6556d154.mp3
 20:27:04 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+20:28:51 === 41-milford-big-or-small: 1 voices, model=eleven_v3, len(vo)=46w
+20:28:51 41-milford-big-or-small / serena-intimate: SKIP — already have out/voices/41-milford-big-or-small/serena-intimate-6556d154.mp3
+20:28:51 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

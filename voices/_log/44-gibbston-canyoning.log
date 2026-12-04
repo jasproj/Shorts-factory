@@ -13,3 +13,6 @@
 20:27:04 === 44-gibbston-canyoning: 1 voices, model=eleven_v3, len(vo)=43w
 20:27:04 44-gibbston-canyoning / serena-intimate: SKIP — already have out/voices/44-gibbston-canyoning/serena-intimate-34c95785.mp3
 20:27:04 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+20:28:51 === 44-gibbston-canyoning: 1 voices, model=eleven_v3, len(vo)=43w
+20:28:51 44-gibbston-canyoning / serena-intimate: SKIP — already have out/voices/44-gibbston-canyoning/serena-intimate-34c95785.mp3
+20:28:51 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

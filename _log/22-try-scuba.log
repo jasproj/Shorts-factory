@@ -52,3 +52,9 @@
 15:25:01 d-smiling-3: request 01a23c82-4aef-71e3-836e-90b4bfb2291a queued
 15:26:18 d-smiling-3: saved out/22-try-scuba/d-smiling-3.mp4 (6929 KB, 77s)
 15:26:18 === result: {"a-instructor-0": "new", "b-beginner-1": "new", "c-sea-2": "new", "d-smiling-3": "new"}  new paid tasks this run: 4
+18:46:34 === 22-try-scuba: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:46:34 a-instructor-0: SKIP — already have out/22-try-scuba/a-instructor-0.mp4
+18:46:34 b-beginner-1: SKIP — already have out/22-try-scuba/b-beginner-1.mp4
+18:46:34 c-sea-2: SKIP — already have out/22-try-scuba/c-sea-2.mp4
+18:46:34 d-smiling-3: SKIP — already have out/22-try-scuba/d-smiling-3.mp4
+18:46:34 === result: {"a-instructor-0": "have", "b-beginner-1": "have", "c-sea-2": "have", "d-smiling-3": "have"}  new paid tasks this run: 0

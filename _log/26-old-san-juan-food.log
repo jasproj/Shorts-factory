@@ -14,3 +14,9 @@
 15:35:25 d-3: request 01a23c8b-ce64-7731-af77-da49e97e802d queued
 15:37:12 d-3: saved out/26-old-san-juan-food/d-3.mp4 (5557 KB, 107s)
 15:37:12 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+19:06:18 === 26-old-san-juan-food: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:06:18 a-0: SKIP — already have out/26-old-san-juan-food/a-0.mp4
+19:06:18 b-1: SKIP — already have out/26-old-san-juan-food/b-1.mp4
+19:06:18 c-2: SKIP — already have out/26-old-san-juan-food/c-2.mp4
+19:06:18 d-3: SKIP — already have out/26-old-san-juan-food/d-3.mp4
+19:06:18 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

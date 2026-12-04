@@ -8,3 +8,9 @@
 19:17:34 d-3: request 01a2427d-8fd2-7171-b59c-2d4216de20fd queued
 19:19:06 d-3: saved out/47-bay-of-islands-kayak/d-3.mp4 (10604 KB, 91s)
 19:19:06 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+20:21:38 === 47-bay-of-islands-kayak: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+20:21:38 a-0: SKIP — already have out/47-bay-of-islands-kayak/a-0.mp4
+20:21:38 b-1: SKIP — already have out/47-bay-of-islands-kayak/b-1.mp4
+20:21:38 c-2: SKIP — already have out/47-bay-of-islands-kayak/c-2.mp4
+20:21:38 d-3: SKIP — already have out/47-bay-of-islands-kayak/d-3.mp4
+20:21:38 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

@@ -1,0 +1,10 @@
+19:05:34 === 44-gibbston-canyoning: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:05:34 a-0: request 01a24272-92e5-7fa3-b2d0-c684e30f26c4 queued
+19:07:22 a-0: saved out/44-gibbston-canyoning/a-0.mp4 (9118 KB, 107s)
+19:07:22 b-1: request 01a24274-37d7-7a63-85c7-5eda8e9b56ec queued
+19:09:40 b-1: saved out/44-gibbston-canyoning/b-1.mp4 (11473 KB, 138s)
+19:09:41 c-2: request 01a24276-551b-70e3-93eb-f38184a88dcb queued
+19:11:13 c-2: saved out/44-gibbston-canyoning/c-2.mp4 (10870 KB, 92s)
+19:11:14 d-3: request 01a24277-c05c-73a2-9ffa-641ff323f8cd queued
+19:12:16 d-3: saved out/44-gibbston-canyoning/d-3.mp4 (11177 KB, 62s)
+19:12:16 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

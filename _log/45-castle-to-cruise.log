@@ -8,3 +8,9 @@
 19:11:21 d-3: request 01a24277-dec5-7673-b028-58e185c10e00 queued
 19:12:08 d-3: saved out/45-castle-to-cruise/d-3.mp4 (6517 KB, 46s)
 19:12:08 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+20:20:14 === 45-castle-to-cruise: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+20:20:14 a-0: SKIP — already have out/45-castle-to-cruise/a-0.mp4
+20:20:14 b-1: SKIP — already have out/45-castle-to-cruise/b-1.mp4
+20:20:14 c-2: SKIP — already have out/45-castle-to-cruise/c-2.mp4
+20:20:14 d-3: SKIP — already have out/45-castle-to-cruise/d-3.mp4
+20:20:14 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

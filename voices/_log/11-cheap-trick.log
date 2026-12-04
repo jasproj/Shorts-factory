@@ -97,3 +97,6 @@
 20:02:19 === 11-cheap-trick: 1 voices, model=eleven_v3, len(vo)=41w
 20:02:19 11-cheap-trick / serena-intimate: SKIP — already have out/voices/11-cheap-trick/serena-intimate-0c413c88.mp3
 20:02:19 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+20:27:03 === 11-cheap-trick: 1 voices, model=eleven_v3, len(vo)=41w
+20:27:03 11-cheap-trick / serena-intimate: SKIP — already have out/voices/11-cheap-trick/serena-intimate-0c413c88.mp3
+20:27:03 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

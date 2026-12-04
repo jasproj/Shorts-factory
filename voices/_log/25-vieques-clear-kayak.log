@@ -34,3 +34,6 @@
 20:02:20 === 25-vieques-clear-kayak: 1 voices, model=eleven_v3, len(vo)=42w
 20:02:20 25-vieques-clear-kayak / serena-intimate: SKIP — already have out/voices/25-vieques-clear-kayak/serena-intimate-f9239902.mp3
 20:02:20 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+20:27:04 === 25-vieques-clear-kayak: 1 voices, model=eleven_v3, len(vo)=42w
+20:27:04 25-vieques-clear-kayak / serena-intimate: SKIP — already have out/voices/25-vieques-clear-kayak/serena-intimate-f9239902.mp3
+20:27:04 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

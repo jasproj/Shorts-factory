@@ -10,3 +10,6 @@
 20:02:21 === 42-milford-or-doubtful: 1 voices, model=eleven_v3, len(vo)=59w
 20:02:21 42-milford-or-doubtful / serena-intimate: SKIP — already have out/voices/42-milford-or-doubtful/serena-intimate-83b3fb0a.mp3
 20:02:21 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+20:27:04 === 42-milford-or-doubtful: 1 voices, model=eleven_v3, len(vo)=59w
+20:27:04 42-milford-or-doubtful / serena-intimate: SKIP — already have out/voices/42-milford-or-doubtful/serena-intimate-83b3fb0a.mp3
+20:27:04 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

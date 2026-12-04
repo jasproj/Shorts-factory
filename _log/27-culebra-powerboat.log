@@ -14,3 +14,9 @@
 15:35:15 d-3: request 01a23c8b-a7ed-7c62-9c8f-ce9e5f5a0b1c queued
 15:37:02 d-3: saved out/27-culebra-powerboat/d-3.mp4 (4197 KB, 107s)
 15:37:02 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:48:31 === 27-culebra-powerboat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:48:31 a-0: SKIP — already have out/27-culebra-powerboat/a-0.mp4
+18:48:31 b-1: SKIP — already have out/27-culebra-powerboat/b-1.mp4
+18:48:31 c-2: SKIP — already have out/27-culebra-powerboat/c-2.mp4
+18:48:31 d-3: SKIP — already have out/27-culebra-powerboat/d-3.mp4
+18:48:31 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

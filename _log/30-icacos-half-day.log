@@ -14,3 +14,9 @@
 15:45:22 d-3: request 01a23c94-ea90-7c62-98ca-9f8f63090ec9 queued
 15:47:10 d-3: saved out/30-icacos-half-day/d-3.mp4 (6568 KB, 108s)
 15:47:10 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:52:26 === 30-icacos-half-day: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:52:26 a-0: SKIP — already have out/30-icacos-half-day/a-0.mp4
+18:52:26 b-1: SKIP — already have out/30-icacos-half-day/b-1.mp4
+18:52:26 c-2: SKIP — already have out/30-icacos-half-day/c-2.mp4
+18:52:26 d-3: SKIP — already have out/30-icacos-half-day/d-3.mp4
+18:52:26 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

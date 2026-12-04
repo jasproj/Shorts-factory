@@ -1,0 +1,10 @@
+18:52:20 === 41-milford-big-or-small: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:52:20 a-0: request 01a24266-742e-77b2-b1fc-90595cdd013b queued
+18:54:22 a-0: saved out/41-milford-big-or-small/a-0.mp4 (8826 KB, 121s)
+18:54:22 b-1: request 01a24268-4f9d-73e0-8605-fcb1d6eceeef queued
+18:56:53 b-1: saved out/41-milford-big-or-small/b-1.mp4 (10041 KB, 151s)
+18:56:53 c-2: request 01a2426a-9f51-77f1-a051-47afa9ffc702 queued
+18:59:09 c-2: saved out/41-milford-big-or-small/c-2.mp4 (7640 KB, 136s)
+18:59:09 d-3: request 01a2426c-b3ef-7932-baaf-d208e49d20cb queued
+19:00:41 d-3: saved out/41-milford-big-or-small/d-3.mp4 (5634 KB, 91s)
+19:00:41 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

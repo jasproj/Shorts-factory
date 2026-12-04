@@ -1,0 +1,10 @@
+19:02:45 === 43-doubtful-overnight: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:02:45 a-0: request 01a2426f-fd07-7093-9bb4-884391315e89 queued
+19:05:03 a-0: saved out/43-doubtful-overnight/a-0.mp4 (5724 KB, 138s)
+19:05:03 b-1: request 01a24272-18e7-71d0-9013-ff9e41097090 queued
+19:07:22 b-1: saved out/43-doubtful-overnight/b-1.mp4 (6875 KB, 138s)
+19:07:22 c-2: request 01a24274-3734-7520-9a9a-debaa057d718 queued
+19:09:40 c-2: saved out/43-doubtful-overnight/c-2.mp4 (4903 KB, 138s)
+19:09:40 d-3: request 01a24276-5401-7a20-b19b-11ea63f9688c queued
+19:11:13 d-3: saved out/43-doubtful-overnight/d-3.mp4 (2848 KB, 92s)
+19:11:13 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

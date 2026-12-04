@@ -1,0 +1,22 @@
+{
+ "a-0-f74b4cc7": {
+  "request_id": "01a2426f-fd07-7093-9bb4-884391315e89",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a2426f-fd07-7093-9bb4-884391315e89/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a2426f-fd07-7093-9bb4-884391315e89"
+ },
+ "b-1-b357d42e": {
+  "request_id": "01a24272-18e7-71d0-9013-ff9e41097090",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a24272-18e7-71d0-9013-ff9e41097090/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a24272-18e7-71d0-9013-ff9e41097090"
+ },
+ "c-2-959f7614": {
+  "request_id": "01a24274-3734-7520-9a9a-debaa057d718",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a24274-3734-7520-9a9a-debaa057d718/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a24274-3734-7520-9a9a-debaa057d718"
+ },
+ "d-3-9e13cbcf": {
+  "request_id": "01a24276-5401-7a20-b19b-11ea63f9688c",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a24276-5401-7a20-b19b-11ea63f9688c/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a24276-5401-7a20-b19b-11ea63f9688c"
+ }
+}

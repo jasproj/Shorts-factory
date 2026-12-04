@@ -1,0 +1,10 @@
+19:07:40 === 46-tarawera-crater: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:07:41 a-0: request 01a24274-80d0-7950-80a8-1714631c9b8b queued
+19:09:59 a-0: saved out/46-tarawera-crater/a-0.mp4 (11485 KB, 138s)
+19:09:59 b-1: request 01a24276-9d75-70a0-94d8-484d4d2de1b6 queued
+19:11:31 b-1: saved out/46-tarawera-crater/b-1.mp4 (13253 KB, 91s)
+19:11:31 c-2: request 01a24278-0412-7bf1-b1d7-3dfb1a542cff queued
+19:12:32 c-2: saved out/46-tarawera-crater/c-2.mp4 (9310 KB, 61s)
+19:12:32 d-3: request 01a24278-f3e6-7131-9b82-44cd0e970fe3 queued
+19:14:50 d-3: saved out/46-tarawera-crater/d-3.mp4 (7989 KB, 137s)
+19:14:50 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

@@ -14,3 +14,9 @@
 15:38:10 d-3: request 01a23c8e-53ae-7230-8d1b-fe1ef4afca54 queued
 15:39:11 d-3: saved out/29-parguera-water-bike/d-3.mp4 (9584 KB, 61s)
 15:39:11 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:50:44 === 29-parguera-water-bike: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:50:44 a-0: SKIP — already have out/29-parguera-water-bike/a-0.mp4
+18:50:44 b-1: SKIP — already have out/29-parguera-water-bike/b-1.mp4
+18:50:44 c-2: SKIP — already have out/29-parguera-water-bike/c-2.mp4
+18:50:44 d-3: SKIP — already have out/29-parguera-water-bike/d-3.mp4
+18:50:44 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

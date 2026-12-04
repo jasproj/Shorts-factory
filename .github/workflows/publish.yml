@@ -124,7 +124,7 @@ jobs:
             slot=$(python3 upload/slots.py next uploaded_markers "$series")
             echo "=== building $sid for $slot ==="
             BOOK_URL=$(book_url "$sid")
-            if [ "$series" = nz ]; then export CTA_SUB="wandernewzealand.com/shorts · affiliate links" MUSIC=off PLACE="New Zealand"; else export CTA_SUB="wanderpuertorico.com/shorts · affiliate links" MUSIC=on PLACE="Puerto Rico"; fi
+            if [ "$series" = nz ]; then export CTA_TEXT="Tap our profile → NZ tours" CTA_SUB="wandernewzealand.com/shorts · affiliate links" MUSIC=off PLACE="New Zealand"; else export CTA_TEXT="Tap our profile → tours" CTA_SUB="wanderpuertorico.com/shorts · affiliate links" MUSIC=on PLACE="Puerto Rico"; fi
             python3 render/render_final.py "$key" "serena-intimate" out/shorts
             mp4="out/shorts/${sid}.mp4"
             title=$(python3 -c "import json,sys; q=json.load(open('scripts/batch-01.json')); s=[x for x in q if x['id']==sys.argv[1]][0]; h=s.get('hook','').replace('|',' ').strip(); t=h if h else s['vo'].split('.')[0]; print(t[:80] + ' | ' + sys.argv[2] + ' #shorts')" "$sid" "$PLACE")

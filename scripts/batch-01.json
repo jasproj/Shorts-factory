@@ -713,7 +713,9 @@
   "factcheck": "FH 694946 RealNZ Classic: most spacious vessel, extra-large viewing decks, international buffet, Adult NZ$179.00; FH 272184 Cruise Milford: family owned and operated, limits passengers to half the boat's capacity, Adult NZ$198.86 (2026-12-19 sample)",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before first upload"
  },
  {
   "id": "42-milford-or-doubtful",
@@ -736,7 +738,9 @@
   "factcheck": "FH 694946 headline 1hr 40min; FH 257750 Doubtful Sound Wilderness Cruise: 7 hours, daily from Manapouri, Lake Manapouri cruise, coach over Wilmot Pass, 3 hours cruising, wildlife could include bottlenose dolphins, seals, penguins; Adult NZ$399.00 | price omitted from VO: RealNZ fares vary by date (257750 NZ$399 on 12-19 vs NZ$429 next open; 257752 NZ$999-1,949)",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before first upload"
  },
  {
   "id": "43-doubtful-overnight",
@@ -759,7 +763,9 @@
   "factcheck": "FH 257752 Doubtful Sound Overnight Cruise aboard The Navigator: 2 days 1 night, nature guide, kayaking and tender craft activities weather dependent, three-course buffet dinner, cooked and continental breakfast, season October-April; Adult Double Cabin NZ$1,299.00 | price omitted from VO: RealNZ fares vary by date (257750 NZ$399 on 12-19 vs NZ$429 next open; 257752 NZ$999-1,949)",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before first upload"
  },
  {
   "id": "44-gibbston-canyoning",
@@ -783,7 +789,9 @@
   "factcheck": "FH 272823 Gibbston Valley Canyoning Half Day: climb, abseil, slide and splash through sculpted rock and waterfalls, in wine country, no experience needed, departs daily from Queenstown 9am and 2pm, 4 hours return, ages 10+; Per Person (Hot Seats) NZ$242.00",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before first upload"
  },
  {
   "id": "45-castle-to-cruise",
@@ -807,7 +815,9 @@
   "factcheck": "FH 496185 Castle to Cruise Tour (Monarch Wildlife Cruises & Tours): Larnach Castle built 1871, Otago Peninsula, wildlife cruise, small groups, 5-5.5 hours; Adult NZ$184.13",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before first upload"
  },
  {
   "id": "46-tarawera-crater",
@@ -831,7 +841,9 @@
   "factcheck": "FH 196252 Mt Tarawera Volcanic Crater Experience Half Day (Kaitiaki Adventures): eruption June 10 1886, off-road 4x4 through native bush to the crater's edge, fully guided hike, 360 panoramic views, 4.5 hours, ages 7+; Hiker - Half Day NZ$219.90",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before first upload"
  },
  {
   "id": "47-bay-of-islands-kayak",
@@ -855,6 +867,8 @@
   "factcheck": "FH 409759 Waterfall Cruise & Kayaking Tour (Bay of Islands Night Kayaking LTD): paddle through mangrove forests, waterfall drops into the sea, no experience required, safety vessel on hand, 2.5-3 hours, minimum 4 people to operate; Adult NZ$103.11",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before first upload"
  }
 ]

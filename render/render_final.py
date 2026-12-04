@@ -127,7 +127,7 @@ def hook_png(script, out):
         if len(lines) <= 3 or size <= 80: break
         size -= 8
     lh = int(size * 1.15)
-    top = 300
+    top = int(os.environ.get("HOOK_TOP", "560"))  # below the Shorts app's top bar (~18% of height)
     d.rounded_rectangle((40, top - 40, W - 40, top + lh * len(lines) + 30), 40, fill=(0, 0, 0, 120))
     y = top
     for line in lines:
@@ -279,6 +279,10 @@ def main():
         src = n + 3 + i  # +1 to account for CTA input slot
         # Extend each word until the next word's start (or audio end for the last word)
         end = ov[i + 1][1] if (i + 1) in ov else (audio_end + 0.3)
+        if os.environ.get("OPENER", "hook") == "hook":
+            a = max(a, bubble_end)  # no captions while the hook card is up (no double text)
+            if end <= a:
+                end = a + 0.001  # zero-length window keeps the filter chain intact
         tag = f"w{i}" if i < len(wt) - 1 else "wlast"
         fc.append(f"[{src}:v]setpts=PTS-STARTPTS[ov_w{i}]")
         fc.append(f"[{cur}][ov_w{i}]overlay=enable='gte(t,{a:.3f})*lt(t,{end:.3f})':x=0:y=0[{tag}]")

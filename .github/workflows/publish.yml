@@ -60,6 +60,31 @@ jobs:
             echo "- ⚠️ parked $sid: price changed before air" >> "$GITHUB_STEP_SUMMARY"
             (cd uploaded_markers && git add -A && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "park $sid (price changed)" || true)
           done < stale.txt
+      - name: Swap old renders airing within 48h (r2 = hook below app bar, no double text)
+        env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python3 - > swap.txt <<'PY'
+          import datetime as d, os
+          now = d.datetime.now(d.timezone.utc); soon = now + d.timedelta(hours=48)
+          for f in sorted(os.listdir("uploaded_markers")):
+              if not f.endswith(".txt"): continue
+              p = open(os.path.join("uploaded_markers", f)).read().split()
+              if len(p) < 3 or "parked" in p or "r2" in p: continue
+              try: at = d.datetime.fromisoformat(p[0].replace("Z", "+00:00"))
+              except ValueError: continue
+              if now + d.timedelta(hours=1) < at <= soon:
+                  print(f[:-4], p[1].rstrip("/").split("/")[-1])
+          PY
+          while read -r sid vid; do
+            [ -n "$vid" ] || continue
+            if python3 upload/delete_video.py "$vid"; then
+              git -C uploaded_markers rm -q "${sid}.txt"
+              echo "- swapped old render of $sid" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done < swap.txt
+          (cd uploaded_markers && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "swap old renders" && git push -q origin HEAD:uploaded || true)
       - name: Build + upload any ready, not-yet-uploaded Shorts
         env:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
@@ -112,7 +137,7 @@ jobs:
             if grep -q uploadLimitExceeded upload.log; then echo "YouTube daily upload limit hit; stopping, the next run retries"; break; fi
             url=$(grep -o 'https://www.youtube.com/shorts/[A-Za-z0-9_-]*' upload.log | tail -1)
             if [ -n "$url" ]; then
-              echo "$slot $url scheduled" > "$marker"
+              echo "$slot $url scheduled r2" > "$marker"
               (cd uploaded_markers && git add -A && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "scheduled $sid for $slot" || true)
             fi
           done

@@ -86,3 +86,9 @@
 15:07:18 c-mangrove-roots: SKIP — already have out/06-glow-science/c-mangrove-roots.mp4
 15:07:18 d-paddle-splash: SKIP — already have out/06-glow-science/d-paddle-splash.mp4
 15:07:18 === result: {"a-sparkle-hand": "have", "b-microscope": "have", "c-mangrove-roots": "have", "d-paddle-splash": "have"}  new paid tasks this run: 0
+18:38:41 === 06-glow-science: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:38:41 a-sparkle-hand: SKIP — already have out/06-glow-science/a-sparkle-hand.mp4
+18:38:41 b-microscope: SKIP — already have out/06-glow-science/b-microscope.mp4
+18:38:41 c-mangrove-roots: SKIP — already have out/06-glow-science/c-mangrove-roots.mp4
+18:38:41 d-paddle-splash: SKIP — already have out/06-glow-science/d-paddle-splash.mp4
+18:38:41 === result: {"a-sparkle-hand": "have", "b-microscope": "have", "c-mangrove-roots": "have", "d-paddle-splash": "have"}  new paid tasks this run: 0

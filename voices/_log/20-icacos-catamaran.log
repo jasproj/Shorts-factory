@@ -61,3 +61,6 @@
 18:37:02 === 20-icacos-catamaran: 1 voices, model=eleven_v3, len(vo)=40w
 18:37:02 20-icacos-catamaran / serena-intimate: SKIP — already have out/voices/20-icacos-catamaran/serena-intimate-9cdad913.mp3
 18:37:02 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+18:39:59 === 20-icacos-catamaran: 1 voices, model=eleven_v3, len(vo)=40w
+18:39:59 20-icacos-catamaran / serena-intimate: SKIP — already have out/voices/20-icacos-catamaran/serena-intimate-9cdad913.mp3
+18:39:59 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

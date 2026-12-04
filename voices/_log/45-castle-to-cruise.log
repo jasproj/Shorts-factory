@@ -1,3 +1,6 @@
 18:37:23 === 45-castle-to-cruise: 1 voices, model=eleven_v3, len(vo)=36w
 18:37:27 45-castle-to-cruise / serena-intimate: saved 242KB, 36 words, 15.44s
 18:37:27 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+18:40:01 === 45-castle-to-cruise: 1 voices, model=eleven_v3, len(vo)=36w
+18:40:01 45-castle-to-cruise / serena-intimate: SKIP — already have out/voices/45-castle-to-cruise/serena-intimate-456b9d36.mp3
+18:40:01 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

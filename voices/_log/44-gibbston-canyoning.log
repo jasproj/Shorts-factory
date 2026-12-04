@@ -1,3 +1,6 @@
 18:37:18 === 44-gibbston-canyoning: 1 voices, model=eleven_v3, len(vo)=43w
 18:37:23 44-gibbston-canyoning / serena-intimate: saved 291KB, 43 words, 18.56s
 18:37:23 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+18:40:01 === 44-gibbston-canyoning: 1 voices, model=eleven_v3, len(vo)=43w
+18:40:01 44-gibbston-canyoning / serena-intimate: SKIP — already have out/voices/44-gibbston-canyoning/serena-intimate-34c95785.mp3
+18:40:01 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

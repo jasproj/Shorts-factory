@@ -1,0 +1,10 @@
+19:06:15 === 45-castle-to-cruise: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+19:06:16 a-0: request 01a24273-3490-7571-9624-ccd456864d66 queued
+19:07:33 a-0: saved out/45-castle-to-cruise/a-0.mp4 (12436 KB, 76s)
+19:07:33 b-1: request 01a24274-6255-7ea0-a906-982b02832c7b queued
+19:09:50 b-1: saved out/45-castle-to-cruise/b-1.mp4 (5277 KB, 136s)
+19:09:50 c-2: request 01a24276-79bb-7b70-a223-3811c3cf9a28 queued
+19:11:21 c-2: saved out/45-castle-to-cruise/c-2.mp4 (7780 KB, 91s)
+19:11:21 d-3: request 01a24277-dec5-7673-b028-58e185c10e00 queued
+19:12:08 d-3: saved out/45-castle-to-cruise/d-3.mp4 (6517 KB, 46s)
+19:12:08 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

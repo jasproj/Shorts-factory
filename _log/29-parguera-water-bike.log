@@ -20,3 +20,9 @@
 18:50:44 c-2: SKIP — already have out/29-parguera-water-bike/c-2.mp4
 18:50:44 d-3: SKIP — already have out/29-parguera-water-bike/d-3.mp4
 18:50:44 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+20:17:22 === 29-parguera-water-bike: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+20:17:22 a-0: SKIP — already have out/29-parguera-water-bike/a-0.mp4
+20:17:22 b-1: SKIP — already have out/29-parguera-water-bike/b-1.mp4
+20:17:22 c-2: SKIP — already have out/29-parguera-water-bike/c-2.mp4
+20:17:22 d-3: SKIP — already have out/29-parguera-water-bike/d-3.mp4
+20:17:22 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

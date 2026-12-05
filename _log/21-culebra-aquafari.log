@@ -64,3 +64,9 @@
 20:13:06 c-snorkelers-2: SKIP — already have out/21-culebra-aquafari/c-snorkelers-2.mp4
 20:13:06 d-wide-3: SKIP — already have out/21-culebra-aquafari/d-wide-3.mp4
 20:13:06 === result: {"a-sea-0": "have", "b-ferry-1": "have", "c-snorkelers-2": "have", "d-wide-3": "have"}  new paid tasks this run: 0
+03:11:36 === 21-culebra-aquafari: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+03:11:36 a-sea-0: SKIP — already have out/21-culebra-aquafari/a-sea-0.mp4
+03:11:36 b-ferry-1: SKIP — already have out/21-culebra-aquafari/b-ferry-1.mp4
+03:11:36 c-snorkelers-2: SKIP — already have out/21-culebra-aquafari/c-snorkelers-2.mp4
+03:11:36 d-wide-3: SKIP — already have out/21-culebra-aquafari/d-wide-3.mp4
+03:11:36 === result: {"a-sea-0": "have", "b-ferry-1": "have", "c-snorkelers-2": "have", "d-wide-3": "have"}  new paid tasks this run: 0

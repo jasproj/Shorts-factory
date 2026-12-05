@@ -1,0 +1,10 @@
+17:49:05 === 50-doubtful-te-anau-or-queenstown: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:49:06 a-0: request 01a24752-ea97-7873-9089-00f95e67c697 queued
+17:52:09 a-0: saved out/50-doubtful-te-anau-or-queenstown/a-0.mp4 (5063 KB, 183s)
+17:52:09 b-1: request 01a24755-b84a-7f03-9f20-e4af9f46c3fd queued
+17:55:28 b-1: saved out/50-doubtful-te-anau-or-queenstown/b-1.mp4 (7195 KB, 198s)
+17:55:28 c-2: request 01a24758-c168-76f1-aca6-400042d811c8 queued
+17:58:47 c-2: saved out/50-doubtful-te-anau-or-queenstown/c-2.mp4 (9346 KB, 198s)
+17:58:47 d-3: request 01a2475b-ca79-7450-8a57-fe726932bc4e queued
+18:00:35 d-3: saved out/50-doubtful-te-anau-or-queenstown/d-3.mp4 (8633 KB, 107s)
+18:00:35 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

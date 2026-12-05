@@ -1,0 +1,10 @@
+17:48:21 === 49-kaituna-rafting: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:48:21 a-0: request 01a24752-3d6e-7342-9bb2-faaee4ba39e0 queued
+17:52:09 a-0: saved out/49-kaituna-rafting/a-0.mp4 (8632 KB, 227s)
+17:52:09 b-1: request 01a24755-b7c1-7d23-ac84-d296a3d5f57c queued
+17:55:42 b-1: saved out/49-kaituna-rafting/b-1.mp4 (8837 KB, 212s)
+17:55:42 c-2: request 01a24758-f689-7690-aec2-9c5ab57d2fd7 queued
+17:58:44 c-2: saved out/49-kaituna-rafting/c-2.mp4 (6477 KB, 182s)
+17:58:44 d-3: request 01a2475b-bfe6-7111-b907-2d961fec4a64 queued
+18:00:46 d-3: saved out/49-kaituna-rafting/d-3.mp4 (7976 KB, 121s)
+18:00:46 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

@@ -26,3 +26,9 @@
 20:15:21 c-2: SKIP — already have out/26-old-san-juan-food/c-2.mp4
 20:15:21 d-3: SKIP — already have out/26-old-san-juan-food/d-3.mp4
 20:15:21 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+03:14:10 === 26-old-san-juan-food: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+03:14:10 a-0: SKIP — already have out/26-old-san-juan-food/a-0.mp4
+03:14:10 b-1: SKIP — already have out/26-old-san-juan-food/b-1.mp4
+03:14:10 c-2: SKIP — already have out/26-old-san-juan-food/c-2.mp4
+03:14:10 d-3: SKIP — already have out/26-old-san-juan-food/d-3.mp4
+03:14:10 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

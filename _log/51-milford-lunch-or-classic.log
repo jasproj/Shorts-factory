@@ -8,3 +8,10 @@
 17:59:00 d-3: request 01a2475b-fb6d-7fe3-b2ac-0182aa25398a queued
 18:01:33 d-3: saved out/51-milford-lunch-or-classic/d-3.mp4 (4691 KB, 153s)
 18:01:33 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:42:00 === 51-milford-lunch-or-classic: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:42:00 a-0: SKIP — already have out/51-milford-lunch-or-classic/a-0.mp4
+18:42:00 b-1: SKIP — already have out/51-milford-lunch-or-classic/b-1.mp4
+18:42:00 c-2: request 01a24783-5a89-74f1-931d-1678bf40c4f8 queued
+18:44:02 c-2: saved out/51-milford-lunch-or-classic/c-2.mp4 (7119 KB, 122s)
+18:44:02 d-3: SKIP — already have out/51-milford-lunch-or-classic/d-3.mp4
+18:44:02 === result: {"a-0": "have", "b-1": "have", "c-2": "new", "d-3": "have"}  new paid tasks this run: 1

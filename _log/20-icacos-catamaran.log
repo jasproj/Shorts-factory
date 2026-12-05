@@ -70,3 +70,9 @@
 03:11:16 c-deli-2: SKIP — already have out/20-icacos-catamaran/c-deli-2.mp4
 03:11:16 d-people-3: SKIP — already have out/20-icacos-catamaran/d-people-3.mp4
 03:11:16 === result: {"a-sailing-0": "have", "b-guests-1": "have", "c-deli-2": "have", "d-people-3": "have"}  new paid tasks this run: 0
+17:43:51 === 20-icacos-catamaran: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:43:51 a-sailing-0: SKIP — already have out/20-icacos-catamaran/a-sailing-0.mp4
+17:43:51 b-guests-1: SKIP — already have out/20-icacos-catamaran/b-guests-1.mp4
+17:43:51 c-deli-2: SKIP — already have out/20-icacos-catamaran/c-deli-2.mp4
+17:43:51 d-people-3: SKIP — already have out/20-icacos-catamaran/d-people-3.mp4
+17:43:51 === result: {"a-sailing-0": "have", "b-guests-1": "have", "c-deli-2": "have", "d-people-3": "have"}  new paid tasks this run: 0

@@ -30,3 +30,8 @@
 45-castle-to-cruise
 46-tarawera-crater
 47-bay-of-islands-kayak
+49-kaituna-rafting
+50-doubtful-te-anau-or-queenstown
+51-milford-lunch-or-classic
+52-doubtful-heli-or-boat
+53-dunedin-wildlife-1h-or-7h

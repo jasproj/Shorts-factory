@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "52-doubtful-heli-or-boat",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "View from a helicopter window flying low over a remote fiord with sheer forested cliffs and waterfalls"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Red helicopter lifting off from a grassy lakeside pad, mountains behind, morning light"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Cruise boat small in the frame on a vast still fiord seen from far above"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Passengers in jackets on a boat deck looking up at a long waterfall in a misty fiord"
+    }
+  ]
+}

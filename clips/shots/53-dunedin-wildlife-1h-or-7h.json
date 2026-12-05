@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "53-dunedin-wildlife-1h-or-7h",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Small sturdy wildlife boat cruising along a rugged green headland at a harbour entrance, ocean swell"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Fur seals resting on dark coastal rocks with waves breaking around them"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Large white seabird soaring low over a grey-green ocean beside cliffs"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Small minibus driving a winding coastal road above a harbour with farmland hills"
+    }
+  ]
+}

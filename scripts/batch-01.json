@@ -882,5 +882,130 @@
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
   "comment": "check availability: {url}"
+ },
+ {
+  "id": "49-kaituna-rafting",
+  "series": "nz",
+  "title": "Kaituna rafting: NZ$146 or NZ$142?",
+  "hook": "Kaituna rafting:|NZ$146 or NZ$142?",
+  "vo": "Rafting the Kaituna for one forty-six, or one forty-two? Both run the same river and drop the seven-metre Tutea Falls, the highest commercially rafted waterfall in the world. Kaitiaki is a three-hour trip with Maori culture woven in. Kaituna Cascades is two hours. Ages thirteen and up.",
+  "highlights": [
+   "seven-metre Tutea Falls",
+   "three-hour",
+   "two hours"
+  ],
+  "words": 47,
+  "book_url": "https://fareharbor.com/embeds/book/kaitiaki/items/196155/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "kaitiaki/196155 Rafter $146",
+  "hashtags": [
+   "#newzealand",
+   "#rotorua",
+   "#whitewaterrafting"
+  ],
+  "factcheck": "FH 196155 Kaitiaki: 3 hours, ages 13+, Maori culture, 7m Tutea Falls highest commercially rafted waterfall, Rafter NZ$146.25; FH 260463 Kaituna Cascades: 2hrs, ages 13+, 7-metre Tutea Falls, Adult NZ$142.04 (2026-12-06 sample)",
+  "format": "price-vs-price (Milford winner 2026-12-05)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "50-doubtful-te-anau-or-queenstown",
+  "series": "nz",
+  "title": "Doubtful Sound: NZ$423 or NZ$549?",
+  "hook": "Doubtful Sound:|NZ$423 or NZ$549?",
+  "vo": "Doubtful Sound for four twenty-three, or five forty-nine? It's the same three-hour cruise with RealNZ. The difference is where the coach picks you up. From Te Anau it's about nine hours door to door. From Queenstown it's twelve. If you're staying in Te Anau, keep the hundred and twenty-six.",
+  "highlights": [
+   "same three-hour cruise",
+   "nine hours",
+   "twelve"
+  ],
+  "words": 49,
+  "book_url": "https://fareharbor.com/embeds/book/wayfaregroup/items/295392/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "wayfaregroup/295392 Adult $423",
+  "hashtags": [
+   "#newzealand",
+   "#doubtfulsound",
+   "#fiordland"
+  ],
+  "factcheck": "FH 295392 RealNZ Doubtful Wilderness Cruise+Coach from Te Anau: 9 Hours, cruise 3 hours, Adult NZ$423; FH 265559 same from Queenstown: 12 Hours, cruise 3 hours, Adult NZ$549 (2026-12-07 sample). Diff 126.",
+  "format": "price-vs-price (Milford winner 2026-12-05)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "51-milford-lunch-or-classic",
+  "series": "nz",
+  "title": "Milford Sound: NZ$179 or NZ$367?",
+  "hook": "Milford Sound:|NZ$179 or NZ$367?",
+  "vo": "Milford Sound for one seventy-nine, or three sixty-seven? RealNZ's Classic Cruise puts you on their biggest boat with a buffet. Fiordland Discovery's lunch cruise is a small boutique catamaran with a chef-prepared lunch, reserved seats, and two hours on the water. Ages six and up.",
+  "highlights": [
+   "biggest boat",
+   "chef-prepared lunch",
+   "two hours"
+  ],
+  "words": 45,
+  "book_url": "https://fareharbor.com/embeds/book/fiordlanddiscovery/items/552436/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "fiordlanddiscovery/552436 Passenger $367",
+  "hashtags": [
+   "#newzealand",
+   "#milfordsound",
+   "#fiordland"
+  ],
+  "factcheck": "FH 694946 RealNZ Classic: most spacious vessel, international buffet, Adult NZ$179; FH 552436 Fiordland Discovery Luxury Lunch: boutique catamaran Fiordland Jewel, chef-prepared lunch, reserved seated dining, 2 hours, ages 6+, NZ$367.21 (2026-12-06 sample)",
+  "format": "price-vs-price (Milford winner 2026-12-05)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "52-doubtful-heli-or-boat",
+  "series": "nz",
+  "title": "Doubtful Sound: 70 minutes or 9 hours?",
+  "hook": "Doubtful Sound:|70 minutes or 9 hours?",
+  "vo": "Doubtful Sound in seventy minutes, or nine hours? The helicopter leaves from Te Anau and flies over Lake Manapouri into the fiord, for about eleven eighty-four. The RealNZ day trip from Te Anau is nine hours with a three-hour cruise, for four twenty-three. Same fiord. Pick your clock or your wallet.",
+  "highlights": [
+   "seventy minutes",
+   "nine hours",
+   "Same fiord"
+  ],
+  "words": 51,
+  "book_url": "https://fareharbor.com/embeds/book/southernlakeshelicopters/items/557933/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "southernlakeshelicopters/557933 Passenger $1184",
+  "hashtags": [
+   "#newzealand",
+   "#doubtfulsound",
+   "#helicopter"
+  ],
+  "factcheck": "FH 557933 Southern Lakes Helicopters Doubtful Sound: 70 minutes, from lakeside Te Anau base, over Lake Manapouri, Passenger NZ$1,183.70; FH 295392 RealNZ from Te Anau: 9 Hours, cruise 3 hours, Adult NZ$423 (2026-12-07 sample)",
+  "format": "price-vs-price (Milford winner 2026-12-05)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "53-dunedin-wildlife-1h-or-7h",
+  "series": "nz",
+  "title": "Dunedin wildlife: 1 hour or 7?",
+  "hook": "Dunedin wildlife:|1 hour or 7?",
+  "vo": "Otago Peninsula wildlife for seventy-four dollars, or one eighty-four? Monarch's one-hour cruise leaves from Wellers Rock and runs the rugged coast at the harbour entrance. Peninsula Encounters is a seven-hour small-group bus tour from Dunedin. Short on time, take the boat.",
+  "highlights": [
+   "one-hour cruise",
+   "seven-hour",
+   "take the boat"
+  ],
+  "words": 41,
+  "book_url": "https://fareharbor.com/embeds/book/wildlife/items/496209/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "wildlife/496209 Adult $74",
+  "hashtags": [
+   "#newzealand",
+   "#dunedin",
+   "#wildlife"
+  ],
+  "factcheck": "FH 496209 One-hour Wildlife Cruise: 1 hour, Otago Peninsula, Wellers Rock Wharf, coastline near entrance of Otago Harbour, Adult NZ$73.65; FH 496203 Peninsula Encounters: 7 Hours, small-group bus tour from Dunedin, Adult NZ$184.13 (2026-12-07 sample)",
+  "format": "price-vs-price (Milford winner 2026-12-05)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
  }
 ]

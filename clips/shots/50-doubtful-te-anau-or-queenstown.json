@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "50-doubtful-te-anau-or-queenstown",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Wide calm dark fiord with steep forested walls and low cloud, a mid-size cruise boat gliding in the distance"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Tour coach driving a winding mountain road through misty New Zealand rainforest"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Passengers on an open boat deck photographing a waterfall falling down a sheer cliff into a fiord"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Bottlenose dolphins surfacing beside a boat in a still fiord, mountains behind"
+    }
+  ]
+}

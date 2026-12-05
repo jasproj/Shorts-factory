@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "51-milford-lunch-or-classic",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Small sleek catamaran cruising beneath towering Mitre Peak in Milford Sound, glassy water"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Plated gourmet lunch on a table beside a big boat window with a fiord cliff outside"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Large three-deck cruise boat with a crowded top deck in Milford Sound, waterfall behind"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Couple with wine glasses on a small boat's outdoor deck, misty fiord walls rising around them"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "49-kaituna-rafting",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Raft full of people in helmets plunging over a seven-metre waterfall into white water, native New Zealand bush on both banks"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Rafters paddling hard through a narrow rocky canyon of churning white water surrounded by dense green ferns"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Close-up of a guide at the back of a raft shouting commands, spray flying, bright red helmets"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Rafters cheering and raising paddles together in calm water below a waterfall, sunny day"
+    }
+  ]
+}

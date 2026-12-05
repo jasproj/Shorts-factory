@@ -103,3 +103,6 @@
 20:28:49 === 05-vieques-vs-fajardo: 1 voices, model=eleven_v3, len(vo)=41w
 20:28:49 05-vieques-vs-fajardo / serena-intimate: SKIP — already have out/voices/05-vieques-vs-fajardo/serena-intimate-081a1ba0.mp3
 20:28:49 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:02:27 === 05-vieques-vs-fajardo: 1 voices, model=eleven_v3, len(vo)=41w
+03:02:27 05-vieques-vs-fajardo / serena-intimate: SKIP — already have out/voices/05-vieques-vs-fajardo/serena-intimate-081a1ba0.mp3
+03:02:27 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

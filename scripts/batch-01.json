@@ -394,7 +394,9 @@
   "link": "FareHarbor item (affiliate)",
   "hook": "Skip one beach day in Puerto Rico",
   "repost_of": "18-zipline",
-  "note": "Re-edit of top performer (18 had ~1.0K of 1.6K channel views). Fresh Kling footage; 18 still runs Pexels stock."
+  "note": "Re-edit of top performer (18 had ~1.0K of 1.6K channel views). Fresh Kling footage; 18 still runs Pexels stock.",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
  },
  {
   "id": "19-yunque-biobay-combo",

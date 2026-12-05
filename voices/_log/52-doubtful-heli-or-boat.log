@@ -1,3 +1,6 @@
 16:52:20 === 52-doubtful-heli-or-boat: 1 voices, model=eleven_v3, len(vo)=51w
 16:52:25 52-doubtful-heli-or-boat / serena-intimate: saved 317KB, 51 words, 20.24s
 16:52:25 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+18:16:17 === 52-doubtful-heli-or-boat: 1 voices, model=eleven_v3, len(vo)=51w
+18:16:17 52-doubtful-heli-or-boat / serena-intimate: SKIP — already have out/voices/52-doubtful-heli-or-boat/serena-intimate-4cb81a46.mp3
+18:16:17 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

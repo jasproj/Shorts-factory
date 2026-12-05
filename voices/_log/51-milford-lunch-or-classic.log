@@ -1,3 +1,6 @@
 16:52:15 === 51-milford-lunch-or-classic: 1 voices, model=eleven_v3, len(vo)=45w
 16:52:20 51-milford-lunch-or-classic / serena-intimate: saved 280KB, 45 words, 17.92s
 16:52:20 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+18:16:17 === 51-milford-lunch-or-classic: 1 voices, model=eleven_v3, len(vo)=45w
+18:16:17 51-milford-lunch-or-classic / serena-intimate: SKIP — already have out/voices/51-milford-lunch-or-classic/serena-intimate-07028e36.mp3
+18:16:17 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

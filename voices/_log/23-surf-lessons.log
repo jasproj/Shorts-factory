@@ -91,3 +91,6 @@
 16:52:04 === 23-surf-lessons: 1 voices, model=eleven_v3, len(vo)=43w
 16:52:04 23-surf-lessons / serena-intimate: SKIP — already have out/voices/23-surf-lessons/serena-intimate-a876ae25.mp3
 16:52:04 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+18:16:16 === 23-surf-lessons: 1 voices, model=eleven_v3, len(vo)=43w
+18:16:16 23-surf-lessons / serena-intimate: SKIP — already have out/voices/23-surf-lessons/serena-intimate-a876ae25.mp3
+18:16:16 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

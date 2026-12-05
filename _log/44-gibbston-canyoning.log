@@ -14,3 +14,9 @@
 20:19:52 c-2: SKIP — already have out/44-gibbston-canyoning/c-2.mp4
 20:19:52 d-3: SKIP — already have out/44-gibbston-canyoning/d-3.mp4
 20:19:52 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+03:17:35 === 44-gibbston-canyoning: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+03:17:35 a-0: SKIP — already have out/44-gibbston-canyoning/a-0.mp4
+03:17:35 b-1: SKIP — already have out/44-gibbston-canyoning/b-1.mp4
+03:17:35 c-2: SKIP — already have out/44-gibbston-canyoning/c-2.mp4
+03:17:35 d-3: SKIP — already have out/44-gibbston-canyoning/d-3.mp4
+03:17:35 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

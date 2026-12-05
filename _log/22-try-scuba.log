@@ -76,3 +76,9 @@
 17:44:11 c-sea-2: SKIP — already have out/22-try-scuba/c-sea-2.mp4
 17:44:11 d-smiling-3: SKIP — already have out/22-try-scuba/d-smiling-3.mp4
 17:44:11 === result: {"a-instructor-0": "have", "b-beginner-1": "have", "c-sea-2": "have", "d-smiling-3": "have"}  new paid tasks this run: 0
+18:35:20 === 22-try-scuba: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:35:20 a-instructor-0: SKIP — already have out/22-try-scuba/a-instructor-0.mp4
+18:35:20 b-beginner-1: SKIP — already have out/22-try-scuba/b-beginner-1.mp4
+18:35:20 c-sea-2: SKIP — already have out/22-try-scuba/c-sea-2.mp4
+18:35:20 d-smiling-3: SKIP — already have out/22-try-scuba/d-smiling-3.mp4
+18:35:20 === result: {"a-instructor-0": "have", "b-beginner-1": "have", "c-sea-2": "have", "d-smiling-3": "have"}  new paid tasks this run: 0

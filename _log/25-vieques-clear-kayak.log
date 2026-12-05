@@ -32,3 +32,9 @@
 03:13:18 c-2: SKIP — already have out/25-vieques-clear-kayak/c-2.mp4
 03:13:18 d-3: SKIP — already have out/25-vieques-clear-kayak/d-3.mp4
 03:13:18 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+17:44:51 === 25-vieques-clear-kayak: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:44:51 a-0: SKIP — already have out/25-vieques-clear-kayak/a-0.mp4
+17:44:51 b-1: SKIP — already have out/25-vieques-clear-kayak/b-1.mp4
+17:44:51 c-2: SKIP — already have out/25-vieques-clear-kayak/c-2.mp4
+17:44:51 d-3: SKIP — already have out/25-vieques-clear-kayak/d-3.mp4
+17:44:51 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

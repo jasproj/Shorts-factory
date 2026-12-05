@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, Puerto Rico El Yunque rainforest, energetic",
+  "id": "48-zipline-skip-the-beach",
+  "shots": [
+    {
+      "id": "a-pov-canopy",
+      "seconds": 4,
+      "prompt": "Fast first-person POV zipping on a steel cable high above dense bright green tropical rainforest canopy, mist in the valleys, feet visible below, exhilarating speed"
+    },
+    {
+      "id": "b-bridge",
+      "seconds": 4,
+      "prompt": "Young woman in a helmet and harness laughing as she crosses a swaying wooden suspension bridge high in a tropical rainforest"
+    },
+    {
+      "id": "c-swing",
+      "seconds": 4,
+      "prompt": "Man in a helmet and harness swinging out on a Tarzan rope swing over a deep green jungle ravine, wide shot"
+    },
+    {
+      "id": "d-surf",
+      "seconds": 4,
+      "prompt": "Person standing on a board hanging from a cable, gliding through tropical jungle trees with arms out, smiling"
+    }
+  ]
+}

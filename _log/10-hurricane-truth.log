@@ -98,3 +98,9 @@
 20:07:03 c-recovery-sparkle: SKIP — already have out/10-hurricane-truth/c-recovery-sparkle.mp4
 20:07:03 d-full-glow: SKIP — already have out/10-hurricane-truth/d-full-glow.mp4
 20:07:03 === result: {"a-mangroves-day": "have", "b-storm-clouds": "have", "c-recovery-sparkle": "have", "d-full-glow": "have"}  new paid tasks this run: 0
+03:07:42 === 10-hurricane-truth: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+03:07:42 a-mangroves-day: SKIP — already have out/10-hurricane-truth/a-mangroves-day.mp4
+03:07:42 b-storm-clouds: SKIP — already have out/10-hurricane-truth/b-storm-clouds.mp4
+03:07:42 c-recovery-sparkle: SKIP — already have out/10-hurricane-truth/c-recovery-sparkle.mp4
+03:07:42 d-full-glow: SKIP — already have out/10-hurricane-truth/d-full-glow.mp4
+03:07:42 === result: {"a-mangroves-day": "have", "b-storm-clouds": "have", "c-recovery-sparkle": "have", "d-full-glow": "have"}  new paid tasks this run: 0

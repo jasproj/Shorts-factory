@@ -8,3 +8,9 @@
 03:26:31 d-surf: request 01a2443d-3404-7b71-b286-21941fce1cac queued
 03:27:48 d-surf: saved out/48-zipline-skip-the-beach/d-surf.mp4 (10182 KB, 77s)
 03:27:48 === result: {"a-pov-canopy": "new", "b-bridge": "new", "c-swing": "new", "d-surf": "new"}  new paid tasks this run: 4
+17:48:18 === 48-zipline-skip-the-beach: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:48:18 a-pov-canopy: SKIP — already have out/48-zipline-skip-the-beach/a-pov-canopy.mp4
+17:48:18 b-bridge: SKIP — already have out/48-zipline-skip-the-beach/b-bridge.mp4
+17:48:18 c-swing: SKIP — already have out/48-zipline-skip-the-beach/c-swing.mp4
+17:48:18 d-surf: SKIP — already have out/48-zipline-skip-the-beach/d-surf.mp4
+17:48:18 === result: {"a-pov-canopy": "have", "b-bridge": "have", "c-swing": "have", "d-surf": "have"}  new paid tasks this run: 0

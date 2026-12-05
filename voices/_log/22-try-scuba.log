@@ -88,3 +88,6 @@
 03:48:10 === 22-try-scuba: 1 voices, model=eleven_v3, len(vo)=45w
 03:48:10 22-try-scuba / serena-intimate: SKIP — already have out/voices/22-try-scuba/serena-intimate-7ed10d4a.mp3
 03:48:10 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+16:52:04 === 22-try-scuba: 1 voices, model=eleven_v3, len(vo)=45w
+16:52:04 22-try-scuba / serena-intimate: SKIP — already have out/voices/22-try-scuba/serena-intimate-7ed10d4a.mp3
+16:52:04 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

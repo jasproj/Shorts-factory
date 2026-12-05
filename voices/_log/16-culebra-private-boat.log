@@ -79,3 +79,6 @@
 03:02:28 === 16-culebra-private-boat: 1 voices, model=eleven_v3, len(vo)=41w
 03:02:28 16-culebra-private-boat / serena-intimate: SKIP — already have out/voices/16-culebra-private-boat/serena-intimate-9f44f796.mp3
 03:02:28 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:04:06 === 16-culebra-private-boat: 1 voices, model=eleven_v3, len(vo)=41w
+03:04:06 16-culebra-private-boat / serena-intimate: SKIP — already have out/voices/16-culebra-private-boat/serena-intimate-9f44f796.mp3
+03:04:06 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

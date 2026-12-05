@@ -106,3 +106,6 @@
 03:02:28 === 10-hurricane-truth: 1 voices, model=eleven_v3, len(vo)=44w
 03:02:28 10-hurricane-truth / serena-intimate: SKIP — already have out/voices/10-hurricane-truth/serena-intimate-803262a6.mp3
 03:02:28 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:04:05 === 10-hurricane-truth: 1 voices, model=eleven_v3, len(vo)=44w
+03:04:05 10-hurricane-truth / serena-intimate: SKIP — already have out/voices/10-hurricane-truth/serena-intimate-803262a6.mp3
+03:04:05 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

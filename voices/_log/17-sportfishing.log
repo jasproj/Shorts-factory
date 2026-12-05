@@ -79,3 +79,6 @@
 03:02:28 === 17-sportfishing: 1 voices, model=eleven_v3, len(vo)=42w
 03:02:28 17-sportfishing / serena-intimate: SKIP — already have out/voices/17-sportfishing/serena-intimate-cec540e3.mp3
 03:02:28 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:04:06 === 17-sportfishing: 1 voices, model=eleven_v3, len(vo)=42w
+03:04:06 17-sportfishing / serena-intimate: SKIP — already have out/voices/17-sportfishing/serena-intimate-cec540e3.mp3
+03:04:06 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

@@ -19,3 +19,6 @@
 03:02:29 === 45-castle-to-cruise: 1 voices, model=eleven_v3, len(vo)=36w
 03:02:29 45-castle-to-cruise / serena-intimate: SKIP — already have out/voices/45-castle-to-cruise/serena-intimate-456b9d36.mp3
 03:02:29 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:04:07 === 45-castle-to-cruise: 1 voices, model=eleven_v3, len(vo)=36w
+03:04:07 45-castle-to-cruise / serena-intimate: SKIP — already have out/voices/45-castle-to-cruise/serena-intimate-456b9d36.mp3
+03:04:07 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

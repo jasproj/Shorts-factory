@@ -22,3 +22,6 @@
 03:04:07 === 47-bay-of-islands-kayak: 1 voices, model=eleven_v3, len(vo)=55w
 03:04:07 47-bay-of-islands-kayak / serena-intimate: SKIP — already have out/voices/47-bay-of-islands-kayak/serena-intimate-08a04b0f.mp3
 03:04:07 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:28:39 === 47-bay-of-islands-kayak: 1 voices, model=eleven_v3, len(vo)=55w
+03:28:39 47-bay-of-islands-kayak / serena-intimate: SKIP — already have out/voices/47-bay-of-islands-kayak/serena-intimate-08a04b0f.mp3
+03:28:39 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

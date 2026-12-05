@@ -906,7 +906,7 @@
   "format": "price-vs-price (Milford winner 2026-12-05)",
   "link": "FareHarbor item (affiliate)",
   "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-05); release after re-check"
  },
  {
   "id": "50-doubtful-te-anau-or-queenstown",
@@ -931,7 +931,7 @@
   "format": "price-vs-price (Milford winner 2026-12-05)",
   "link": "FareHarbor item (affiliate)",
   "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-05); release after re-check"
  },
  {
   "id": "51-milford-lunch-or-classic",
@@ -956,7 +956,7 @@
   "format": "price-vs-price (Milford winner 2026-12-05)",
   "link": "FareHarbor item (affiliate)",
   "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-05); release after re-check"
  },
  {
   "id": "52-doubtful-heli-or-boat",
@@ -979,9 +979,7 @@
   ],
   "factcheck": "FH 557933 Southern Lakes Helicopters Doubtful Sound: 70 minutes, from lakeside Te Anau base, over Lake Manapouri, Passenger NZ$1,183.70; FH 295392 RealNZ from Te Anau: 9 Hours, cruise 3 hours, Adult NZ$423 (2026-12-07 sample)",
   "format": "price-vs-price (Milford winner 2026-12-05)",
-  "link": "FareHarbor item (affiliate)",
-  "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "link": "FareHarbor item (affiliate)"
  },
  {
   "id": "53-dunedin-wildlife-1h-or-7h",
@@ -1004,8 +1002,6 @@
   ],
   "factcheck": "FH 496209 One-hour Wildlife Cruise: 1 hour, Otago Peninsula, Wellers Rock Wharf, coastline near entrance of Otago Harbour, Adult NZ$73.65; FH 496203 Peninsula Encounters: 7 Hours, small-group bus tour from Dunedin, Adult NZ$184.13 (2026-12-07 sample)",
   "format": "price-vs-price (Milford winner 2026-12-05)",
-  "link": "FareHarbor item (affiliate)",
-  "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "link": "FareHarbor item (affiliate)"
  }
 ]

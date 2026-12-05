@@ -112,3 +112,6 @@
 03:28:37 === 08-kids-rules: 1 voices, model=eleven_v3, len(vo)=41w
 03:28:37 08-kids-rules / serena-intimate: SKIP — already have out/voices/08-kids-rules/serena-intimate-b2370735.mp3
 03:28:37 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:48:09 === 08-kids-rules: 1 voices, model=eleven_v3, len(vo)=41w
+03:48:09 08-kids-rules / serena-intimate: SKIP — already have out/voices/08-kids-rules/serena-intimate-b2370735.mp3
+03:48:09 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

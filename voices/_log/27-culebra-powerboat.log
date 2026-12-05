@@ -49,3 +49,6 @@
 03:28:38 === 27-culebra-powerboat: 1 voices, model=eleven_v3, len(vo)=54w
 03:28:38 27-culebra-powerboat / serena-intimate: SKIP — already have out/voices/27-culebra-powerboat/serena-intimate-7ecc89ae.mp3
 03:28:38 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+03:48:11 === 27-culebra-powerboat: 1 voices, model=eleven_v3, len(vo)=54w
+03:48:11 27-culebra-powerboat / serena-intimate: SKIP — already have out/voices/27-culebra-powerboat/serena-intimate-7ecc89ae.mp3
+03:48:11 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

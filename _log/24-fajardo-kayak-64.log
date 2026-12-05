@@ -38,3 +38,9 @@
 17:44:55 c-2: SKIP — already have out/24-fajardo-kayak-64/c-2.mp4
 17:44:55 d-3: SKIP — already have out/24-fajardo-kayak-64/d-3.mp4
 17:44:55 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+18:36:29 === 24-fajardo-kayak-64: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:36:29 a-0: SKIP — already have out/24-fajardo-kayak-64/a-0.mp4
+18:36:29 b-1: SKIP — already have out/24-fajardo-kayak-64/b-1.mp4
+18:36:29 c-2: SKIP — already have out/24-fajardo-kayak-64/c-2.mp4
+18:36:29 d-3: SKIP — already have out/24-fajardo-kayak-64/d-3.mp4
+18:36:29 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

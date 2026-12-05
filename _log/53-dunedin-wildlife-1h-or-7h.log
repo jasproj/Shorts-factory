@@ -8,3 +8,9 @@
 18:10:20 d-3: request 01a24766-5d53-77d0-a67b-589d1349378d queued
 18:14:53 d-3: saved out/53-dunedin-wildlife-1h-or-7h/d-3.mp4 (6510 KB, 272s)
 18:14:53 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:44:23 === 53-dunedin-wildlife-1h-or-7h: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:44:23 a-0: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/a-0.mp4
+18:44:23 b-1: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/b-1.mp4
+18:44:23 c-2: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/c-2.mp4
+18:44:23 d-3: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/d-3.mp4
+18:44:23 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

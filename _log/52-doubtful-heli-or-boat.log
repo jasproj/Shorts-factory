@@ -1,0 +1,10 @@
+17:49:32 === 52-doubtful-heli-or-boat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:49:32 a-0: request 01a24753-517e-7880-8185-20451d72c74c queued
+17:52:20 a-0: saved out/52-doubtful-heli-or-boat/a-0.mp4 (8784 KB, 168s)
+17:52:20 b-1: request 01a24755-e3c4-7243-8f9e-eb4f0aa0421b queued
+17:55:54 b-1: saved out/52-doubtful-heli-or-boat/b-1.mp4 (7788 KB, 213s)
+17:55:54 c-2: request 01a24759-2789-74b0-88d7-c85127e4e3ed queued
+17:58:43 c-2: saved out/52-doubtful-heli-or-boat/c-2.mp4 (4128 KB, 168s)
+17:58:43 d-3: request 01a2475b-ba0a-76b1-bc99-300a5c857bf4 queued
+18:00:31 d-3: saved out/52-doubtful-heli-or-boat/d-3.mp4 (6600 KB, 107s)
+18:00:31 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

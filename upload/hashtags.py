@@ -26,6 +26,15 @@ GENERIC_POOL = [
 ]
 
 
+NZ_POOL = [
+    "#nztravel", "#newzealandtravel", "#purenz", "#nzmustdo", "#southisland",
+    "#northisland", "#traveltips", "#bucketlist", "#shortsfeed", "#explorepage",
+    "#travelshorts", "#vacationideas", "#thingstodo", "#adventuretravel", "#roadtripnz",
+]
+PR_ONLY = {"#puertoricotravel", "#prtravel", "#visitpuertorico", "#islandlife", "#caribbean",
+           "#caribbeantravel", "#fajardo", "#sanjuan"}
+
+
 def pick(script_id, day_iso):
     # tour Shorts declare their own anchors in scripts/batch-01.json "hashtags"
     try:
@@ -34,7 +43,7 @@ def pick(script_id, day_iso):
         s = [x for x in json.load(open(os.path.join(here, "..", "scripts", "batch-01.json"))) if x["id"] == script_id][0]
         if s.get("hashtags"):
             global ANCHORS, POOL
-            ANCHORS, POOL = s["hashtags"][:3], GENERIC_POOL
+            ANCHORS, POOL = s["hashtags"][:3], (NZ_POOL if s.get("series") == "nz" else GENERIC_POOL)
     except Exception:
         pass
     seed = hashlib.sha256(f"{script_id}|{day_iso}".encode()).digest()

@@ -2,20 +2,25 @@
 
   python3 upload/youtube.py path/to/short.mp4 --title "…" --description "…" --tags "bio bay,puerto rico"
 
-Needs secrets: YOUTUBE_CLIENT_JSON, YOUTUBE_REFRESH_TOKEN.
+Needs the channel's YouTube secrets (channel.json -> secrets; for wander-pr: YOUTUBE_CLIENT_JSON, YOUTUBE_REFRESH_TOKEN).
 """
 import argparse, json, mimetypes, os, sys, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG, secret
+
+YT = CFG["youtube"]
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
 
 
 def access_token():
-    cj = json.loads(os.environ["YOUTUBE_CLIENT_JSON"])
+    cj = json.loads(secret("youtube_client_json"))
     cfg = cj.get("installed") or cj.get("web")
     body = urllib.parse.urlencode({
         "client_id": cfg["client_id"], "client_secret": cfg["client_secret"],
-        "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"], "grant_type": "refresh_token",
+        "refresh_token": secret("youtube_refresh_token"), "grant_type": "refresh_token",
     }).encode()
     r = urllib.request.urlopen(urllib.request.Request(TOKEN_URL, data=body,
         headers={"Content-Type": "application/x-www-form-urlencoded"}))
@@ -60,8 +65,8 @@ def main():
     ap.add_argument("--title", required=True)
     ap.add_argument("--description", default="")
     ap.add_argument("--tags", default="")  # comma-separated
-    ap.add_argument("--privacy", default="unlisted", choices=["private", "unlisted", "public"])
-    ap.add_argument("--category", default="19")  # Travel & Events
+    ap.add_argument("--privacy", default=YT["default_privacy"], choices=["private", "unlisted", "public"])
+    ap.add_argument("--category", default=YT["category_id"])  # wander-pr: 19 = Travel & Events
     ap.add_argument("--publish-at", default="")  # RFC3339 UTC; uploads private and YouTube publishes it then
     a = ap.parse_args()
     if not os.path.exists(a.video): sys.exit(f"[upload] no file: {a.video}")
@@ -75,8 +80,8 @@ def main():
         },
         "status": {
             "privacyStatus": "private" if a.publish_at else a.privacy,
-            "selfDeclaredMadeForKids": False,
-            "containsSyntheticMedia": True,  # Kling footage is realistic AI video: YouTube requires disclosure
+            "selfDeclaredMadeForKids": YT["made_for_kids"],
+            "containsSyntheticMedia": YT["contains_synthetic_media"],  # realistic AI video (Kling): YouTube requires disclosure
         },
     }
     if a.publish_at:

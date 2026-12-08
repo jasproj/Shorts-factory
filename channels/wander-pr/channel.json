@@ -1,0 +1,317 @@
+{
+  "id": "wander-pr",
+  "name": "Wander Tours",
+  "brand_label": "WANDER PUERTO RICO",
+  "default_series": "pr",
+  "youtube": {
+    "handle": "@realwandertours",
+    "channel_id": null,
+    "owner_account_hint": "wanderhawaiitours@gmail.com",
+    "oauth_app_name": "wander-shorts-uploader",
+    "category_id": "19",
+    "default_privacy": "unlisted",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  },
+  "secrets": {
+    "youtube_client_json": "YOUTUBE_CLIENT_JSON",
+    "youtube_refresh_token": "YOUTUBE_REFRESH_TOKEN",
+    "youtube_auth_code": "AUTH_CODE",
+    "youtube_api_key": "YOUTUBE_API_KEY",
+    "elevenlabs_api_key": "ELEVENLABS_API_KEY"
+  },
+  "paths": {
+    "scripts": "scripts/batch-01.json",
+    "queue": "scripts/queue.txt",
+    "facts": "facts/biobay.md",
+    "pronunciation": "voice/pronunciation.json",
+    "collector_seed": "collector/seed.jsonl"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "pMsXgVXv3BLzUgSXRplE",
+    "label": "serena-intimate",
+    "model": "eleven_v3",
+    "speed": 1.1,
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "audio": {
+    "music_dir": "music",
+    "music_skip_seconds": 6,
+    "music_volume": 0.16,
+    "bed_volume": 0.12,
+    "bed_prompt": "Gentle tropical night ambient bed: soft distant ocean waves, light wind through mangroves, subtle warm synth drone, cinematic, no music, no voice, no percussion, low in the mix, calm and continuous",
+    "whoosh_prompt": "Short subtle film transition whoosh, 0.5 seconds, soft airy swoosh with light reverb tail, cinematic, no voice, no music"
+  },
+  "style": {
+    "font_bold": "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf",
+    "font_medium": "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf",
+    "glow": [
+      90,
+      255,
+      220
+    ],
+    "opener": "hook",
+    "hook_top": 560,
+    "caption_words_per_page": 6,
+    "caption_font_px": 96,
+    "bubble_label": "Reply to a viewer",
+    "grade": "eq=contrast=1.06:saturation=1.12:brightness=0.01,colorbalance=rs=0.04:gs=0.00:bs=-0.04:rm=0.02:bm=-0.03:rh=0.06:bh=-0.05"
+  },
+  "slots": {
+    "timezone": "America/New_York",
+    "hours": [
+      18
+    ],
+    "daily_cap": 1,
+    "lead_minutes": 30
+  },
+  "claims_check": {
+    "type": "price_check",
+    "provider": "fareharbor",
+    "script_field": "price_check"
+  },
+  "links": {
+    "landing_url": "https://wanderpuertorico.com/shorts",
+    "domain": "wanderpuertorico.com",
+    "book_url_template": "https://wanderpuertorico.com/?utm_source=youtube&utm_medium=shorts&utm_campaign={sid}",
+    "comment_template": "👉 Book your bio bay tour here: {url}  —  real answers to real traveler questions, new Shorts daily."
+  },
+  "metadata": {
+    "title_max": 80,
+    "title_suffix": " | {place} #shorts",
+    "description": [
+      "Real answer to a question we get all the time. Check availability: {book_url}",
+      "Wander Tours - Real answers from your worldwide trip. New Shorts daily.",
+      "{hashtags}"
+    ],
+    "tags_extra": [
+      "travel",
+      "travel tips",
+      "shorts"
+    ],
+    "default_tags": [
+      "bio bay",
+      "puerto rico",
+      "vieques",
+      "fajardo",
+      "la parguera",
+      "bioluminescent",
+      "travel",
+      "travel tips",
+      "shorts"
+    ]
+  },
+  "hashtags": {
+    "count": 7,
+    "default_anchors": [
+      "#biobay",
+      "#puertorico",
+      "#travelshorts"
+    ],
+    "default_pool": [
+      "#biobaypuertorico",
+      "#bioluminescent",
+      "#bioluminescence",
+      "#glowingwater",
+      "#vieques",
+      "#fajardo",
+      "#laparguera",
+      "#lagunagrande",
+      "#mosquitobay",
+      "#puertoricotravel",
+      "#prtravel",
+      "#visitpuertorico",
+      "#islandlife",
+      "#caribbean",
+      "#caribbeantravel",
+      "#traveltips",
+      "#traveladvice",
+      "#kayaking",
+      "#kayaktour",
+      "#nighttour",
+      "#traveldaily",
+      "#hiddengems",
+      "#bucketlist",
+      "#traveltok",
+      "#shortsfeed",
+      "#explorepage"
+    ]
+  },
+  "series": {
+    "pr": {
+      "place": "Puerto Rico",
+      "cta_text": "Tap our profile → tours",
+      "cta_sub": "wanderpuertorico.com/shorts · affiliate links",
+      "music": "on",
+      "slot_hours": [
+        18
+      ],
+      "hashtag_pool": [
+        "#puertoricotravel",
+        "#prtravel",
+        "#visitpuertorico",
+        "#islandlife",
+        "#caribbean",
+        "#caribbeantravel",
+        "#traveltips",
+        "#bucketlist",
+        "#shortsfeed",
+        "#explorepage",
+        "#fajardo",
+        "#sanjuan",
+        "#travelshorts",
+        "#vacationideas",
+        "#thingstodo"
+      ],
+      "exclusive_hashtags": [
+        "#caribbean",
+        "#caribbeantravel",
+        "#fajardo",
+        "#islandlife",
+        "#prtravel",
+        "#puertoricotravel",
+        "#sanjuan",
+        "#visitpuertorico"
+      ]
+    },
+    "nz": {
+      "place": "New Zealand",
+      "cta_text": "Tap our profile → NZ tours",
+      "cta_sub": "wandernewzealand.com/shorts · affiliate links",
+      "music": "off",
+      "slot_hours": [
+        21
+      ],
+      "hashtag_pool": [
+        "#nztravel",
+        "#newzealandtravel",
+        "#purenz",
+        "#nzmustdo",
+        "#traveltips",
+        "#bucketlist",
+        "#shortsfeed",
+        "#explorepage",
+        "#travelshorts",
+        "#vacationideas",
+        "#thingstodo",
+        "#adventuretravel",
+        "#roadtripnz"
+      ],
+      "exclusive_hashtags": []
+    }
+  },
+  "collector": {
+    "user_agent": "wander-shorts-collector/0.1",
+    "topic_regex": "bio\\s*-?bay|biolumin|glow(ing)?\\s+(bay|water)|mosquito bay|laguna grande|la parguera|fajardo|vieques",
+    "youtube_queries": [
+      "bioluminescent bay puerto rico",
+      "mosquito bay vieques",
+      "laguna grande fajardo bio bay",
+      "la parguera bioluminescent",
+      "bio bay kayak tour"
+    ],
+    "reddit_subs": [
+      "PuertoRico",
+      "travel",
+      "vieques",
+      "solotravel"
+    ],
+    "reddit_query": "bio bay OR bioluminescent",
+    "suggest_stems": [
+      "bio bay puerto rico",
+      "can you swim in bio bay",
+      "is bio bay worth it",
+      "best time to see bio bay",
+      "mosquito bay vieques",
+      "laguna grande fajardo"
+    ],
+    "stopwords_extra": [
+      "puerto",
+      "rico",
+      "pr"
+    ],
+    "intents": [
+      [
+        "swim",
+        "Can you swim in the bio bay?",
+        "\\bswim|get in the water|jump in"
+      ],
+      [
+        "brightest",
+        "Which bio bay is the brightest?",
+        "bright|best (bio )?bay|which (bio )?bay|vieques or fajardo|fajardo or vieques|mosquito .* (vs|or) |better than|so much better|almost equal"
+      ],
+      [
+        "getting",
+        "How do you get to the bio bay from San Juan?",
+        "san juan|ferry|get(ting)? to|overnight|stay .*vieques|plane|drive|uber|transport|pickup|how far"
+      ],
+      [
+        "moon",
+        "Does the moon ruin the bio bay?",
+        "\\bmoon"
+      ],
+      [
+        "worth",
+        "Is the bio bay tour worth it?",
+        "worth|overrated|disappoint|scam|tourist trap"
+      ],
+      [
+        "closed",
+        "Is the bio bay open / still glowing?",
+        "closed|still glow|gone dark|go dark|dying|dead|open (now|again)|hurricane maria|fiona"
+      ],
+      [
+        "when",
+        "What's the best time/month to see the bio bay?",
+        "best (time|month|season)|what month|time of year|hurricane|rain"
+      ],
+      [
+        "photo",
+        "Can you photograph the glow?",
+        "photo|camera|picture|film|gopro|iphone|video"
+      ],
+      [
+        "see",
+        "What does the bio bay actually look like?",
+        "look like|how bright|can you (actually )?see|real(ly)? glow|is it real"
+      ],
+      [
+        "kayak",
+        "Is the kayak hard? Do I need experience?",
+        "kayak.*(hard|difficult|experience|beginner|tired|kids|tip)|clear.?bottom|electric boat|pontoon"
+      ],
+      [
+        "cost",
+        "How much does a bio bay tour cost?",
+        "cost|price|how much|\\$|cheap|expensive"
+      ],
+      [
+        "bring",
+        "What should you bring or wear?",
+        "bring|wear|bug|mosquito(es)? (bite|spray)|shoes|repellent"
+      ],
+      [
+        "why",
+        "Why does the bay glow?",
+        "why .*glow|what makes|dinoflag|plankton|science"
+      ],
+      [
+        "kids",
+        "Can kids do the bio bay tour?",
+        "\\bkids?\\b|child|toddler|family|age limit"
+      ],
+      [
+        "book",
+        "Which bio bay tour company should I book?",
+        "which (tour|company)|recommend.*(tour|company)|book with|operator"
+      ]
+    ]
+  }
+}

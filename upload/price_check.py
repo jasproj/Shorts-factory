@@ -1,4 +1,5 @@
 """Re-check spoken prices against live FareHarbor before a Short airs.
+This is the "price_check" claims check; the pipeline calls it through upload/claims_check.py.
 
   python3 upload/price_check.py <sid>                 -> exit 0 ok, 3 mismatch, 0 (with warning) if no price_check / API error
   python3 upload/price_check.py --scheduled <markers> -> prints "<sid> <video_id>" for every scheduled, not-yet-aired,
@@ -10,7 +11,11 @@ An API failure is NOT a mismatch (never park on a network blip); it prints a war
 """
 import datetime, json, os, re, sys, urllib.request
 
-SCRIPTS = "scripts/batch-01.json"
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG
+
+SCRIPTS = CFG["paths"]["scripts"]
+FIELD = (CFG.get("claims_check") or {}).get("script_field", "price_check")
 
 
 def script(sid):
@@ -39,7 +44,7 @@ def live_prices(sn, pk):
 def check(sid):
     """Returns (status, detail): status in ok | mismatch | skip | error."""
     s = script(sid)
-    pc = (s or {}).get("price_check", "")
+    pc = (s or {}).get(FIELD, "")
     m = re.match(r"\s*([a-z0-9-]+)/(\d+)\s+(.*)", pc)
     if not m:
         return "skip", "no price_check"

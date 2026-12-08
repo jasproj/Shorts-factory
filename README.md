@@ -13,6 +13,11 @@ Question-led Shorts: a real viewer question on screen, a 15-second answer. Not a
 | 5. Upload | YouTube Data API | Not built |
 | 6. Schedule | GitHub Actions cron | Not built |
 
+## Channels
+
+Brand-specific values (voice, music, styling, end card, title suffix, slots, claims check, links, secret names)
+live in `channels/<id>/channel.json`. `CHANNEL` picks the channel, default `wander-pr`. Schema: `channels/README.md`.
+
 ## Run it
 
     python3 collector/collect.py                      # rank questions

@@ -9,6 +9,9 @@ on:
     types: [completed]
   workflow_dispatch:
 
+env:
+  CHANNEL: wander-pr   # channels/<id>/channel.json
+
 permissions:
   contents: write
   actions: write
@@ -31,21 +34,22 @@ jobs:
       - name: Generate voice samples for every shot list
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          ELEVEN_MODEL: eleven_v3
-          VOICE_ID: pMsXgVXv3BLzUgSXRplE
-          VOICE_SLUG: serena-intimate
         run: |
+          # voice id, model and script queue come from channels/$CHANNEL/channel.json
+          VOICE_ID=$(python3 channels/load.py get voice.voice_id)
+          SCRIPTS=$(python3 channels/load.py get paths.scripts)
+          export ELEVEN_MODEL=$(python3 channels/load.py get voice.model)
           rc=0
           for f in clips/shots/*.json; do
             key=$(basename "$f" .json | cut -d- -f1)
-            python3 voice/tts.py scripts/batch-01.json "$key" --voices "$VOICE_ID" --out out/voices || rc=$?
+            python3 voice/tts.py "$SCRIPTS" "$key" --voices "$VOICE_ID" --out out/voices || rc=$?
           done
           exit $rc
       - name: Generate ambient beds for needed durations + whoosh
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          VOICE_SLUG: serena-intimate
         run: |
+          VOICE_SLUG=$(python3 channels/load.py get voice.label)
           mkdir -p out/sfx
           # One whoosh, reused
           [ -f out/sfx/whoosh.mp3 ] || python3 voice/sfx.py whoosh out/sfx/whoosh.mp3 || true

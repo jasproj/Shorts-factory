@@ -3,6 +3,9 @@ name: YouTube one-time auth
 on:
   workflow_dispatch: {}
 
+env:
+  CHANNEL: wander-pr   # channels/<id>/channel.json
+
 jobs:
   auth:
     runs-on: ubuntu-latest

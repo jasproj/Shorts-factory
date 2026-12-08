@@ -2,13 +2,18 @@
 
   python3 voice/tts.py scripts/batch-01.json 01 --voices FGY2WhTYpPnrIDTdsKH5,cgSgspJ2msm6clMCkdW9,9BWtsMINqrJLrRacOk9x --out out/voices/
 
-Three voices by default for the sampling round. Picked voice IDs go in a VOICE env var later.
+Without --voices it speaks in the channel's voice (channel.json -> voice). Model: ELEVEN_MODEL env, else the channel's.
 Spend guards: a matching (voice_id, text) file already present is skipped; MAX_TTS caps new calls per run.
 """
 import argparse, base64, hashlib, json, os, sys, time, urllib.error, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG, secret_name, repo_path
+
+VOICE = CFG["voice"]
+KEY_ENV = secret_name("elevenlabs_api_key")
 BASE = "https://api.elevenlabs.io/v1"
-MODEL = os.environ.get("ELEVEN_MODEL", "eleven_v3")
+MODEL = os.environ.get("ELEVEN_MODEL", VOICE["model"])
 MAX_TTS = int(os.environ.get("MAX_TTS", "10"))
 LOG = None
 
@@ -22,6 +27,7 @@ VOICES = {
     "21m00Tcm4TlvDq8ikWAM": "rachel-calm",
     "EXAVITQu4vr4xnSDxMaL": "bella-soft",
 }
+VOICES[VOICE["voice_id"]] = VOICE["label"]  # the channel's voice always resolves to its label
 
 
 def log(m):
@@ -35,11 +41,11 @@ def ensure_pron_dict(out_dir, log):
     cache = os.path.join(out_dir, "_pron.json")
     if os.path.exists(cache):
         return json.load(open(cache))
-    rules_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voice", "pronunciation.json")
+    rules_path = repo_path(CFG["paths"]["pronunciation"])
     if not os.path.exists(rules_path):
-        log("pron: no voice/pronunciation.json — skipping"); return None
+        log(f"pron: no {CFG['paths']['pronunciation']} — skipping"); return None
     rules = json.load(open(rules_path))
-    key = os.environ["ELEVENLABS_API_KEY"].strip()
+    key = os.environ[KEY_ENV].strip()
     req = urllib.request.Request(
         f"{BASE}/pronunciation-dictionaries/add-from-rules",
         method="POST",
@@ -64,7 +70,7 @@ def ensure_pron_dict(out_dir, log):
 
 
 def call(path, body, voice_id):
-    key = os.environ["ELEVENLABS_API_KEY"].strip()
+    key = os.environ[KEY_ENV].strip()
     req = urllib.request.Request(
         BASE + path,
         method="POST",
@@ -105,7 +111,7 @@ def make(script, voice_id, out_dir):
     if make.spent >= MAX_TTS:
         log(f"{script['id']} / {label}: NOT STARTED — MAX_TTS={MAX_TTS} reached this run"); return "capped"
     req_body = {"text": script["vo"], "model_id": MODEL,
-                "voice_settings": {"stability": 0.5 if MODEL != "eleven_v3" else 0.5, "similarity_boost": 0.75, "style": 0.35, "use_speaker_boost": True}}
+                "voice_settings": dict(VOICE["settings"])}
     if make.pron:
         req_body["pronunciation_dictionary_locators"] = [make.pron]
     code, resp = call(
@@ -135,7 +141,7 @@ def main():
     global LOG
     ap = argparse.ArgumentParser()
     ap.add_argument("queue"); ap.add_argument("key")
-    ap.add_argument("--voices", default="pMsXgVXv3BLzUgSXRplE")
+    ap.add_argument("--voices", default=VOICE["voice_id"])
     ap.add_argument("--out", default="out/voices")
     a = ap.parse_args()
     q = json.load(open(a.queue))
@@ -145,8 +151,8 @@ def main():
     os.makedirs(os.path.join(a.out, "_log"), exist_ok=True)
     LOG = open(os.path.join(a.out, "_log", f"{s['id']}.log"), "a")
     log(f"=== {s['id']}: {len(a.voices.split(','))} voices, model={MODEL}, len(vo)={len(s['vo'].split())}w")
-    if not os.environ.get("ELEVENLABS_API_KEY", "").strip():
-        log("NO KEY — set ELEVENLABS_API_KEY as a repo secret."); sys.exit(2)
+    if not os.environ.get(KEY_ENV, "").strip():
+        log(f"NO KEY — set {KEY_ENV} as a repo secret."); sys.exit(2)
     make.pron = ensure_pron_dict(a.out, log)
     results = {vid: make(s, vid, a.out) for vid in a.voices.split(",")}
     log(f"=== result: {json.dumps(results)}  new TTS calls this run: {make.spent}")

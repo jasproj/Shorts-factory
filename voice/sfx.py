@@ -5,13 +5,16 @@
 """
 import json, os, sys, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG, secret
+
 URL = "https://api.elevenlabs.io/v1/sound-generation"
-BED_PROMPT = "Gentle tropical night ambient bed: soft distant ocean waves, light wind through mangroves, subtle warm synth drone, cinematic, no music, no voice, no percussion, low in the mix, calm and continuous"
-WHOOSH_PROMPT = "Short subtle film transition whoosh, 0.5 seconds, soft airy swoosh with light reverb tail, cinematic, no voice, no music"
+BED_PROMPT = CFG["audio"]["bed_prompt"]        # the channel's ambient bed
+WHOOSH_PROMPT = CFG["audio"]["whoosh_prompt"]
 
 
 def gen(prompt, duration, out):
-    key = os.environ["ELEVENLABS_API_KEY"].strip()
+    key = secret("elevenlabs_api_key").strip()
     body = {"text": prompt, "model_id": "eleven_text_to_sound_v2"}
     if duration: body["duration_seconds"] = float(duration)
     req = urllib.request.Request(URL, method="POST", data=json.dumps(body).encode(),

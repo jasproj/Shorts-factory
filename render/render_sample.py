@@ -3,18 +3,21 @@ Text-on-screen over generated bioluminescent-water visuals + generated ambient b
 Prototype renderer (PIL + numpy -> ffmpeg). Production target: Remotion templates.
 Usage: python3 render_sample.py out.mp4
 """
-import subprocess, sys, wave
+import os, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG
 
 W, H, FPS, DUR = 1080, 1920, 30, 15.0
 N = int(FPS * DUR)
 OUT = sys.argv[1] if len(sys.argv) > 1 else "sample.mp4"
-FB = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
-FM = "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"
+FB = CFG["style"]["font_bold"]
+FM = CFG["style"]["font_medium"]
 font = lambda p, s: ImageFont.truetype(p, s)
 
-GLOW = (90, 255, 220)
+GLOW = tuple(CFG["style"]["glow"])
 WHITE = (255, 255, 255)
 
 # (start, end, kicker, headline, sub)
@@ -109,12 +112,12 @@ def text_layer(t):
         d.multiline_text((W // 2, top + 90), head, font=font(FB, 118), fill=WHITE + (al,), anchor="ma", align="center", spacing=8)
         d.multiline_text((W // 2, top + 130 + hh), sub, font=font(FM, 58), fill=(215, 240, 238, al), anchor="ma", align="center", spacing=14)
     # persistent brand + progress
-    d.text((W // 2, 150), "WANDER PUERTO RICO", font=font(FB, 40), fill=(255, 255, 255, 200), anchor="ma")
+    d.text((W // 2, 150), CFG["brand_label"], font=font(FB, 40), fill=(255, 255, 255, 200), anchor="ma")
     d.rectangle((0, H - 14, int(W * t / DUR), H), fill=GLOW + (230,))
     if t >= 12.6:
         al = int(255 * ease((t - 12.6) / 0.4))
         d.rounded_rectangle((200, 1560, W - 200, 1680), 60, fill=GLOW + (al,))
-        d.text((W // 2, 1620), "wanderpuertorico.com", font=font(FB, 50), fill=(0, 30, 35, al), anchor="mm")
+        d.text((W // 2, 1620), CFG["links"]["domain"], font=font(FB, 50), fill=(0, 30, 35, al), anchor="mm")
     return lay
 
 

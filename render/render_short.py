@@ -85,7 +85,7 @@ def draw_bubble(d, t, question):
     y1 = y0 + 124 + 62 * len(lines) + 30
     d.rounded_rectangle((x0, y0, W - 90, y1), 36, fill=(255, 255, 255, al))
     d.ellipse((x0 + 34, y0 + 34, x0 + 94, y0 + 94), fill=(120, 150, 160, al))
-    d.text((x0 + 116, y0 + 44), "Reply to a viewer", font=R.font(R.FM, 34), fill=(110, 110, 120, al))
+    d.text((x0 + 116, y0 + 44), R.CFG["style"]["bubble_label"], font=R.font(R.FM, 34), fill=(110, 110, 120, al))
     d.multiline_text((x0 + 40, y0 + 112), "\n".join(lines), font=R.font(R.FB, 50), fill=(20, 20, 25, al), spacing=8)
 
 

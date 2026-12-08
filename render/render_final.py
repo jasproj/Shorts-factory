@@ -19,18 +19,23 @@ Polish applied here:
 """
 import glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG, series as series_cfg
 import render_short as RS
 from PIL import Image, ImageDraw, ImageFont
 
+STYLE, AUDIO = CFG["style"], CFG["audio"]
+DEFAULT_SERIES = series_cfg()  # CTA_TEXT / CTA_SUB / MUSIC env override these per Short (publish.yml sets them per series)
 W, H, FPS = 1080, 1920, 30
-FB = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
-FM = "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"
-GLOW = (90, 255, 220)     # highlight colour
+FB = STYLE["font_bold"]
+FM = STYLE["font_medium"]
+GLOW = tuple(STYLE["glow"])     # highlight colour
 WHITE = (255, 255, 255)
 font = lambda p, sz: ImageFont.truetype(p, sz)
 
-WORDS_PER_PAGE = 6    # caption page size (was a 3-word rolling window)
-WORD_FONT_PX = 96
+WORDS_PER_PAGE = STYLE["caption_words_per_page"]    # caption page size
+WORD_FONT_PX = STYLE["caption_font_px"]
+OPENER = STYLE["opener"]  # default frame-one opener; OPENER env overrides
 BUBBLE_TOP = 330
 
 
@@ -50,7 +55,7 @@ def draw_bubble(d, bubble_text):
     y1 = y0 + 124 + 62 * len(lines) + 30
     d.rounded_rectangle((x0, y0, W - 90, y1), 36, fill=(255, 255, 255, 255))
     d.ellipse((x0 + 34, y0 + 34, x0 + 94, y0 + 94), fill=(120, 150, 160, 255))
-    d.text((x0 + 116, y0 + 44), "Reply to a viewer", font=font(FM, 34), fill=(110, 110, 120, 255))
+    d.text((x0 + 116, y0 + 44), STYLE["bubble_label"], font=font(FM, 34), fill=(110, 110, 120, 255))
     d.multiline_text((x0 + 40, y0 + 112), "\n".join(lines),
                      font=font(FB, 50), fill=(20, 20, 25, 255), spacing=8)
 
@@ -127,7 +132,7 @@ def hook_png(script, out):
         if len(lines) <= 3 or size <= 80: break
         size -= 8
     lh = int(size * 1.15)
-    top = int(os.environ.get("HOOK_TOP", "560"))  # below the Shorts app's top bar (~18% of height)
+    top = int(os.environ.get("HOOK_TOP", str(STYLE["hook_top"])))  # below the Shorts app's top bar (~18% of height)
     d.rounded_rectangle((40, top - 40, W - 40, top + lh * len(lines) + 30), 40, fill=(0, 0, 0, 120))
     y = top
     for line in lines:
@@ -141,7 +146,7 @@ def hook_png(script, out):
 
 
 def bubble_png(script, out):
-    if os.environ.get("OPENER", "hook") == "hook":
+    if os.environ.get("OPENER", OPENER) == "hook":
         return hook_png(script, out)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
@@ -153,9 +158,9 @@ def main():
     if len(sys.argv) != 4: sys.exit("usage: render_final.py <key> <voice_label> <out_dir>")
     key, voice_label, out_dir = sys.argv[1:]
     repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    queue = json.load(open(os.path.join(repo, "scripts", "batch-01.json")))
+    queue = json.load(open(os.path.join(repo, CFG["paths"]["scripts"])))
     s = next((x for x in queue if x["id"] == key or x["id"].split("-")[0] == key.zfill(2)), None)
-    if not s: sys.exit(f"[final] script key '{key}' not in batch-01.json")
+    if not s: sys.exit(f"[final] script key '{key}' not in {os.path.basename(CFG['paths']['scripts'])}")
 
     clips_root = os.path.join(repo, "clips_out")
     clip_dir = os.path.join(clips_root, s["id"])
@@ -172,7 +177,7 @@ def main():
 
     LEAD = 0.3
     timings = json.load(open(tim))["words"]
-    SPEED = float(os.environ.get("VOICE_SPEED", "1.1"))  # pitch-preserving speedup; captions scale with it
+    SPEED = float(os.environ.get("VOICE_SPEED", str(CFG["voice"]["speed"])))  # pitch-preserving speedup; captions scale with it
     wt = [(w, round(a / SPEED + LEAD, 3), round(b / SPEED + LEAD, 3)) for w, a, b in timings]
     audio_end = wt[-1][2]
     total = audio_end + 0.6
@@ -203,12 +208,12 @@ def main():
     # Bubble as a static overlay (shown during first 60% of voice, then fades)
     bubble_path = os.path.join(cache_dir, f"{s['id']}_bubble.png")
     bubble_png(s, bubble_path)
-    bubble_end = min(audio_end * 0.6, 6.5) if os.environ.get("OPENER", "hook") != "hook" else min(audio_end * 0.4, 3.2)
+    bubble_end = min(audio_end * 0.6, 6.5) if os.environ.get("OPENER", OPENER) != "hook" else min(audio_end * 0.4, 3.2)
 
     # CTA pill with bookings URL — shown at the end
     cta_lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     cd = ImageDraw.Draw(cta_lay)
-    cta_text = os.environ.get("CTA_TEXT", "Tap our profile → tours")
+    cta_text = os.environ.get("CTA_TEXT", DEFAULT_SERIES["cta_text"])
     f_cta = font(FB, 64)
     tw = cd.textlength(cta_text, font=f_cta)
     th = 100
@@ -220,7 +225,7 @@ def main():
     cd.rounded_rectangle((pill_x0, pill_y0, pill_x1, pill_y1), 60, fill=GLOW + (255,))
     cd.text((W // 2, pill_y0 + (th + 20) // 2), cta_text, font=f_cta, fill=(10, 30, 35, 255), anchor="mm")
     # affiliate disclosure + spoken-URL fallback under the pill
-    cd.text((W // 2, pill_y1 + 46), os.environ.get("CTA_SUB", "wanderpuertorico.com/shorts · affiliate links"), font=font(FB, 38),
+    cd.text((W // 2, pill_y1 + 46), os.environ.get("CTA_SUB", DEFAULT_SERIES["cta_sub"]), font=font(FB, 38),
             fill=(255, 255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0, 255))
     cta_lay.save(cta_path)
 
@@ -233,8 +238,8 @@ def main():
         bed_path = candidates[-1] if candidates else None
     # Music (clips branch music/*.mp3, YouTube Audio Library, no attribution) replaces the ambient bed.
     # Track is picked deterministically per script so a re-render keeps the same song.
-    music = sorted(glob.glob(os.path.join(clips_root, "music", "*.mp3")))
-    is_music = bool(music) and os.environ.get("MUSIC", "on") != "off"
+    music = sorted(glob.glob(os.path.join(clips_root, AUDIO["music_dir"], "*.mp3")))
+    is_music = bool(music) and os.environ.get("MUSIC", DEFAULT_SERIES["music"]) != "off"
     if is_music:
         import hashlib
         bed_path = music[int(hashlib.md5(s["id"].encode()).hexdigest(), 16) % len(music)]
@@ -253,7 +258,7 @@ def main():
         inputs += ["-loop", "1", "-i", ov[i][0]]  # index n+3+i
     bed_idx = None; whoosh_idx = None
     if bed_path:
-        inputs += (["-ss", "6"] if is_music else []) + ["-i", bed_path]
+        inputs += (["-ss", str(AUDIO["music_skip_seconds"])] if is_music else []) + ["-i", bed_path]
         bed_idx = n + 3 + len(wt)  # clips(n) + voice(1) + bubble(1) + cta(1) + word overlays(len(wt))
     if whoosh_path:
         inputs += ["-stream_loop", "-1", "-i", whoosh_path]
@@ -261,7 +266,7 @@ def main():
 
     fc = []
     # Per-clip: scale + fps + trim + color grade
-    GRADE = "eq=contrast=1.06:saturation=1.12:brightness=0.01,colorbalance=rs=0.04:gs=0.00:bs=-0.04:rm=0.02:bm=-0.03:rh=0.06:bh=-0.05"
+    GRADE = STYLE["grade"]
     for i in range(n):
         fc.append(f"[{i}:v]scale=1080:1920,setsar=1,fps={FPS},trim=duration={per_clip:.3f},setpts=PTS-STARTPTS,{GRADE}[v{i}]")
     fc.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[bg]")
@@ -279,7 +284,7 @@ def main():
         src = n + 3 + i  # +1 to account for CTA input slot
         # Extend each word until the next word's start (or audio end for the last word)
         end = ov[i + 1][1] if (i + 1) in ov else (audio_end + 0.3)
-        if os.environ.get("OPENER", "hook") == "hook":
+        if os.environ.get("OPENER", OPENER) == "hook":
             a = max(a, bubble_end)  # no captions while the hook card is up (no double text)
             if end <= a:
                 end = a + 0.001  # zero-length window keeps the filter chain intact
@@ -297,7 +302,7 @@ def main():
     audio_parts.append(f"[{n}:a]atempo={SPEED},adelay={int(LEAD*1000)}:all=1,volume=1.0[voice]")
     amap = ["[voice]"]
     if bed_idx is not None:
-        audio_parts.append(f"[{bed_idx}:a]volume={0.16 if is_music else 0.12},atrim=duration={total:.2f},afade=t=in:st=0:d=0.4,afade=t=out:st={total-0.6:.2f}:d=0.6[bed]")
+        audio_parts.append(f"[{bed_idx}:a]volume={AUDIO["music_volume"] if is_music else AUDIO["bed_volume"]},atrim=duration={total:.2f},afade=t=in:st=0:d=0.4,afade=t=out:st={total-0.6:.2f}:d=0.6[bed]")
         amap.append("[bed]")
     # Whoosh at each clip transition (every per_clip seconds, from clip 1 onward)
     whoosh_tags = []

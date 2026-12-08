@@ -4,55 +4,41 @@ days get different mixes so YouTube's duplicate-description penalty doesn't fire
 
   python3 upload/hashtags.py 01-can-you-swim-in-it   # prints space-separated hashtags
 """
-import datetime, hashlib, sys
+import datetime, hashlib, os, sys
 
-# Topic-anchored first (always included), then rotated extras
-ANCHORS = ["#biobay", "#puertorico", "#travelshorts"]
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG, series as series_cfg
 
-POOL = [
-    "#biobaypuertorico", "#bioluminescent", "#bioluminescence", "#glowingwater",
-    "#vieques", "#fajardo", "#laparguera", "#lagunagrande", "#mosquitobay",
-    "#puertoricotravel", "#prtravel", "#visitpuertorico", "#islandlife",
-    "#caribbean", "#caribbeantravel", "#traveltips", "#traveladvice",
-    "#kayaking", "#kayaktour", "#nighttour", "#traveldaily", "#hiddengems",
-    "#bucketlist", "#traveltok", "#shortsfeed", "#explorepage",
-]
+# Topic-anchored first (always included), then rotated extras. All pools live in the channel config.
+ANCHORS = list(CFG["hashtags"]["default_anchors"])
 
+POOL = list(CFG["hashtags"]["default_pool"])
+COUNT = CFG["hashtags"]["count"]
 
-GENERIC_POOL = [
-    "#puertoricotravel", "#prtravel", "#visitpuertorico", "#islandlife", "#caribbean",
-    "#caribbeantravel", "#traveltips", "#bucketlist", "#shortsfeed", "#explorepage",
-    "#fajardo", "#sanjuan", "#travelshorts", "#vacationideas", "#thingstodo",
-]
-
-
-NZ_POOL = [
-    "#nztravel", "#newzealandtravel", "#purenz", "#nzmustdo", "#traveltips", "#bucketlist", "#shortsfeed", "#explorepage",
-    "#travelshorts", "#vacationideas", "#thingstodo", "#adventuretravel", "#roadtripnz",
-]
-PR_ONLY = {"#puertoricotravel", "#prtravel", "#visitpuertorico", "#islandlife", "#caribbean",
-           "#caribbeantravel", "#fajardo", "#sanjuan"}
+# kept as names for upload/fix_series_tags.py (one-off)
+NZ_POOL = list(CFG["series"].get("nz", {}).get("hashtag_pool", []))
+PR_ONLY = set(CFG["series"].get("pr", {}).get("exclusive_hashtags", []))
 
 
 def pick(script_id, day_iso):
-    # tour Shorts declare their own anchors in scripts/batch-01.json "hashtags"
+    anchors, pool = ANCHORS, POOL
+    # tour Shorts declare their own anchors in the script queue's "hashtags"; extras come from their series' pool
     try:
-        import json, os
+        import json
         here = os.path.dirname(os.path.abspath(__file__))
-        s = [x for x in json.load(open(os.path.join(here, "..", "scripts", "batch-01.json"))) if x["id"] == script_id][0]
+        s = [x for x in json.load(open(os.path.join(here, "..", CFG["paths"]["scripts"]))) if x["id"] == script_id][0]
         if s.get("hashtags"):
-            global ANCHORS, POOL
-            ANCHORS, POOL = s["hashtags"][:3], (NZ_POOL if s.get("series") == "nz" else GENERIC_POOL)
+            anchors, pool = s["hashtags"][:3], series_cfg(s.get("series"))["hashtag_pool"]
     except Exception:
         pass
     seed = hashlib.sha256(f"{script_id}|{day_iso}".encode()).digest()
-    # Deterministic in-place shuffle of POOL using bytes of seed
-    pool = POOL.copy(); n = len(pool)
+    # Deterministic in-place shuffle of the pool using bytes of seed
+    pool = list(pool); n = len(pool)
     for i in range(n - 1, 0, -1):
         j = seed[i % len(seed)] % (i + 1)
         pool[i], pool[j] = pool[j], pool[i]
-    extras = pool[:7 - len(ANCHORS)]
-    return ANCHORS + extras
+    extras = pool[:COUNT - len(anchors)]
+    return anchors + extras
 
 
 if __name__ == "__main__":

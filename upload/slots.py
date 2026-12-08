@@ -4,14 +4,18 @@
   python3 upload/slots.py due <markers_dir>          -> "<marker_path> <video_id>" per scheduled Short
                                                         that is live now and has no comment yet
 Marker format: "<time Z> <shorts url>[ scheduled][ commented]". <time> is the publish time.
-Slots: 9:00, 13:00, 18:00 America/New_York, max 3 per Eastern day (DST-safe).
+Slot hours, timezone and daily cap come from the channel config (slots.*, series.<name>.slot_hours); DST-safe.
 """
 import datetime as dt, glob, os, re, sys, zoneinfo
 
-NY = zoneinfo.ZoneInfo("America/New_York")
-SLOT_HOURS = [int(h) for h in os.environ.get("SLOT_HOURS", "18").split(",")]  # 1/day at 6pm ET (panel 2026-12-01)
-CAP = int(os.environ.get("DAILY_CAP", "1"))
-LEAD = dt.timedelta(minutes=30)  # never schedule closer than this to now
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG
+
+_S = CFG["slots"]
+NY = zoneinfo.ZoneInfo(_S["timezone"])  # the channel's slot timezone (name kept from the first channel)
+SLOT_HOURS = [int(h) for h in os.environ.get("SLOT_HOURS", ",".join(str(h) for h in _S["hours"])).split(",")]
+CAP = int(os.environ.get("DAILY_CAP", str(_S["daily_cap"])))
+LEAD = dt.timedelta(minutes=_S["lead_minutes"])  # never schedule closer than this to now
 
 
 def markers(d):
@@ -28,7 +32,7 @@ def markers(d):
     return out
 
 
-SERIES_HOURS = {"pr": [18], "nz": [21]}  # America/New_York; one Short per series per day
+SERIES_HOURS = {name: s["slot_hours"] for name, s in CFG["series"].items()}  # channel timezone; one Short per series per day
 
 
 def next_slot(d, now=None, series=None):

@@ -5,7 +5,9 @@ fix descriptions that lost their booking URL (BOOK_URL was unset in publish.yml)
 """
 import json, sys, urllib.request
 sys.path.insert(0, "upload")
-from pin_comment import token, post_then_pin
+from pin_comment import token, post_then_pin, CFG
+
+LINKS = CFG["links"]
 
 API = "https://www.googleapis.com/youtube/v3"
 tok = token()
@@ -26,17 +28,17 @@ for it in items:
 
 for arg in sys.argv[1:]:
     sid, vid = arg.split("=")
-    url = f"https://wanderpuertorico.com/?utm_source=youtube&utm_medium=shorts&utm_campaign={sid}"
+    url = LINKS["book_url_template"].replace("{sid}", sid)
     # 2) description fix
     v = call(f"videos?part=snippet&id={vid}")["items"][0]
     sn = v["snippet"]
-    if "wanderpuertorico.com" not in sn.get("description", ""):
+    if LINKS["domain"] not in sn.get("description", ""):
         sn["description"] = sn["description"].replace("book a tour: ", f"book a tour: {url}", 1)
-        if "wanderpuertorico.com" not in sn["description"]:
+        if LINKS["domain"] not in sn["description"]:
             sn["description"] = f"Book a tour: {url}\n\n" + sn["description"]
         call("videos?part=snippet", {"id": vid, "snippet": {k: sn[k] for k in ("title", "description", "categoryId", "tags") if k in sn}}, "PUT")
         print(f"[desc] fixed {sid} {vid}")
     else:
         print(f"[desc] ok {sid} {vid}")
     # 3) booking comment
-    post_then_pin(vid, f"👉 Book your bio bay tour here: {url}  —  real answers to real traveler questions, new Shorts daily.")
+    post_then_pin(vid, LINKS["comment_template"].replace("{url}", url))

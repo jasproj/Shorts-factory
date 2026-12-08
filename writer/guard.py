@@ -2,7 +2,7 @@
 and rejects any script that breaks the rules. Nothing reaches render without passing here.
 
 Rules (a failure names the script and the reason; exit 1 if any script fails):
-  facts    every fact ID cited exists in facts/biobay.md, and at least one is cited
+  facts    every fact ID cited exists in the channel's fact sheet (channel.json -> paths.facts), and at least one is cited
   length   VO is 28-52 words (about 12-18 seconds)
   price    no dollar amounts in bubble or VO (prices come live from FareHarbor, never typed)
   shape    bubble, VO, highlights and link are all present
@@ -14,7 +14,10 @@ import argparse, json, os, re, sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FACTS = os.path.join(ROOT, "facts", "biobay.md")
+sys.path.insert(0, ROOT)
+from channels.load import CFG
+
+FACTS = os.path.join(ROOT, CFG["paths"]["facts"])
 MIN_WORDS, MAX_WORDS = 28, 52
 
 

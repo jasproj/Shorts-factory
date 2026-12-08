@@ -1,4 +1,5 @@
-"""Question collector — pulls real bio bay questions, clusters duplicates, ranks by demand.
+"""Question collector — pulls real viewer questions on the channel's topic, clusters duplicates, ranks by demand.
+Topic regex, search queries, subreddits, autocomplete stems and the intent map come from channel.json -> collector.
 
 Sources (each optional; missing creds = skipped with a logged reason, never silent):
   youtube  — comments on top bio bay videos (YouTube Data API v3, env YOUTUBE_API_KEY)
@@ -14,20 +15,24 @@ import urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from channels.load import CFG, secret_name
+
+COL = CFG["collector"]
 DB = os.path.join(ROOT, "data", "factory.db")
 OUT = os.path.join(ROOT, "data", "questions.json")
-SEED = os.path.join(ROOT, "collector", "seed.jsonl")
+SEED = os.path.join(ROOT, CFG["paths"]["collector_seed"])
 
-TOPIC_RE = re.compile(r"bio\s*-?bay|biolumin|glow(ing)?\s+(bay|water)|mosquito bay|laguna grande|la parguera|fajardo|vieques", re.I)
+TOPIC_RE = re.compile(COL["topic_regex"], re.I)
 Q_STARTS = ("how", "what", "when", "where", "which", "why", "who", "is", "are", "can", "could", "should", "do", "does", "did", "will", "would", "worth", "any")
-YT_QUERIES = ["bioluminescent bay puerto rico", "mosquito bay vieques", "laguna grande fajardo bio bay", "la parguera bioluminescent", "bio bay kayak tour"]
-REDDIT_SUBS = ["PuertoRico", "travel", "vieques", "solotravel"]
-SUGGEST_STEMS = ["bio bay puerto rico", "can you swim in bio bay", "is bio bay worth it", "best time to see bio bay", "mosquito bay vieques", "laguna grande fajardo"]
-STOP = set("the a an is are to of in on for and or it you i be can do does at with this that my we me there any your just so really actually puerto rico pr".split())
+YT_QUERIES = COL["youtube_queries"]
+REDDIT_SUBS = COL["reddit_subs"]
+SUGGEST_STEMS = COL["suggest_stems"]
+STOP = set("the a an is are to of in on for and or it you i be can do does at with this that my we me there any your just so really actually".split()) | set(COL["stopwords_extra"])
 
 
 def http_json(url, headers=None, timeout=15):
-    req = urllib.request.Request(url, headers={"User-Agent": "wander-shorts-collector/0.1", **(headers or {})})
+    req = urllib.request.Request(url, headers={"User-Agent": COL["user_agent"], **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8", "replace"))
 
@@ -44,9 +49,9 @@ def split_questions(text):
 
 # ---------------- sources ----------------
 def src_youtube(log):
-    key = os.environ.get("YOUTUBE_API_KEY")
+    key = os.environ.get(secret_name("youtube_api_key"))
     if not key:
-        log("youtube: SKIPPED — no YOUTUBE_API_KEY"); return []
+        log(f"youtube: SKIPPED — no {secret_name('youtube_api_key')}"); return []
     rows = []
     for q in YT_QUERIES:
         s = http_json("https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode(
@@ -68,7 +73,7 @@ def src_youtube(log):
 def src_reddit(log):
     rows = []
     for sub in REDDIT_SUBS:
-        url = f"https://www.reddit.com/r/{sub}/search.json?" + urllib.parse.urlencode({"q": "bio bay OR bioluminescent", "restrict_sr": 1, "sort": "new", "limit": 100, "t": "year"})
+        url = f"https://www.reddit.com/r/{sub}/search.json?" + urllib.parse.urlencode({"q": COL["reddit_query"], "restrict_sr": 1, "sort": "new", "limit": 100, "t": "year"})
         try:
             d = http_json(url)
         except Exception as e:
@@ -106,23 +111,7 @@ SOURCES = {"youtube": src_youtube, "reddit": src_reddit, "suggest": src_suggest,
 
 # ---------------- clustering + ranking ----------------
 # Intent map: canonical question per intent. Keyword hit => assigned. Unmatched => fuzzy clusters.
-INTENTS = [
-    ("swim", "Can you swim in the bio bay?", r"\bswim|get in the water|jump in"),
-    ("brightest", "Which bio bay is the brightest?", r"bright|best (bio )?bay|which (bio )?bay|vieques or fajardo|fajardo or vieques|mosquito .* (vs|or) |better than|so much better|almost equal"),
-    ("getting", "How do you get to the bio bay from San Juan?", r"san juan|ferry|get(ting)? to|overnight|stay .*vieques|plane|drive|uber|transport|pickup|how far"),
-    ("moon", "Does the moon ruin the bio bay?", r"\bmoon"),
-    ("worth", "Is the bio bay tour worth it?", r"worth|overrated|disappoint|scam|tourist trap"),
-    ("closed", "Is the bio bay open / still glowing?", r"closed|still glow|gone dark|go dark|dying|dead|open (now|again)|hurricane maria|fiona"),
-    ("when", "What's the best time/month to see the bio bay?", r"best (time|month|season)|what month|time of year|hurricane|rain"),
-    ("photo", "Can you photograph the glow?", r"photo|camera|picture|film|gopro|iphone|video"),
-    ("see", "What does the bio bay actually look like?", r"look like|how bright|can you (actually )?see|real(ly)? glow|is it real"),
-    ("kayak", "Is the kayak hard? Do I need experience?", r"kayak.*(hard|difficult|experience|beginner|tired|kids|tip)|clear.?bottom|electric boat|pontoon"),
-    ("cost", "How much does a bio bay tour cost?", r"cost|price|how much|\$|cheap|expensive"),
-    ("bring", "What should you bring or wear?", r"bring|wear|bug|mosquito(es)? (bite|spray)|shoes|repellent"),
-    ("why", "Why does the bay glow?", r"why .*glow|what makes|dinoflag|plankton|science"),
-    ("kids", "Can kids do the bio bay tour?", r"\bkids?\b|child|toddler|family|age limit"),
-    ("book", "Which bio bay tour company should I book?", r"which (tour|company)|recommend.*(tour|company)|book with|operator"),
-]
+INTENTS = [tuple(i) for i in COL["intents"]]  # (key, canonical question, regex)
 
 
 def intent_of(text):

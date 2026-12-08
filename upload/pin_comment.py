@@ -2,21 +2,24 @@
 
   python3 upload/pin_comment.py <video_id> <comment_text>
 
-Needs YOUTUBE_CLIENT_JSON + YOUTUBE_REFRESH_TOKEN.
+Needs the channel's YouTube secrets (channel.json -> secrets).
 Requires the key to have been created with youtube.force-ssl scope (we only
 asked for youtube.upload originally, so if this fails 403 we just skip and
 the uploader keeps the link in the description).
 """
 import json, os, sys, urllib.parse, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from channels.load import CFG, secret
+
 def token():
-    cj = json.loads(os.environ["YOUTUBE_CLIENT_JSON"])
+    cj = json.loads(secret("youtube_client_json"))
     cfg = cj.get("installed") or cj.get("web")
     r = urllib.request.urlopen(urllib.request.Request(
         "https://oauth2.googleapis.com/token",
         data=urllib.parse.urlencode({
             "client_id": cfg["client_id"], "client_secret": cfg["client_secret"],
-            "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"], "grant_type": "refresh_token",
+            "refresh_token": secret("youtube_refresh_token"), "grant_type": "refresh_token",
         }).encode(),
         headers={"Content-Type":"application/x-www-form-urlencoded"},
     ))

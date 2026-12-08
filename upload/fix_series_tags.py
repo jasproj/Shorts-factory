@@ -8,7 +8,11 @@ from pin_comment import token
 from hashtags import NZ_POOL, PR_ONLY
 
 API = "https://www.googleapis.com/youtube/v3"
-tok = token()
+import urllib.error
+try:
+    tok = token()
+except urllib.error.HTTPError as e:
+    print("[token] HTTP", e.code, e.read().decode()[:300]); sys.exit(1)
 def call(path, body=None, method=None):
     req = urllib.request.Request(f"{API}/{path}", method=method,
         data=json.dumps(body).encode() if body else None,

@@ -17,3 +17,4 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
           python3 upload/fix_series_tags.py 41=_23gM3lF-No 42=b57YU4Aifes 43=FsORcHDaq5o 44=Fe-hSUQ1Hfg 45=E5wTV3v0owI 46=K7prGv5OCS8 47=A96i6LNVaY0 49=ro3jZ88LGUk 50=dsCetTTafXI 51=im3D-1BArr0 52=YxfO_FJNxvs 53=92ZYt40yRhI
+# rerun 2026-12-08

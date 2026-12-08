@@ -27,8 +27,7 @@ GENERIC_POOL = [
 
 
 NZ_POOL = [
-    "#nztravel", "#newzealandtravel", "#purenz", "#nzmustdo", "#southisland",
-    "#northisland", "#traveltips", "#bucketlist", "#shortsfeed", "#explorepage",
+    "#nztravel", "#newzealandtravel", "#purenz", "#nzmustdo", "#traveltips", "#bucketlist", "#shortsfeed", "#explorepage",
     "#travelshorts", "#vacationideas", "#thingstodo", "#adventuretravel", "#roadtripnz",
 ]
 PR_ONLY = {"#puertoricotravel", "#prtravel", "#visitpuertorico", "#islandlife", "#caribbean",

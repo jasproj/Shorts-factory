@@ -50,3 +50,9 @@
 17:17:38 c-2: SKIP — already have out/27-culebra-powerboat/c-2.mp4
 17:17:38 d-3: SKIP — already have out/27-culebra-powerboat/d-3.mp4
 17:17:38 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+18:17:23 === 27-culebra-powerboat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:17:23 a-0: SKIP — already have out/27-culebra-powerboat/a-0.mp4
+18:17:23 b-1: SKIP — already have out/27-culebra-powerboat/b-1.mp4
+18:17:23 c-2: SKIP — already have out/27-culebra-powerboat/c-2.mp4
+18:17:23 d-3: SKIP — already have out/27-culebra-powerboat/d-3.mp4
+18:17:23 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

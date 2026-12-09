@@ -32,3 +32,9 @@
 18:38:44 c-2: SKIP — already have out/41-milford-big-or-small/c-2.mp4
 18:38:44 d-3: SKIP — already have out/41-milford-big-or-small/d-3.mp4
 18:38:44 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+17:22:25 === 41-milford-big-or-small: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:22:25 a-0: SKIP — already have out/41-milford-big-or-small/a-0.mp4
+17:22:25 b-1: SKIP — already have out/41-milford-big-or-small/b-1.mp4
+17:22:25 c-2: SKIP — already have out/41-milford-big-or-small/c-2.mp4
+17:22:25 d-3: SKIP — already have out/41-milford-big-or-small/d-3.mp4
+17:22:25 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

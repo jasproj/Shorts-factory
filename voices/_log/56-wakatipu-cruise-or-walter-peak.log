@@ -1,3 +1,6 @@
 17:00:42 === 56-wakatipu-cruise-or-walter-peak: 1 voices, model=eleven_v3, len(vo)=49w
 17:00:46 56-wakatipu-cruise-or-walter-peak / serena-intimate: saved 284KB, 49 words, 18.16s
 17:00:46 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+17:53:07 === 56-wakatipu-cruise-or-walter-peak: 1 voices, model=eleven_v3, len(vo)=49w
+17:53:07 56-wakatipu-cruise-or-walter-peak / serena-intimate: SKIP — already have out/voices/56-wakatipu-cruise-or-walter-peak/serena-intimate-ad6089a0.mp3
+17:53:07 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

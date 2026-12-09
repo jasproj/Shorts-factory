@@ -1,3 +1,6 @@
 17:00:36 === 55-glowworm-caves-south-or-north: 1 voices, model=eleven_v3, len(vo)=48w
 17:00:42 55-glowworm-caves-south-or-north / serena-intimate: saved 278KB, 48 words, 17.76s
 17:00:42 === result: {"pMsXgVXv3BLzUgSXRplE": "new"}  new TTS calls this run: 1
+17:53:07 === 55-glowworm-caves-south-or-north: 1 voices, model=eleven_v3, len(vo)=48w
+17:53:07 55-glowworm-caves-south-or-north / serena-intimate: SKIP — already have out/voices/55-glowworm-caves-south-or-north/serena-intimate-87ad2031.mp3
+17:53:07 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

@@ -1,0 +1,10 @@
+17:35:39 === 57-seals-or-dolphins: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:35:39 a-0: request 01a25be0-0d26-79b0-9a96-6f7ca66d6cd3 queued
+17:37:11 a-0: saved out/57-seals-or-dolphins/a-0.mp4 (9036 KB, 92s)
+17:37:11 b-1: request 01a25be1-7503-7442-91a6-caed1ede1a3f queued
+17:40:59 b-1: saved out/57-seals-or-dolphins/b-1.mp4 (6085 KB, 227s)
+17:40:59 c-2: request 01a25be4-efab-7ca2-8daf-18221289f975 queued
+17:43:01 c-2: saved out/57-seals-or-dolphins/c-2.mp4 (8713 KB, 122s)
+17:43:02 d-3: request 01a25be6-ccbc-7b20-9912-21b601d36120 queued
+17:45:19 d-3: saved out/57-seals-or-dolphins/d-3.mp4 (4600 KB, 137s)
+17:45:19 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

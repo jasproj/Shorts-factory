@@ -73,3 +73,6 @@
 17:53:06 === 30-icacos-half-day: 1 voices, model=eleven_v3, len(vo)=53w
 17:53:06 30-icacos-half-day / serena-intimate: SKIP — already have out/voices/30-icacos-half-day/serena-intimate-407da04c.mp3
 17:53:06 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+17:56:02 === 30-icacos-half-day: 1 voices, model=eleven_v3, len(vo)=53w
+17:56:02 30-icacos-half-day / serena-intimate: SKIP — already have out/voices/30-icacos-half-day/serena-intimate-407da04c.mp3
+17:56:02 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

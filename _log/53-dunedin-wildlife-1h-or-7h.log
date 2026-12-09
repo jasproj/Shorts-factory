@@ -14,3 +14,9 @@
 18:44:23 c-2: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/c-2.mp4
 18:44:23 d-3: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/d-3.mp4
 18:44:23 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+17:31:16 === 53-dunedin-wildlife-1h-or-7h: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:31:16 a-0: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/a-0.mp4
+17:31:16 b-1: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/b-1.mp4
+17:31:16 c-2: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/c-2.mp4
+17:31:16 d-3: SKIP — already have out/53-dunedin-wildlife-1h-or-7h/d-3.mp4
+17:31:16 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

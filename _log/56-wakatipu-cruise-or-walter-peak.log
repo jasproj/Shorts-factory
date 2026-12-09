@@ -8,3 +8,9 @@
 17:41:05 d-3: request 01a25be5-04c1-79f3-9caf-393a4fb29c0f queued
 17:42:55 d-3: saved out/56-wakatipu-cruise-or-walter-peak/d-3.mp4 (7765 KB, 110s)
 17:42:55 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:36:30 === 56-wakatipu-cruise-or-walter-peak: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:36:30 a-0: SKIP — already have out/56-wakatipu-cruise-or-walter-peak/a-0.mp4
+18:36:30 b-1: SKIP — already have out/56-wakatipu-cruise-or-walter-peak/b-1.mp4
+18:36:30 c-2: SKIP — already have out/56-wakatipu-cruise-or-walter-peak/c-2.mp4
+18:36:30 d-3: SKIP — already have out/56-wakatipu-cruise-or-walter-peak/d-3.mp4
+18:36:30 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

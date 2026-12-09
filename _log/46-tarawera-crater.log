@@ -39,3 +39,9 @@
 17:24:29 c-2: SKIP — already have out/46-tarawera-crater/c-2.mp4
 17:24:29 d-3: SKIP — already have out/46-tarawera-crater/d-3.mp4
 17:24:29 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+18:24:52 === 46-tarawera-crater: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:24:52 a-0: SKIP — already have out/46-tarawera-crater/a-0.mp4
+18:24:52 b-1: SKIP — already have out/46-tarawera-crater/b-1.mp4
+18:24:52 c-2: SKIP — already have out/46-tarawera-crater/c-2.mp4
+18:24:52 d-3: SKIP — already have out/46-tarawera-crater/d-3.mp4
+18:24:52 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

@@ -14,3 +14,9 @@
 18:43:06 c-2: SKIP — already have out/52-doubtful-heli-or-boat/c-2.mp4
 18:43:06 d-3: SKIP — already have out/52-doubtful-heli-or-boat/d-3.mp4
 18:43:06 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+17:32:04 === 52-doubtful-heli-or-boat: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:32:04 a-0: SKIP — already have out/52-doubtful-heli-or-boat/a-0.mp4
+17:32:04 b-1: SKIP — already have out/52-doubtful-heli-or-boat/b-1.mp4
+17:32:04 c-2: SKIP — already have out/52-doubtful-heli-or-boat/c-2.mp4
+17:32:04 d-3: SKIP — already have out/52-doubtful-heli-or-boat/d-3.mp4
+17:32:04 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

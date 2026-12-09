@@ -1,0 +1,10 @@
+17:33:55 === 56-wakatipu-cruise-or-walter-peak: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:33:55 a-0: request 01a25bde-7494-7530-85d4-0a9a2b0e23a0 queued
+17:35:43 a-0: saved out/56-wakatipu-cruise-or-walter-peak/a-0.mp4 (7001 KB, 107s)
+17:35:43 b-1: request 01a25be0-1a2b-7200-b812-ef12dc735a57 queued
+17:37:15 b-1: saved out/56-wakatipu-cruise-or-walter-peak/b-1.mp4 (6925 KB, 92s)
+17:37:15 c-2: request 01a25be1-83e8-7c63-8154-c33cbb049e58 queued
+17:41:05 c-2: saved out/56-wakatipu-cruise-or-walter-peak/c-2.mp4 (7781 KB, 229s)
+17:41:05 d-3: request 01a25be5-04c1-79f3-9caf-393a4fb29c0f queued
+17:42:55 d-3: saved out/56-wakatipu-cruise-or-walter-peak/d-3.mp4 (7765 KB, 110s)
+17:42:55 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

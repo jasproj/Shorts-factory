@@ -13,3 +13,6 @@
 19:09:03 === 52-doubtful-heli-or-boat: 1 voices, model=eleven_v3, len(vo)=51w
 19:09:03 52-doubtful-heli-or-boat / serena-intimate: SKIP — already have out/voices/52-doubtful-heli-or-boat/serena-intimate-4cb81a46.mp3
 19:09:03 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+17:00:30 === 52-doubtful-heli-or-boat: 1 voices, model=eleven_v3, len(vo)=51w
+17:00:30 52-doubtful-heli-or-boat / serena-intimate: SKIP — already have out/voices/52-doubtful-heli-or-boat/serena-intimate-4cb81a46.mp3
+17:00:30 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

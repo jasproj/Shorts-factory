@@ -13,3 +13,6 @@
 19:09:03 === 53-dunedin-wildlife-1h-or-7h: 1 voices, model=eleven_v3, len(vo)=41w
 19:09:03 53-dunedin-wildlife-1h-or-7h / serena-intimate: SKIP — already have out/voices/53-dunedin-wildlife-1h-or-7h/serena-intimate-582580cf.mp3
 19:09:03 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+17:00:30 === 53-dunedin-wildlife-1h-or-7h: 1 voices, model=eleven_v3, len(vo)=41w
+17:00:30 53-dunedin-wildlife-1h-or-7h / serena-intimate: SKIP — already have out/voices/53-dunedin-wildlife-1h-or-7h/serena-intimate-582580cf.mp3
+17:00:30 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

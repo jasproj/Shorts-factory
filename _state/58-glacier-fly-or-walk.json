@@ -18,5 +18,10 @@
   "request_id": "01a25bed-0d39-7912-94a4-04ec6d3239f3",
   "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a25bed-0d39-7912-94a4-04ec6d3239f3/status",
   "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a25bed-0d39-7912-94a4-04ec6d3239f3"
+ },
+ "a-0-4792669b": {
+  "request_id": "01a25c1b-e290-7992-bec5-9f47046af377",
+  "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a25c1b-e290-7992-bec5-9f47046af377/status",
+  "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a25c1b-e290-7992-bec5-9f47046af377"
  }
 }

@@ -8,3 +8,10 @@
 17:49:51 d-3: request 01a25bed-0d39-7912-94a4-04ec6d3239f3 queued
 17:50:54 d-3: saved out/58-glacier-fly-or-walk/d-3.mp4 (8753 KB, 62s)
 17:50:54 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4
+18:41:00 === 58-glacier-fly-or-walk: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:41:01 a-0: request 01a25c1b-e290-7992-bec5-9f47046af377 queued
+18:42:32 a-0: saved out/58-glacier-fly-or-walk/a-0.mp4 (5178 KB, 91s)
+18:42:32 b-1: SKIP — already have out/58-glacier-fly-or-walk/b-1.mp4
+18:42:32 c-2: SKIP — already have out/58-glacier-fly-or-walk/c-2.mp4
+18:42:32 d-3: SKIP — already have out/58-glacier-fly-or-walk/d-3.mp4
+18:42:32 === result: {"a-0": "new", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 1

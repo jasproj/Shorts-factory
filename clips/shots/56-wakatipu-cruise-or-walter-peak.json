@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "56-wakatipu-cruise-or-walter-peak",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Modern catamaran cruising across a deep blue alpine lake with jagged snow-dusted mountains, Queenstown"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Lakeside homestead with a green lawn and mountains behind, people walking from a boat jetty"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Sheepdog herding a flock of sheep across a green paddock while visitors watch from a grandstand"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Outdoor barbecue buffet table with grilled meats and salads, lake view behind"
+    }
+  ]
+}

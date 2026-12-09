@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "55-glowworm-caves-south-or-north",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Dark cave ceiling covered in thousands of tiny blue-green glowworm lights reflected in still water, small boat silhouette"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Small passenger boat crossing a calm alpine lake toward forested mountains, New Zealand"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Guide with a headlamp leading a small group along a wet limestone cave walkway"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Wide horseshoe-shaped waterfall in native New Zealand bush, sunny"
+    }
+  ]
+}

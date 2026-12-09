@@ -35,3 +35,8 @@
 51-milford-lunch-or-classic
 52-doubtful-heli-or-boat
 53-dunedin-wildlife-1h-or-7h
+54-milford-coach-or-drive
+55-glowworm-caves-south-or-north
+56-wakatipu-cruise-or-walter-peak
+57-seals-or-dolphins
+58-glacier-fly-or-walk

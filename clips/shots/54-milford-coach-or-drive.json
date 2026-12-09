@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "54-milford-coach-or-drive",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Tour coach with a panoramic glass roof driving a winding alpine road between huge granite mountains, New Zealand"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "View up through a coach glass roof at towering snowy cliffs and waterfalls"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Large cruise boat with open decks gliding past Mitre Peak in Milford Sound, calm water"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Rental car on an empty mountain highway through a green alpine valley, New Zealand"
+    }
+  ]
+}

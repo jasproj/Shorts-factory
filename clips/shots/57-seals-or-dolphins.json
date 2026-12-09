@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "57-seals-or-dolphins",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Person in a pedal kayak on clear green coastal water with a fur seal swimming right beside it, rocky shore"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Fur seal pup playing in a kelp-filled rock pool, close up"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Pod of common dolphins leaping alongside a tour boat in open blue ocean"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Snorkeler in a wetsuit floating in deep blue water as dolphins pass nearby"
+    }
+  ]
+}

@@ -85,6 +85,34 @@ jobs:
             fi
           done < swap.txt
           (cd uploaded_markers && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "swap old renders" && git push -q origin HEAD:uploaded || true)
+      - name: Post the question comment on Shorts that have gone public
+        env:
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python3 - > ask.txt <<'PY'
+          import datetime as d, json, os
+          now = d.datetime.now(d.timezone.utc)
+          qs = {x["id"]: x["question"] for x in json.load(open("scripts/batch-01.json")) if x.get("question")}
+          for f in sorted(os.listdir("uploaded_markers")):
+              sid = f[:-4]
+              if not f.endswith(".txt") or sid not in qs: continue
+              p = open(os.path.join("uploaded_markers", f)).read().split()
+              if len(p) < 2 or "parked" in p or "q" in p: continue
+              try: at = d.datetime.fromisoformat(p[0].replace("Z", "+00:00"))
+              except ValueError: continue
+              if at <= now:
+                  print(sid, p[1].rstrip("/").split("/")[-1])
+          PY
+          while read -r sid vid; do
+            [ -n "$vid" ] || continue
+            q=$(python3 -c "import json,sys; print([x for x in json.load(open('scripts/batch-01.json')) if x['id']==sys.argv[1]][0]['question'])" "$sid")
+            if python3 upload/pin_comment.py "$vid" "$q"; then
+              sed -i 's/$/ q/' "uploaded_markers/${sid}.txt"
+              echo "- asked on $sid: $q" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done < ask.txt
+          (cd uploaded_markers && git add -A && git -c user.name=shorts-factory -c user.email=actions@users.noreply.github.com commit -qm "question comments posted" && git push -q origin HEAD:uploaded || true)
       - name: Build + upload any ready, not-yet-uploaded Shorts
         env:
           YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}

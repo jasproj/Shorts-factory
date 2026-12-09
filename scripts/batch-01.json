@@ -739,7 +739,8 @@
   "factcheck": "FH 694946 RealNZ Classic: most spacious vessel, extra-large viewing decks, international buffet, Adult NZ$179.00; FH 272184 Cruise Milford: family owned and operated, limits passengers to half the boat's capacity, Adult NZ$198.86 (2026-12-19 sample)",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "question": "Big boat with a buffet for NZ$179, or the small half-full boat for NZ$199? Which would you pick?"
  },
  {
   "id": "42-milford-or-doubtful",
@@ -762,7 +763,8 @@
   "factcheck": "FH 694946 headline 1hr 40min; FH 257750 Doubtful Sound Wilderness Cruise: 7 hours, daily from Manapouri, Lake Manapouri cruise, coach over Wilmot Pass, 3 hours cruising, wildlife could include bottlenose dolphins, seals, penguins; Adult NZ$399.00 | price omitted from VO: RealNZ fares vary by date (257750 NZ$399 on 12-19 vs NZ$429 next open; 257752 NZ$999-1,949)",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "question": "Milford or Doubtful Sound? Which would you pick?"
  },
  {
   "id": "43-doubtful-overnight",
@@ -809,7 +811,8 @@
   "factcheck": "FH 272823 Gibbston Valley Canyoning Half Day: climb, abseil, slide and splash through sculpted rock and waterfalls, in wine country, no experience needed, departs daily from Queenstown 9am and 2pm, 4 hours return, ages 10+; Per Person (Hot Seats) NZ$242.00",
   "format": "one-decision (panel 2026-12-01)",
   "link": "FareHarbor item (affiliate)",
-  "comment": "check availability: {url}"
+  "comment": "check availability: {url}",
+  "question": "Would you slide down a canyon for NZ$242?"
  },
  {
   "id": "45-castle-to-cruise",
@@ -904,7 +907,8 @@
   ],
   "factcheck": "FH 196155 Kaitiaki: 3 hours, ages 13+, Maori culture, 7m Tutea Falls highest commercially rafted waterfall, Rafter NZ$146.25; FH 260463 Kaituna Cascades: 2hrs, ages 13+, 7-metre Tutea Falls, Adult NZ$142.04 (2026-12-06 sample)",
   "format": "price-vs-price (Milford winner 2026-12-05)",
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "question": "3 hours with Māori culture for NZ$146, or 2 hours for NZ$142? Same waterfall. Which would you pick?"
  },
  {
   "id": "50-doubtful-te-anau-or-queenstown",
@@ -927,7 +931,8 @@
   ],
   "factcheck": "FH 295392 RealNZ Doubtful Wilderness Cruise+Coach from Te Anau: 9 Hours, cruise 3 hours, Adult NZ$423; FH 265559 same from Queenstown: 12 Hours, cruise 3 hours, Adult NZ$549 (2026-12-07 sample). Diff 126.",
   "format": "price-vs-price (Milford winner 2026-12-05)",
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "question": "Same Doubtful Sound cruise: NZ$423 from Te Anau or NZ$549 from Queenstown? Where would you start?"
  },
  {
   "id": "51-milford-lunch-or-classic",
@@ -950,7 +955,8 @@
   ],
   "factcheck": "FH 694946 RealNZ Classic: most spacious vessel, international buffet, Adult NZ$179; FH 552436 Fiordland Discovery Luxury Lunch: boutique catamaran Fiordland Jewel, chef-prepared lunch, reserved seated dining, 2 hours, ages 6+, NZ$367.21 (2026-12-06 sample)",
   "format": "price-vs-price (Milford winner 2026-12-05)",
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "question": "Big boat with a buffet for NZ$179, or chef-prepared lunch on a small catamaran for NZ$367? Which would you pick?"
  },
  {
   "id": "52-doubtful-heli-or-boat",
@@ -973,7 +979,8 @@
   ],
   "factcheck": "FH 557933 Southern Lakes Helicopters Doubtful Sound: 70 minutes, from lakeside Te Anau base, over Lake Manapouri, Passenger NZ$1,183.70; FH 295392 RealNZ from Te Anau: 9 Hours, cruise 3 hours, Adult NZ$423 (2026-12-07 sample)",
   "format": "price-vs-price (Milford winner 2026-12-05)",
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "question": "Doubtful Sound by helicopter in 70 minutes, or a 9-hour boat day? Which would you pick?"
  },
  {
   "id": "53-dunedin-wildlife-1h-or-7h",
@@ -996,6 +1003,137 @@
   ],
   "factcheck": "FH 496209 One-hour Wildlife Cruise: 1 hour, Otago Peninsula, Wellers Rock Wharf, coastline near entrance of Otago Harbour, Adult NZ$73.65; FH 496203 Peninsula Encounters: 7 Hours, small-group bus tour from Dunedin, Adult NZ$184.13 (2026-12-07 sample)",
   "format": "price-vs-price (Milford winner 2026-12-05)",
-  "link": "FareHarbor item (affiliate)"
+  "link": "FareHarbor item (affiliate)",
+  "question": "1-hour wildlife cruise for NZ$74, or a 7-hour peninsula tour for NZ$184? Which would you pick?"
+ },
+ {
+  "id": "54-milford-coach-or-drive",
+  "series": "nz",
+  "title": "Milford Sound: NZ$319 or NZ$179?",
+  "hook": "Milford Sound:|NZ$319 or NZ$179?",
+  "vo": "Milford Sound from Queenstown for three nineteen, or one seventy-nine? It's the same RealNZ Classic Cruise. Three nineteen adds a twelve-hour return coach with a glass roof and a guide. One seventy-nine is the cruise alone, so you drive yourself. Which would you pick?",
+  "highlights": [
+   "same RealNZ Classic Cruise",
+   "twelve-hour",
+   "drive yourself"
+  ],
+  "words": 44,
+  "book_url": "https://fareharbor.com/embeds/book/wayfaregroup/items/694949/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "wayfaregroup/694949 Adult $319",
+  "hashtags": [
+   "#newzealand",
+   "#milfordsound",
+   "#queenstown"
+  ],
+  "factcheck": "FH 694949 Classic Cruise and Coach from Queenstown: 12 hours, glass roof coaches, guide commentary, Adult NZ$319; FH 694946 Classic cruise NZ$179 (2026-12-09)",
+  "question": "Coach from Queenstown for NZ$319, or drive yourself and pay NZ$179 for the cruise? Which would you pick?",
+  "format": "price-vs-price + question (2026-12-09)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "55-glowworm-caves-south-or-north",
+  "series": "nz",
+  "title": "Glowworm caves: NZ$154 or NZ$168?",
+  "hook": "Glowworm caves:|NZ$154 or NZ$168?",
+  "vo": "Glowworm caves for one fifty-four, or one sixty-eight? In Te Anau you cruise across the lake, then a guide takes you underground to a glowworm grotto, fourteen people max per guide. Kawiti in the Bay of Islands is three hours and adds Haruru Falls. Which would you pick?",
+  "highlights": [
+   "glowworm grotto",
+   "fourteen people max",
+   "Haruru Falls"
+  ],
+  "words": 48,
+  "book_url": "https://fareharbor.com/embeds/book/wayfaregroup/items/257761/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "wayfaregroup/257761 Adult $154",
+  "hashtags": [
+   "#newzealand",
+   "#glowworms",
+   "#teanau"
+  ],
+  "factcheck": "FH 257761 Te Anau Glowworm Caves: lake cruise, guided caves and Glowworm Grotto, max 14 per guide, 2h15, Adult NZ$154; FH 622559 Kawiti Glow Worm Caves + Haruru Falls: 3 hours, all ages, NZ$168.35 (2026-12-09)",
+  "question": "Te Anau glowworms for NZ$154, or Kawiti caves plus Haruru Falls for NZ$168? Which would you pick?",
+  "format": "price-vs-price + question (2026-12-09)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "56-wakatipu-cruise-or-walter-peak",
+  "series": "nz",
+  "title": "Lake Wakatipu: NZ$79 or NZ$185?",
+  "hook": "Lake Wakatipu:|NZ$79 or NZ$185?",
+  "vo": "Lake Wakatipu for seventy-nine, or one eighty-five? The Queenstown Lake Cruise is ninety minutes with a cafe and bar on board. Walter Peak is three and a half hours: a catamaran across the lake, a gourmet barbecue, and a sheepdog show on a working farm. Which would you pick?",
+  "highlights": [
+   "ninety minutes",
+   "gourmet barbecue",
+   "sheepdog show"
+  ],
+  "words": 49,
+  "book_url": "https://fareharbor.com/embeds/book/wayfaregroup/items/471659/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "wayfaregroup/471659 Adult $185",
+  "hashtags": [
+   "#newzealand",
+   "#queenstown",
+   "#lakewakatipu"
+  ],
+  "factcheck": "FH 509127 Queenstown Lake Cruise: 1 hour 30 minutes, onboard cafe and bar, Adult NZ$79; FH 471659 Walter Peak Gourmet BBQ: 3 hours 30 minutes, modern catamaran, BBQ buffet, farm demonstration with sheep dogs, Adult NZ$185 (2026-12-09)",
+  "question": "90-minute lake cruise for NZ$79, or Walter Peak BBQ and sheepdog show for NZ$185? Which would you pick?",
+  "format": "price-vs-price + question (2026-12-09)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "57-seals-or-dolphins",
+  "series": "nz",
+  "title": "Seals or dolphins: NZ$153 or NZ$189?",
+  "hook": "Seals or dolphins:|NZ$153 or NZ$189?",
+  "vo": "Seals or dolphins, one fifty-three or one eighty-nine? In Kaikoura you pedal a kayak while fur seals play around you, about three hours, ages three and up. In Tauranga it's a five-hour boat trip out to the dolphins, with a chance to swim. Which would you pick?",
+  "highlights": [
+   "fur seals",
+   "ages three and up",
+   "chance to swim"
+  ],
+  "words": 47,
+  "book_url": "https://fareharbor.com/embeds/book/sealkayakkaikoura/items/200043/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "sealkayakkaikoura/200043 Adult $153",
+  "hashtags": [
+   "#newzealand",
+   "#kaikoura",
+   "#wildlife"
+  ],
+  "factcheck": "FH 200043 Seal Kayak Tour Kaikoura: 2.5-3 hours, ages 3+, NZ fur seals play around kayak, Hobie pedal kayak, Adult NZ$152.57; FH 242834 Wild Dolphin Encounter Tauranga: approx 5 hours, all ages, dolphin swim, NZ$189.39 (2026-12-09)",
+  "question": "Kayak with seals in Kaikoura for NZ$153, or swim with dolphins in Tauranga for NZ$189? Which would you pick?",
+  "format": "price-vs-price + question (2026-12-09)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
+ },
+ {
+  "id": "58-glacier-fly-or-walk",
+  "series": "nz",
+  "title": "A glacier: NZ$416 or NZ$995?",
+  "hook": "A glacier:|NZ$416 or NZ$995?",
+  "vo": "A glacier for four sixteen, or nine ninety-five? Franz Josef's twenty-five-minute helicopter flight includes a ten-minute snow landing. Mount Cook's heli hike drops you on the Tasman, New Zealand's biggest glacier, for a three-hour trip on the ice, ages nine and up. Which would you pick?",
+  "highlights": [
+   "snow landing",
+   "biggest glacier",
+   "three-hour"
+  ],
+  "words": 46,
+  "book_url": "https://fareharbor.com/embeds/book/glaciercountryhelicopters/items/479369/?asn=fhdn&asn-ref=walktheplankadventures&ref=walktheplankadventures&full-items=yes&flow=no",
+  "price_check": "glaciercountryhelicopters/479369 Passenger $416",
+  "hashtags": [
+   "#newzealand",
+   "#glacier",
+   "#helicopter"
+  ],
+  "factcheck": "FH 479369 Glacier Explorer 25 minutes: Franz Josef Glacier, includes 10-minute snow landing, NZ$415.61; FH 332199 Tasman Glacier Heli Hike: 3 Hours, ages 9+, New Zealand's biggest glacier, live price NZ$995 (description text says $899; live checkout price used) (2026-12-09)",
+  "question": "25-minute glacier flight with a snow landing for NZ$416, or a heli hike on the Tasman Glacier for NZ$995? Which would you pick?",
+  "format": "price-vs-price + question (2026-12-09)",
+  "link": "FareHarbor item (affiliate)",
+  "hold": true,
+  "hold_reason": "frame review of Kling clips before upload"
  }
 ]

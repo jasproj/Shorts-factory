@@ -1,0 +1,26 @@
+{
+  "style": "Photorealistic handheld travel footage, natural colors, New Zealand",
+  "id": "58-glacier-fly-or-walk",
+  "shots": [
+    {
+      "id": "a-0",
+      "seconds": 4,
+      "prompt": "Helicopter landed on bright white snow high on a glacier, passengers stepping out, jagged peaks"
+    },
+    {
+      "id": "b-1",
+      "seconds": 4,
+      "prompt": "Aerial view from a helicopter over a huge crevassed blue-white glacier flowing between mountains"
+    },
+    {
+      "id": "c-2",
+      "seconds": 4,
+      "prompt": "Small group in helmets and crampons walking roped across a vast glacier, Aoraki Mount Cook behind"
+    },
+    {
+      "id": "d-3",
+      "seconds": 4,
+      "prompt": "Helicopter flying low over a green rainforest valley toward a glacier terminal face"
+    }
+  ]
+}

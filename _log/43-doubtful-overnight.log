@@ -39,3 +39,9 @@
 17:22:46 c-2: SKIP — already have out/43-doubtful-overnight/c-2.mp4
 17:22:46 d-3: SKIP — already have out/43-doubtful-overnight/d-3.mp4
 17:22:46 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+18:22:18 === 43-doubtful-overnight: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:22:18 a-0: SKIP — already have out/43-doubtful-overnight/a-0.mp4
+18:22:18 b-1: SKIP — already have out/43-doubtful-overnight/b-1.mp4
+18:22:18 c-2: SKIP — already have out/43-doubtful-overnight/c-2.mp4
+18:22:18 d-3: SKIP — already have out/43-doubtful-overnight/d-3.mp4
+18:22:18 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

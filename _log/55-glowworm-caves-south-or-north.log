@@ -1,0 +1,10 @@
+17:34:34 === 55-glowworm-caves-south-or-north: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:34:34 a-0: request 01a25bdf-0f22-79f0-9a49-8847cccf2596 queued
+17:36:36 a-0: saved out/55-glowworm-caves-south-or-north/a-0.mp4 (6234 KB, 121s)
+17:36:37 b-1: request 01a25be0-ece7-73f1-b12b-42b778aec967 queued
+17:37:53 b-1: saved out/55-glowworm-caves-south-or-north/b-1.mp4 (6499 KB, 76s)
+17:37:53 c-2: request 01a25be2-177b-7843-ad69-f654f200f015 queued
+17:41:11 c-2: saved out/55-glowworm-caves-south-or-north/c-2.mp4 (7685 KB, 198s)
+17:41:11 d-3: request 01a25be5-1e96-73b0-84ba-37c1108cb4bf queued
+17:43:14 d-3: saved out/55-glowworm-caves-south-or-north/d-3.mp4 (10459 KB, 122s)
+17:43:14 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

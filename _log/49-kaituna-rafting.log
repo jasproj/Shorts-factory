@@ -21,3 +21,9 @@
 17:29:00 c-2: SKIP — already have out/49-kaituna-rafting/c-2.mp4
 17:29:00 d-3: SKIP — already have out/49-kaituna-rafting/d-3.mp4
 17:29:00 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0
+18:27:45 === 49-kaituna-rafting: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+18:27:45 a-0: SKIP — already have out/49-kaituna-rafting/a-0.mp4
+18:27:45 b-1: SKIP — already have out/49-kaituna-rafting/b-1.mp4
+18:27:45 c-2: SKIP — already have out/49-kaituna-rafting/c-2.mp4
+18:27:45 d-3: SKIP — already have out/49-kaituna-rafting/d-3.mp4
+18:27:45 === result: {"a-0": "have", "b-1": "have", "c-2": "have", "d-3": "have"}  new paid tasks this run: 0

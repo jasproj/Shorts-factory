@@ -112,3 +112,6 @@
 17:56:02 === 18-zipline: 1 voices, model=eleven_v3, len(vo)=38w
 17:56:02 18-zipline / serena-intimate: SKIP — already have out/voices/18-zipline/serena-intimate-59d4948c.mp3
 17:56:02 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+18:48:43 === 18-zipline: 1 voices, model=eleven_v3, len(vo)=38w
+18:48:43 18-zipline / serena-intimate: SKIP — already have out/voices/18-zipline/serena-intimate-59d4948c.mp3
+18:48:43 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

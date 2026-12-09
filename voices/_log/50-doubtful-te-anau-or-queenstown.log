@@ -22,3 +22,6 @@
 17:56:03 === 50-doubtful-te-anau-or-queenstown: 1 voices, model=eleven_v3, len(vo)=49w
 17:56:03 50-doubtful-te-anau-or-queenstown / serena-intimate: SKIP — already have out/voices/50-doubtful-te-anau-or-queenstown/serena-intimate-2202ff24.mp3
 17:56:03 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+18:48:44 === 50-doubtful-te-anau-or-queenstown: 1 voices, model=eleven_v3, len(vo)=49w
+18:48:44 50-doubtful-te-anau-or-queenstown / serena-intimate: SKIP — already have out/voices/50-doubtful-te-anau-or-queenstown/serena-intimate-2202ff24.mp3
+18:48:44 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

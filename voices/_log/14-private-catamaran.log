@@ -115,3 +115,6 @@
 18:48:43 === 14-private-catamaran: 1 voices, model=eleven_v3, len(vo)=41w
 18:48:43 14-private-catamaran / serena-intimate: SKIP — already have out/voices/14-private-catamaran/serena-intimate-cfae93d0.mp3
 18:48:43 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+19:18:44 === 14-private-catamaran: 1 voices, model=eleven_v3, len(vo)=41w
+19:18:44 14-private-catamaran / serena-intimate: SKIP — already have out/voices/14-private-catamaran/serena-intimate-cfae93d0.mp3
+19:18:44 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

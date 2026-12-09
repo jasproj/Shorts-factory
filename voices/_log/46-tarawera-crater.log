@@ -55,3 +55,6 @@
 18:48:44 === 46-tarawera-crater: 1 voices, model=eleven_v3, len(vo)=44w
 18:48:44 46-tarawera-crater / serena-intimate: SKIP — already have out/voices/46-tarawera-crater/serena-intimate-2922f6bd.mp3
 18:48:44 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0
+19:18:46 === 46-tarawera-crater: 1 voices, model=eleven_v3, len(vo)=44w
+19:18:46 46-tarawera-crater / serena-intimate: SKIP — already have out/voices/46-tarawera-crater/serena-intimate-2922f6bd.mp3
+19:18:46 === result: {"pMsXgVXv3BLzUgSXRplE": "have"}  new TTS calls this run: 0

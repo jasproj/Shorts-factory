@@ -1,0 +1,10 @@
+17:43:27 === 58-glacier-fly-or-walk: 4 shots, provider=fal, model=fal-ai/kling-video/v3/turbo/standard/text-to-video
+17:43:28 a-0: request 01a25be7-3264-7a21-b015-f5eaa845a987 queued
+17:45:15 a-0: saved out/58-glacier-fly-or-walk/a-0.mp4 (5508 KB, 107s)
+17:45:15 b-1: request 01a25be8-d68e-70b0-a756-5801ea40af9b queued
+17:48:04 b-1: saved out/58-glacier-fly-or-walk/b-1.mp4 (8487 KB, 168s)
+17:48:04 c-2: request 01a25beb-68b4-76f2-9e00-4e3e2de8ade3 queued
+17:49:51 c-2: saved out/58-glacier-fly-or-walk/c-2.mp4 (4761 KB, 107s)
+17:49:51 d-3: request 01a25bed-0d39-7912-94a4-04ec6d3239f3 queued
+17:50:54 d-3: saved out/58-glacier-fly-or-walk/d-3.mp4 (8753 KB, 62s)
+17:50:54 === result: {"a-0": "new", "b-1": "new", "c-2": "new", "d-3": "new"}  new paid tasks this run: 4

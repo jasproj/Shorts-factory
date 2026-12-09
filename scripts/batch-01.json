@@ -1028,9 +1028,7 @@
   "factcheck": "FH 694949 Classic Cruise and Coach from Queenstown: 12 hours, glass roof coaches, guide commentary, Adult NZ$319; FH 694946 Classic cruise NZ$179 (2026-12-09)",
   "question": "Coach from Queenstown for NZ$319, or drive yourself and pay NZ$179 for the cruise? Which would you pick?",
   "format": "price-vs-price + question (2026-12-09)",
-  "link": "FareHarbor item (affiliate)",
-  "hold": true,
-  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-09); release after re-check"
+  "link": "FareHarbor item (affiliate)"
  },
  {
   "id": "55-glowworm-caves-south-or-north",
@@ -1126,8 +1124,6 @@
   "factcheck": "FH 479369 Glacier Explorer 25 minutes: Franz Josef Glacier, includes 10-minute snow landing, NZ$415.61; FH 332199 Tasman Glacier Heli Hike: 3 Hours, ages 9+, New Zealand's biggest glacier, live price NZ$995 (description text says $899; live checkout price used) (2026-12-09)",
   "question": "25-minute glacier flight with a snow landing for NZ$416, or a heli hike on the Tasman Glacier for NZ$995? Which would you pick?",
   "format": "price-vs-price + question (2026-12-09)",
-  "link": "FareHarbor item (affiliate)",
-  "hold": true,
-  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-09); release after re-check"
+  "link": "FareHarbor item (affiliate)"
  }
 ]

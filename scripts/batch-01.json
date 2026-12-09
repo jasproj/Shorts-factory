@@ -1030,7 +1030,7 @@
   "format": "price-vs-price + question (2026-12-09)",
   "link": "FareHarbor item (affiliate)",
   "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-09); release after re-check"
  },
  {
   "id": "55-glowworm-caves-south-or-north",
@@ -1054,9 +1054,7 @@
   "factcheck": "FH 257761 Te Anau Glowworm Caves: lake cruise, guided caves and Glowworm Grotto, max 14 per guide, 2h15, Adult NZ$154; FH 622559 Kawiti Glow Worm Caves + Haruru Falls: 3 hours, all ages, NZ$168.35 (2026-12-09)",
   "question": "Te Anau glowworms for NZ$154, or Kawiti caves plus Haruru Falls for NZ$168? Which would you pick?",
   "format": "price-vs-price + question (2026-12-09)",
-  "link": "FareHarbor item (affiliate)",
-  "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "link": "FareHarbor item (affiliate)"
  },
  {
   "id": "56-wakatipu-cruise-or-walter-peak",
@@ -1080,9 +1078,7 @@
   "factcheck": "FH 509127 Queenstown Lake Cruise: 1 hour 30 minutes, onboard cafe and bar, Adult NZ$79; FH 471659 Walter Peak Gourmet BBQ: 3 hours 30 minutes, modern catamaran, BBQ buffet, farm demonstration with sheep dogs, Adult NZ$185 (2026-12-09)",
   "question": "90-minute lake cruise for NZ$79, or Walter Peak BBQ and sheepdog show for NZ$185? Which would you pick?",
   "format": "price-vs-price + question (2026-12-09)",
-  "link": "FareHarbor item (affiliate)",
-  "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "link": "FareHarbor item (affiliate)"
  },
  {
   "id": "57-seals-or-dolphins",
@@ -1106,9 +1102,7 @@
   "factcheck": "FH 200043 Seal Kayak Tour Kaikoura: 2.5-3 hours, ages 3+, NZ fur seals play around kayak, Hobie pedal kayak, Adult NZ$152.57; FH 242834 Wild Dolphin Encounter Tauranga: approx 5 hours, all ages, dolphin swim, NZ$189.39 (2026-12-09)",
   "question": "Kayak with seals in Kaikoura for NZ$153, or swim with dolphins in Tauranga for NZ$189? Which would you pick?",
   "format": "price-vs-price + question (2026-12-09)",
-  "link": "FareHarbor item (affiliate)",
-  "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "link": "FareHarbor item (affiliate)"
  },
  {
   "id": "58-glacier-fly-or-walk",
@@ -1134,6 +1128,6 @@
   "format": "price-vs-price + question (2026-12-09)",
   "link": "FareHarbor item (affiliate)",
   "hold": true,
-  "hold_reason": "frame review of Kling clips before upload"
+  "hold_reason": "one Kling clip re-prompted (frame review 2026-12-09); release after re-check"
  }
 ]
